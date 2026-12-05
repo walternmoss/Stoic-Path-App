@@ -1,0 +1,756 @@
+{
+  "meta": {
+    "title": "Stoic Path Ancient Greek Lexicon",
+    "version": "2.2.0",
+    "source": "Compiled from greek-lexicon.md (45 core entries) and unified card bank Greek term definitions (72 total entries)",
+    "totalTerms": 72
+  },
+  "greekTerms": [
+    {
+      "id": "hegemonikon",
+      "audioId": "hegemonikon",
+      "greek": "ἡγεμονικόν",
+      "transliteration": "hēgemonikon",
+      "literalMeaning": "Ruling or leading part",
+      "technicalMeaning": "The command center of the soul: The rational faculty where impressions are evaluated, assent is granted or withheld, and impulses originate (Marcus Aurelius, Meditations II.2, IV.3).",
+      "translationTrap": "Translating this merely as \"mind\" or \"brain\" obscures its executive, governing role over the rest of the soul's pneuma.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "prohairesis",
+      "audioId": "prohairesis",
+      "greek": "προαίρεσις",
+      "transliteration": "prohairesis",
+      "literalMeaning": "Prior choice / volition",
+      "technicalMeaning": "Moral character / faculty of choice: The self-determining rational will—the only domain strictly \"up to us\" (ἐφ’ ἡμῖν) and immune to external compulsion (Epictetus, Discourses 1.1.23, 1.29).",
+      "translationTrap": "Rendering it simply as \"free will\" misses that prohairesis is a stable disposition shaped by our habitual judgments, not isolated momentary whims.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "phantasia",
+      "audioId": "phantasia",
+      "greek": "φαντασία",
+      "transliteration": "phantasia",
+      "literalMeaning": "Graspable appearance",
+      "technicalMeaning": "Cataleptic (cognitive) impression: An impression so clear, distinct, and accurately stamped by an existing object that it cannot arise from what is non-existent—serving as the Stoic criterion of truth.",
+      "translationTrap": "Unlike Cartesian certainty, a cataleptic impression is a natural perceptual grasp of reality that still requires rational assent to become scientific knowledge (ἐπιστήμη).",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "synkatathesis",
+      "audioId": "synkatathesis",
+      "greek": "συγκατάθεσις",
+      "transliteration": "synkatathesis",
+      "literalMeaning": "Putting down together with",
+      "technicalMeaning": "Assent: The voluntary cognitive act of endorsing an impression as true (\"Yes, things are as they appear\").",
+      "translationTrap": "Impressions are involuntary, but assent is voluntary and belongs strictly to moral agency.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "prosoche",
+      "audioId": "prosoche",
+      "greek": "προσοχή",
+      "transliteration": "prosochē",
+      "literalMeaning": "Holding the mind toward",
+      "technicalMeaning": "Vigilant attention / continuous mindfulness: The practical discipline (Epictetus, Discourses 4.12) of maintaining continuous self-observation over one's ruling center and impressions.",
+      "translationTrap": "Not passive relaxation; it is active philosophical vigilance against unexamined value judgments.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "dogma",
+      "audioId": "dogma",
+      "greek": "δόγμα",
+      "transliteration": "dogma",
+      "literalMeaning": "That which seems true / decree",
+      "technicalMeaning": "Core principle / operative value judgment: The underlying beliefs held by the hēgemonikon that generate either virtuous action or destructive passions (Enchiridion 5).",
+      "translationTrap": "Strip away modern connotations of rigid ecclesiastical decree; in Stoicism, dogmata are your foundational operative beliefs.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "horme",
+      "audioId": "horme",
+      "greek": "ὁρμή",
+      "transliteration": "hormē",
+      "literalMeaning": "Rush / onset",
+      "technicalMeaning": "Impulse toward action: The soul's movement toward acting, which in rational adults is triggered only after assent has been given to a practical impression.",
+      "translationTrap": "Do not confuse with modern 'hormones' or blind animal urges; rational human hormē follows assent.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "propatheia",
+      "audioId": "propatheia",
+      "greek": "προπάθεια",
+      "transliteration": "propatheia",
+      "literalMeaning": "Before-passions",
+      "technicalMeaning": "Proto-passions / involuntary first movements: Automatic physical or emotional reactions (flinching, blushing, tears at sudden shock, a racing pulse) that occur before the hēgemonikon grants assent (Seneca, On Anger 2.2).",
+      "translationTrap": "Even the Stoic Sage experiences propatheiai; they are natural physiological reflexes, not moral failures or true pathē.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "pathos",
+      "audioId": "pathos",
+      "greek": "πάθος",
+      "transliteration": "pathos",
+      "literalMeaning": "Something undergone / affection",
+      "technicalMeaning": "Passion (irrational emotion): An excessive, disobedient impulse caused by a false judgment—specifically, mistakenly judging an external indifferent to be genuinely good or evil (e.g., grief, anger, fear, envy).",
+      "translationTrap": "Stoics did not reject all feeling. They distinguished destructive pathē from rational good feelings (εὐπάθειαι) and involuntary proto-passions (προπάθειαι).",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "eupatheia",
+      "audioId": "eupatheia",
+      "greek": "εὐπάθεια",
+      "transliteration": "eupatheia",
+      "literalMeaning": "Good feelings",
+      "technicalMeaning": "Rational good feelings: Healthy affective states grounded in true value judgments—specifically joy (χαρά), caution (εὐλάβεια), and rational wishing/goodwill (βούλησις).",
+      "translationTrap": "Refutes the caricature of the emotionless Stoic; virtue produces steady joy and benevolence.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "apatheia",
+      "audioId": "apatheia",
+      "greek": "ἀπάθεια",
+      "transliteration": "apatheia",
+      "literalMeaning": "Without pathos",
+      "technicalMeaning": "Freedom from irrational passions: Clear-headed emotional equanimity achieved by eliminating false value judgments.",
+      "translationTrap": "Do not equate with English \"apathy\" (listlessness or cold indifference). A Stoic possessing apatheia is deeply engaged, affectionate, and active—just unclouded by rage, panic, or despair.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "dianoia",
+      "audioId": "dianoia",
+      "greek": "διάνοια",
+      "transliteration": "dianoia",
+      "literalMeaning": "thinking through, discursive thought",
+      "technicalMeaning": "Step-by-step rational deliberation and reasoning through propositions.",
+      "translationTrap": "Captures active, sequential reasoning rather than passive daydreaming.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "nous",
+      "audioId": "nous",
+      "greek": "νοῦς",
+      "transliteration": "nous",
+      "literalMeaning": "mind, intellect, intelligence",
+      "technicalMeaning": "Rational intelligence—both cosmic Mind permeating the universe and the rational intellect within humans.",
+      "translationTrap": "In Stoicism, nous is not a disembodied ghost; it is rational pneuma operating within the cosmos.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "epoche",
+      "audioId": "epoche",
+      "greek": "ἐποχή",
+      "transliteration": "epochē",
+      "literalMeaning": "Holding back / suspension",
+      "technicalMeaning": "Suspension of judgment: Deliberately withholding assent (συγκατάθεσις) when an impression is unclear or lacks sufficient evidence.",
+      "translationTrap": "In Stoicism, epochē is a targeted cognitive pause on unverified impressions, not permanent skepticism about all reality.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "hypolepsis",
+      "audioId": "hypolepsis",
+      "greek": "ὑπόληψις",
+      "transliteration": "hypolēpsis",
+      "literalMeaning": "Taking under / supposition",
+      "technicalMeaning": "Evaluative judgment / supposition: The belief or interpretation formed when we endorse an impression and assign value to what is happening.",
+      "translationTrap": "Events rarely disturb us on their own; our hypolēpsis about what an event means drives our emotional response.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "arete",
+      "audioId": "arete",
+      "greek": "ἀρετή",
+      "transliteration": "aretē",
+      "literalMeaning": "Excellence",
+      "technicalMeaning": "Virtue / moral excellence: The sole intrinsic Good (ἀγαθόν), unified across practical wisdom (φρόνησις), courage (ἀνδρεία), justice (δικαιοσύνη), and moderation (σωφροσύνη).",
+      "translationTrap": "Strip away Victorian moralizing; aretē means performing one's function as a rational, social human being at peak excellence.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "phronesis",
+      "audioId": "phronesis",
+      "greek": "φρόνησις",
+      "transliteration": "phronēsis",
+      "literalMeaning": "Practical wisdom / prudence",
+      "technicalMeaning": "Practical wisdom: Knowledge of what is genuinely good, bad, and indifferent in concrete situations—governing courage, justice, and moderation.",
+      "translationTrap": "Closely tied to σοφία (sophia, wisdom of things divine and human—the abstract noun behind sophos); phronēsis is wisdom applied specifically to ethical discernment and action.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "kalos",
+      "audioId": "kalos",
+      "greek": "καλός",
+      "transliteration": "kalos",
+      "literalMeaning": "Beautiful / noble / honorable",
+      "technicalMeaning": "Morally noble / admirable: Designates what is intrinsically fine, honorable, and virtuous in human character and action.",
+      "translationTrap": "Unites aesthetic nobility with moral goodness—virtue is what makes a human life admirable.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "kakia",
+      "audioId": "kakia",
+      "greek": "κακία",
+      "transliteration": "kakia",
+      "literalMeaning": "Bad / evil / vice",
+      "technicalMeaning": "Bad / moral evil / vice: Moral corruption and vice (κακία)—the sole genuine harm (κακά, \"bad things\") a human being can suffer.",
+      "translationTrap": "Physical pain, illness, and death are dispreferred indifferents, not truly kaka (evils).",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "ethos",
+      "audioId": "ethos",
+      "greek": "ἦθος",
+      "transliteration": "ēthos",
+      "literalMeaning": "Custom / character / disposition",
+      "technicalMeaning": "Character / habitual moral disposition: The Greek root of ἠθική (Ethics); refers to a person's settled, reliable moral character shaped by repeated choices.",
+      "translationTrap": "Stoic ethics aims at transforming ēthos from within rather than merely following external rules.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "telos",
+      "audioId": "telos",
+      "greek": "τέλος",
+      "transliteration": "telos",
+      "literalMeaning": "End / completion / goal",
+      "technicalMeaning": "Ultimate end / supreme goal of life: Formulated by Zeno and Cleanthes as \"living in agreement\" (ὁμολογουμένως ζῆν) and \"living in agreement with Nature\" (ὁμολογουμένως τῇ φύσει ζῆν).",
+      "translationTrap": "Not a future retirement state to be reached later, but the organizing purpose fulfilled in every virtuous act now.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "eudaimonia",
+      "audioId": "eudaimonia",
+      "greek": "εὐδαιμονία",
+      "transliteration": "eudaimonia",
+      "literalMeaning": "Having a good guardian spirit",
+      "technicalMeaning": "Human flourishing / well-lived life: The ultimate end (τέλος) of life, achieved exclusively and sufficiently through virtue.",
+      "translationTrap": "Translating as \"happiness\" suggests a fleeting mood; eudaimonia is an objective condition of flourishing across a whole life.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "adiaphora",
+      "audioId": "adiaphora",
+      "greek": "ἀδιάφορα",
+      "transliteration": "adiaphora",
+      "literalMeaning": "Not making a difference",
+      "technicalMeaning": "Indifferents: Everything outside moral virtue and vice—including health, wealth, reputation, illness, and poverty. They make no difference to moral character or eudaimonia.",
+      "translationTrap": "\"Indifferent\" does not mean \"worthless\" or \"to be neglected.\" Externals are the raw material upon which virtue acts.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "proegmena",
+      "audioId": "proegmena",
+      "greek": "προηγμένα",
+      "transliteration": "proēgmena",
+      "literalMeaning": "things promoted or led forward",
+      "technicalMeaning": "Preferred indifferents (such as health, friendship, and adequate resources) that hold positive selective value aligned with nature.",
+      "translationTrap": "Rational to select when virtue allows, yet never mistaken for true moral Good.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "apoproegmena",
+      "audioId": "apoproegmena",
+      "greek": "ἀποπροηγμένα",
+      "transliteration": "apoproēgmena",
+      "literalMeaning": "things set back or demoted",
+      "technicalMeaning": "Dispreferred indifferents (such as illness, poverty, or slander) that run counter to natural preference without being moral evils.",
+      "translationTrap": "Reasonable to avoid when honorable, yet fully bearable without losing eudaimonia.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "kathekon",
+      "audioId": "kathekon",
+      "greek": "καθῆκον",
+      "transliteration": "kathēkon",
+      "literalMeaning": "What comes down to one",
+      "technicalMeaning": "Appropriate action / proper function: Any action that admits of a reasonable defense given our nature and social roles (caring for one's health, honoring parents, serving the community). Rendered in Latin by Cicero as officium.",
+      "translationTrap": "Practiced daily by moral progressors (prokoptontes), even before achieving the Sage's perfection.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "katorthoma",
+      "audioId": "katorthoma",
+      "greek": "κατόρθωμα",
+      "transliteration": "katōrthōma",
+      "literalMeaning": "Something set straight",
+      "technicalMeaning": "Right action / perfected moral act: An appropriate action (kathēkon) performed specifically from a virtuous, unshakeable disposition (fully realized only by the Sage).",
+      "translationTrap": "Distinguished from an ordinary kathēkon by the perfected inner wisdom motivating it.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "prokopton",
+      "audioId": "prokopton",
+      "greek": "προκόπτων",
+      "transliteration": "prokoptōn",
+      "literalMeaning": "One cutting forward",
+      "technicalMeaning": "Moral progressor / student of Stoicism: Anyone actively training their judgments and habits toward virtue without yet possessing the perfected wisdom of the Sage.",
+      "translationTrap": "Stoicism is designed for prokoptontes; not yet being a Sage is the normal human starting point, not a reason for discouragement.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "sophos",
+      "audioId": "sophos",
+      "greek": "σοφός",
+      "transliteration": "sophos",
+      "literalMeaning": "Wise person (wisdom)",
+      "technicalMeaning": "The Stoic Sage: The regulative ideal of a human being who has perfected reason and virtue (σοφία, knowledge of things divine and human), gives assent only to cataleptic impressions, and experiences zero irrational pathē.",
+      "translationTrap": "Even if extraordinarily rare in history, the sophos serves as an essential moral compass—showing what full human rational consistency looks like.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "oikeiosis",
+      "audioId": "oikeiosis",
+      "greek": "οἰκείωσις",
+      "transliteration": "oikeiōsis",
+      "literalMeaning": "Making one's own / familiarization",
+      "technicalMeaning": "Affinity / appropriation: The natural developmental impulse by which living beings recognize themselves, care for their own constitution, and progressively extend that circle of kinship to family, fellow citizens, and the whole human race (see Hierocles's concentric circles in Ethics & Passions).",
+      "translationTrap": "Derived from oikos (household); it grounds universal justice in natural human affinity.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "askesis",
+      "audioId": "askesis",
+      "greek": "ἄσκησις",
+      "transliteration": "askēsis",
+      "literalMeaning": "training, athletic exercise",
+      "technicalMeaning": "Daily cognitive and behavioral practice—such as premeditation, journaling, and voluntary simplicity—that turns theory into character.",
+      "translationTrap": "Borrowed from Greek athletics; it means constructive mental conditioning, not harsh self-punishment.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "melete",
+      "audioId": "melete",
+      "greek": "μελέτη",
+      "transliteration": "meletē",
+      "literalMeaning": "careful thought, practice, rehearsal",
+      "technicalMeaning": "Deliberate mental rehearsal, meditation, and steady practice of philosophical principles.",
+      "translationTrap": "Requires active repetition so principles are ready when challenges strike.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "anthropos",
+      "audioId": "anthropos",
+      "greek": "ἄνθρωπος",
+      "transliteration": "anthrōpos",
+      "literalMeaning": "Human being",
+      "technicalMeaning": "Human being / humankind: Anchors Stoic role ethics and our shared rational, social nature as fellow members of the human community.",
+      "translationTrap": "In Stoic ethics, recognizing shared anthropos grounds universal fairness across all people.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "polis",
+      "audioId": "polis",
+      "greek": "πόλις",
+      "transliteration": "polis",
+      "literalMeaning": "City / civic community",
+      "technicalMeaning": "*City / Cosmic Community (Cosmopolis): Denotes both one's local civic community and the universal city of all rational beings (Meditations* VI.44).",
+      "translationTrap": "Stoics expanded loyalty from a single city-state to the shared cosmic city of all rational beings.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "autarkeia",
+      "audioId": "autarkeia",
+      "greek": "αὐτάρκεια",
+      "transliteration": "autarkeia",
+      "literalMeaning": "Self-sufficiency",
+      "technicalMeaning": "Self-sufficiency: The recognition that virtue (ἀρετή) alone is sufficient for human flourishing (εὐδαιμονία) without needing external advantages.",
+      "translationTrap": "Stoic autarkeia does not mean isolating yourself from family, friends, or community—it means your inner flourishing does not depend on luck or externals.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "logos",
+      "audioId": "logos",
+      "greek": "λόγος",
+      "transliteration": "logos",
+      "literalMeaning": "Word, account, ratio, reason",
+      "technicalMeaning": "Cosmic Reason / ordering principle: The active, immanent divine intelligence that pervades all matter, structures the cosmos, and manifests in human beings as the capacity for rational speech and thought.",
+      "translationTrap": "Often reduced to 'word' or 'logic,' missing its cosmic meaning as the living, immanent intelligence of Nature.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "physis",
+      "audioId": "physis",
+      "greek": "φύσις",
+      "transliteration": "physis",
+      "literalMeaning": "Growth / nature",
+      "technicalMeaning": "Nature: Denotes both the organic constitution of a specific thing and the unified, living cosmos as a whole. \"Living in agreement with physis\" means aligning human reason with cosmic reason.",
+      "translationTrap": "Living 'according to physis' does not mean following crude animal instincts; human physis is rational and social.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "holos",
+      "audioId": "holos",
+      "greek": "ὅλος",
+      "transliteration": "holos",
+      "literalMeaning": "Whole / the entirety",
+      "technicalMeaning": "The Whole: Situates individual events and personal hardships inside a single, rationally ordered cosmic organism (Meditations II.9, IV.40).",
+      "translationTrap": "Helps situate individual events within the larger coherence of the Whole.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "kosmos",
+      "audioId": "kosmos",
+      "greek": "κόσμος",
+      "transliteration": "kosmos",
+      "literalMeaning": "Order / universe",
+      "technicalMeaning": "Universe / ordered world: Emphasizes the rational order, beauty, and unity of the universe as a shared home for gods and humans.",
+      "translationTrap": "Retains the root sense of beauty and harmonious order (whence English 'cosmetic').",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "theos",
+      "audioId": "theos",
+      "greek": "θεός",
+      "transliteration": "theos",
+      "literalMeaning": "God / deity",
+      "technicalMeaning": "God / Immanent Divine Providence: Identified pantheistically with Nature (Physis), Logos, and Zeus as the active ordering principle within matter.",
+      "translationTrap": "Not an external supernatural creator outside space; immanent within the living cosmos.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "pronoia",
+      "audioId": "pronoia",
+      "greek": "πρόνοια",
+      "transliteration": "pronoia",
+      "literalMeaning": "Forethought / foresight",
+      "technicalMeaning": "Divine Providence: The rational, benevolent governance of the cosmos by immanent God/Logos, ordering everything for the best of the Whole (rendered in Latin as providentia).",
+      "translationTrap": "Stoic pronoia is immanent rational order within nature, not arbitrary supernatural intervention from outside the cosmos.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "pneuma",
+      "audioId": "pneuma",
+      "greek": "πνεῦμα",
+      "transliteration": "pneuma",
+      "literalMeaning": "Breath / wind",
+      "technicalMeaning": "Active cosmic breath: A dynamic corporeal mixture of fire and air that permeates all matter, holding objects together through cohesive tension (τόνος) and operating at its highest pitch in the human rational soul.",
+      "translationTrap": "Avoid translating as an 'immaterial spirit'; in Stoic physics, pneuma is a real, active physical body.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "tonos",
+      "audioId": "tonos",
+      "greek": "τόνος",
+      "transliteration": "tonos",
+      "literalMeaning": "Stretching / tension",
+      "technicalMeaning": "Cohesive tension: The dynamic inward-and-outward physical movement of pneuma that gives objects unity, stability, and qualitative properties—and gives the soul strength of character.",
+      "translationTrap": "Moral weakness (ἀτονία) is literally a slackening of rational tension in the soul.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "sympatheia",
+      "audioId": "sympatheia",
+      "greek": "συμπάθεια",
+      "transliteration": "sympatheia",
+      "literalMeaning": "Suffering / experiencing together",
+      "technicalMeaning": "Cosmic sympathy / interconnectedness: The physical interdependence of all parts of the cosmos as a single living organism (Meditations IV.40, VII.9).",
+      "translationTrap": "Originally a physical doctrine of cosmic unity, not merely sentimental pity.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "heimarmene",
+      "audioId": "heimarmene",
+      "greek": "εἱμαρμένη",
+      "transliteration": "heimarmenē",
+      "literalMeaning": "Allotted portion",
+      "technicalMeaning": "Fate / causal nexus: The unbroken, deterministic chain of antecedent causes through which Logos governs the unfolding of the cosmos—compatible with moral responsibility because our own inner character (prohairesis) is an active internal cause (Chrysippus's cylinder analogy).",
+      "translationTrap": "Compatibilist rather than fatalistic: our own internal character remains the primary cause of our choices.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "ekpyrosis",
+      "audioId": "ekpyrosis",
+      "greek": "ἐκπύρωσις",
+      "transliteration": "ekpyrōsis",
+      "literalMeaning": "Conflagration",
+      "technicalMeaning": "Periodic cosmic conflagration: The early Stoic cosmological doctrine that at the end of each Great Year, the cosmos resolves entirely back into pure crafting fire (πῦρ τεχνικόν) before regenerating identically in eternal recurrence.",
+      "translationTrap": "Viewed by Early Stoics as purification and rebirth rather than tragic destruction.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "lekton",
+      "audioId": "lekton",
+      "greek": "λεκτόν",
+      "transliteration": "lekton",
+      "literalMeaning": "Sayable",
+      "technicalMeaning": "Sayable / propositional meaning: One of the four Stoic incorporeals—the abstract, truth-evaluable meaning carried by spoken or written sentences.",
+      "translationTrap": "Distinct from both the physical sound waves spoken and the physical object referred to.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "katalepsis",
+      "audioId": "katalepsis",
+      "greek": "κατάληψις",
+      "transliteration": "katalēpsis",
+      "literalMeaning": "grasping firmly, apprehension",
+      "technicalMeaning": "Firm cognitive grasp of a clear, accurate impression—illustrated by Zeno closing his hand into a fist.",
+      "translationTrap": "It is not yet full wisdom (epistēmē), which requires an unshakeable web of grasped truths.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "episteme",
+      "audioId": "episteme",
+      "greek": "ἐπιστήμη",
+      "transliteration": "epistēmē",
+      "literalMeaning": "standing upon, firm knowledge",
+      "technicalMeaning": "Secure, systematic knowledge that cannot be shaken by argument—possessed completely by the Sage.",
+      "translationTrap": "Broader than modern 'science'; it signifies moral and rational certainty anchored in cosmic truth.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "axioma",
+      "audioId": "axioma",
+      "greek": "ἀξίωμα",
+      "transliteration": "axiōma",
+      "literalMeaning": "that which is thought worthy, assertible",
+      "technicalMeaning": "A complete sayable (lekton) that is either true or false and serves as a building block in Chrysippean syllogisms.",
+      "translationTrap": "Does not mean an unproven mathematical 'axiom'; any true-or-false declarative statement is an axiōma.",
+      "category": "Psychology & Epistemology"
+    },
+    {
+      "id": "soma",
+      "audioId": "soma",
+      "greek": "σῶμα",
+      "transliteration": "sōma",
+      "literalMeaning": "body",
+      "technicalMeaning": "Anything three-dimensional capable of acting upon something or being acted upon—the sole category of true existence (einai).",
+      "translationTrap": "Stoics included the soul, virtues, and pneuma among sōmata because they interact causally with the physical world.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "hyle",
+      "audioId": "hyle",
+      "greek": "ὕλη",
+      "transliteration": "hylē",
+      "literalMeaning": "timber, raw material, matter",
+      "technicalMeaning": "The passive, unqualified corporeal substrate upon which active Logos acts to form the cosmos.",
+      "translationTrap": "Never exists separately from Logos; matter and active reason are two inseparable aspects of one reality.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "hexis",
+      "audioId": "hexis",
+      "greek": "ἕξις",
+      "transliteration": "hexis",
+      "literalMeaning": "holding, state, stable disposition",
+      "technicalMeaning": "The foundational level of pneumatic tension giving cohesion to stones and bones, and also an enduring moral disposition.",
+      "translationTrap": "Means an ingrained, stable state—not a casual 'habit' easily dropped.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "psyche",
+      "audioId": "psyche",
+      "greek": "ψυχή",
+      "transliteration": "psychē",
+      "literalMeaning": "breath of life, soul",
+      "technicalMeaning": "The corporeal pneuma in animals and humans responsible for perception (phantasia) and impulse (hormē).",
+      "translationTrap": "Not an immortal, non-physical ghost; it is a warm, perceptive breath permeating the living body.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "kalon",
+      "audioId": "kalon",
+      "greek": "καλόν",
+      "transliteration": "kalon",
+      "literalMeaning": "beautiful, noble, honorable",
+      "technicalMeaning": "What is morally admirable and intrinsically good—used interchangeably with aretē.",
+      "translationTrap": "Links moral goodness directly with aesthetic harmony and nobility.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "andreia",
+      "audioId": "andreia",
+      "greek": "ἀνδρεία",
+      "transliteration": "andreia",
+      "literalMeaning": "courage, fortitude",
+      "technicalMeaning": "The cardinal virtue of steadfast endurance and knowledge of what is truly to be feared (vice) versus endured (external hardship).",
+      "translationTrap": "Applies equally to quiet moral integrity under pressure as to physical danger.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "dikaiosyne",
+      "audioId": "dikaiosyne",
+      "greek": "δικαιοσύνη",
+      "transliteration": "dikaiosynē",
+      "literalMeaning": "justice, fairness",
+      "technicalMeaning": "The cardinal virtue of rendering each person their due and serving the common good of human society.",
+      "translationTrap": "Grounded in natural human kinship (oikeiōsis), not mere legal compliance.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "sophrosyne",
+      "audioId": "sophrosyne",
+      "greek": "σωφροσύνη",
+      "transliteration": "sōphrosynē",
+      "literalMeaning": "sound-mindedness, moderation",
+      "technicalMeaning": "The cardinal virtue of rational self-command, balance, and discernment over desires and impulses.",
+      "translationTrap": "Literally 'soundness of mind,' far richer than grim self-denial.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "chara",
+      "audioId": "chara",
+      "greek": "χαρά",
+      "transliteration": "chara",
+      "literalMeaning": "joy, gladness",
+      "technicalMeaning": "The rational eupatheia of calm, serene gladness springing from virtuous character and living well.",
+      "translationTrap": "Contrasted with fleeting sensory pleasure (hēdonē), which depends on unstable externals.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "eulabeia",
+      "audioId": "eulabeia",
+      "greek": "εὐλάβεια",
+      "transliteration": "eulabeia",
+      "literalMeaning": "handling carefully, rational caution",
+      "technicalMeaning": "The rational eupatheia of wise circumspection and reverence that guards against moral vice.",
+      "translationTrap": "Replaces anxious fear (phobos) of external misfortune with alert care for character.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "boulesis",
+      "audioId": "boulesis",
+      "greek": "βούλησις",
+      "transliteration": "boulēsis",
+      "literalMeaning": "rational wishing, goodwill",
+      "technicalMeaning": "The rational eupatheia of benevolence, friendliness, and wishing genuine good to others.",
+      "translationTrap": "Replaces selfish craving (epithymia) with calm, generous goodwill.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "prolepseis",
+      "audioId": "prolepseis",
+      "greek": "προλήψεις",
+      "transliteration": "prolēpseis",
+      "literalMeaning": "preconceptions, grasping beforehand",
+      "technicalMeaning": "Naturally developed general concepts (such as the good, justice, or the beneficial) that philosophy trains us to apply accurately to particular cases.",
+      "translationTrap": "Not fully formed innate theories—they are natural starting concepts requiring careful refinement.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "axia",
+      "audioId": "axia",
+      "greek": "ἀξία",
+      "transliteration": "axia",
+      "literalMeaning": "worth, selective value",
+      "technicalMeaning": "The practical selective value possessed by preferred indifferents (proēgmena) when aligned with our natural constitution.",
+      "translationTrap": "Selective value (axia) is distinct from true moral goodness (aretē/kalon).",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "epithymia",
+      "audioId": "epithymia",
+      "greek": "ἐπιθυμία",
+      "transliteration": "epithymia",
+      "literalMeaning": "desire directed toward, craving",
+      "technicalMeaning": "One of the four primary irrational passions—an excessive impulse toward something mistakenly judged to be a true good.",
+      "translationTrap": "Contrasted with rational wishing (boulēsis), which seeks genuine moral good.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "eunoia",
+      "audioId": "eunoia",
+      "greek": "εὔνοια",
+      "transliteration": "eunoia",
+      "literalMeaning": "good mind, goodwill",
+      "technicalMeaning": "Rational goodwill and benevolent wishing directed toward the well-being of another person.",
+      "translationTrap": "Rooted in shared human kinship rather than fleeting self-interest.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "nosema",
+      "audioId": "nosema",
+      "greek": "νόσημα",
+      "transliteration": "nosema",
+      "literalMeaning": "sickness, disease of the soul",
+      "technicalMeaning": "A deeply entrenched, chronic distortion of evaluative judgment (such as greed or excessive ambition).",
+      "translationTrap": "Stoics used medical metaphors to treat chronic mental distortions through philosophy.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "phobos",
+      "audioId": "phobos",
+      "greek": "φόβος",
+      "transliteration": "phobos",
+      "literalMeaning": "flight, panic, fear",
+      "technicalMeaning": "One of the four primary irrational passions—an irrational expectation or judgment of a future evil.",
+      "translationTrap": "Contrasted with rational caution (eulabeia), which guards strictly against moral vice.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "atonia",
+      "audioId": "atonia",
+      "greek": "ἀτονία",
+      "transliteration": "atonia",
+      "literalMeaning": "lack of tension, slackness",
+      "technicalMeaning": "Physical or moral weakness resulting from insufficient cohesive tension (tonos) in the soul's pneuma.",
+      "translationTrap": "Links psychological resolve directly to pneumatic tension (tonos).",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "syneimarmena",
+      "audioId": "syneimarmena",
+      "greek": "συνειμαρμένα",
+      "transliteration": "syneimarmena",
+      "literalMeaning": "co-fated things",
+      "technicalMeaning": "Outcomes causally bound together with our own rational choices and actions within the order of Fate.",
+      "translationTrap": "Shows how Fate works through human agency rather than making effort pointless.",
+      "category": "Physics & Cosmology"
+    },
+    {
+      "id": "procheiron",
+      "audioId": "procheiron",
+      "greek": "πρόχειρον",
+      "transliteration": "procheiron",
+      "literalMeaning": "ready to hand, accessible",
+      "technicalMeaning": "Keeping core philosophical principles distilled and immediately ready at hand for daily situations.",
+      "translationTrap": "A principle only helps in the moment if it is already 'ready to hand' in memory.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "hupexairesis",
+      "audioId": "hupexairesis",
+      "greek": "ὑπεξαίρεσις",
+      "transliteration": "hupexairesis",
+      "literalMeaning": "taking out underneath, reservation",
+      "technicalMeaning": "The Stoic 'clause of reservation'—pursuing preferred outcomes earnestly while holding them conditionally ('fate permitting').",
+      "translationTrap": "Preserves wholehearted effort while keeping inner peace intact if circumstances block the outcome.",
+      "category": "Ethics & Value Theory"
+    },
+    {
+      "id": "hypomnemata",
+      "audioId": "hypomnemata",
+      "greek": "ὑπομνήματα",
+      "transliteration": "hypomnēmata",
+      "literalMeaning": "reminders, notebooks, memoranda",
+      "technicalMeaning": "Personal written notes, reminders, or reflections used to digest and internalize philosophical teachings.",
+      "translationTrap": "Personal notebooks for inner training rather than polished books written for public display.",
+      "category": "Ethics & Value Theory"
+    }
+  ],
+  "phrases": [
+    {
+      "greek": "τὰ ἐφ’ ἡμῖν / τὰ οὐκ ἐφ’ ἡμῖν",
+      "transliteration": "ta eph’ hēmin / ta ouk eph’ hēmin",
+      "translation": "Things up to us / things not up to us",
+      "note": "(Enchiridion 1.1). Often translated as \"in our control,\" though the Greek literally means \"dependent on us\" or \"within our moral agency.\""
+    },
+    {
+      "greek": "χρῆσις τῶν φαντασιῶν",
+      "transliteration": "chrēsis tōn phantasiōn",
+      "translation": "The proper use of impressions",
+      "note": "(Epictetus's core definition of human rational agency)."
+    },
+    {
+      "greek": "ἀνέχου καὶ ἀπέχου",
+      "transliteration": "anechou kai apechou",
+      "translation": "Endure and abstain",
+      "note": "(Epictetus's famous two-word summary of practical resilience, preserved by Aulus Gellius, Attic Nights 17.19.6)."
+    },
+    {
+      "greek": "τὸ εἰς ἑαυτὸν ἀναχωρεῖν",
+      "transliteration": "to eis heauton anachōrein",
+      "translation": "Retreating into oneself",
+      "note": "(Marcus Aurelius's \"inner citadel\" practice, Meditations IV.3)."
+    }
+  ]
+}
