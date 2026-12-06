@@ -6,8 +6,9 @@
   <meta name="theme-color" content="#2f4858" />
   <title>Stoic Path — Painted Porch Study Arcade</title>
   <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png" />
-  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
+  <link rel="icon" type="image/png" href="./assets/creatures/phi_owl.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="./assets/creatures/phi_owl.png?v=2" />
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png?v=2" />
   <style>
     :root {
       --bg-stone: #f3ece0;
@@ -663,9 +664,13 @@
 
     function formatText(str, isPrompt = false) {
       const cleaned = isPrompt ? cleanPromptPrefix(str) : String(str || "");
-      const parts = cleaned.split(/(\*[^*\n]+\*)/g);
+      const parts = cleaned.split(/(\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g);
       return parts
         .map((part) => {
+          if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
+            const inner = wrapGreekScript(escapeHtml(part.slice(2, -2)));
+            return `<strong>${inner}</strong>`;
+          }
           if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
             const inner = wrapGreekScript(escapeHtml(part.slice(1, -1)));
             return `<em>${inner}</em>`;
@@ -715,6 +720,15 @@
       };
     }
 
+    function prepareCardForDisplay(card) {
+      const { shuffledOptions, shuffledAnswerIndex } = shuffleOptions(card.options, card.answerIndex);
+      return {
+        ...card,
+        displayOptions: shuffledOptions,
+        displayAnswerIndex: shuffledAnswerIndex
+      };
+    }
+
     function loadState() {
       try {
         const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
@@ -750,6 +764,7 @@
     let roundEarned = 0;
     let roundDomainId = "history";
     let missedInCurrentRound = new Set();
+    let swappedIdsInRound = new Set();
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -826,8 +841,9 @@
       return weight;
     }
 
-    function pickWeightedCards(pool, count) {
-      const candidates = pool.map((card) => ({
+    function pickWeightedCards(pool, count, excludeIds = new Set()) {
+      const filteredPool = pool.filter((c) => !excludeIds.has(c.id));
+      const candidates = (filteredPool.length > 0 ? filteredPool : pool).map((card) => ({
         card,
         weight: getCardWeight(card)
       }));
@@ -914,17 +930,11 @@
       roundDomainId = domainId;
       const pool = cards.filter((c) => c.domain === domainId);
       const selected = pickWeightedCards(pool, CARDS_PER_ROUND);
-      roundQueue = selected.map((card) => {
-        const { shuffledOptions, shuffledAnswerIndex } = shuffleOptions(card.options, card.answerIndex);
-        return {
-          ...card,
-          displayOptions: shuffledOptions,
-          displayAnswerIndex: shuffledAnswerIndex
-        };
-      });
+      roundQueue = selected.map(prepareCardForDisplay);
       pendingMilestones = [];
       roundEarned = 0;
       missedInCurrentRound = new Set();
+      swappedIdsInRound = new Set();
       playCue("sfx_tap");
       document.getElementById("roundModal").classList.add("open");
       nextCard();
@@ -987,30 +997,15 @@
       document.getElementById("backPorchBtn").onclick = closeRoundModal;
     }
 
-    function nextCard() {
+    function renderCardView(card, swapNotice = "") {
       selectedOptionIndex = null;
       isEvaluated = false;
-      if (roundQueue.length === 0) {
-        state.domainCounts[roundDomainId] = (state.domainCounts[roundDomainId] || 0) + 1;
-        saveState();
-        playCue("sfx_node_complete");
-        renderDomains();
-        if (pendingMilestones.length > 0) {
-          renderMilestoneCelebration(pendingMilestones.shift());
-        } else {
-          renderRoundComplete();
-        }
-        return;
-      }
+      currentCard = card;
 
-      currentCard = roundQueue.shift();
       if (!Array.isArray(currentCard.displayOptions)) {
-        const { shuffledOptions, shuffledAnswerIndex } = shuffleOptions(
-          currentCard.options,
-          currentCard.answerIndex
-        );
-        currentCard.displayOptions = shuffledOptions;
-        currentCard.displayAnswerIndex = shuffledAnswerIndex;
+        const prepared = prepareCardForDisplay(currentCard);
+        currentCard.displayOptions = prepared.displayOptions;
+        currentCard.displayAnswerIndex = prepared.displayAnswerIndex;
       }
 
       const domTitle = DOMAINS.find((d) => d.id === currentCard.domain)?.title || currentCard.domain;
@@ -1027,14 +1022,27 @@
         .map((opt, idx) => `<button type="button" class="option-btn" data-opt="${idx}">${formatText(opt, false)}</button>`)
         .join("");
 
+      const noticeHtml = swapNotice
+        ? `
+          <div class="owl-feedback" style="border-color:#c9d6e0; background:#f4f8fb;">
+            <img src="assets/creatures/phi_owl.png" alt="Owl" onerror="this.style.display='none'" />
+            <div>
+              <strong>Swapped Card (Free)</strong>
+              <p style="margin:4px 0 0;">${formatText(swapNotice, false)}</p>
+            </div>
+          </div>
+        `
+        : `<div id="feedbackArea"></div>`;
+
       document.getElementById("roundBody").innerHTML = `
         <p style="font-size:1.05rem; font-weight:600; margin-top:0;">${formatText(currentCard.prompt, true)}</p>
         ${audioBtnHtml}
         <div class="options-list">${optionsHtml}</div>
-        <div style="display:flex; gap:10px; align-items:center;">
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
           <button type="button" class="primary" id="actionBtn">Check Assent</button>
+          <button type="button" id="swapCardBtn">Swap Card (Free)</button>
         </div>
-        <div id="feedbackArea"></div>
+        ${swapNotice ? `<div id="feedbackArea">${noticeHtml}</div>` : noticeHtml}
       `;
 
       if (currentCard.greekId) {
@@ -1059,6 +1067,63 @@
           nextCard();
         }
       };
+
+      document.getElementById("swapCardBtn").onclick = swapCurrentCard;
+    }
+
+    function swapCurrentCard() {
+      if (!currentCard) return;
+      playCue("sfx_tap");
+
+      const previousId = currentCard.id;
+      swappedIdsInRound.add(previousId);
+
+      // Remove any re-queued copy of this card from the current round so it doesn't loop back
+      roundQueue = roundQueue.filter((c) => c.id !== previousId);
+
+      const pool = cards.filter((c) => c.domain === roundDomainId);
+      const excludeIds = new Set([
+        previousId,
+        ...swappedIdsInRound,
+        ...roundQueue.map((c) => c.id)
+      ]);
+
+      let candidates = pool.filter((c) => !excludeIds.has(c.id));
+      if (candidates.length === 0) {
+        candidates = pool.filter((c) => c.id !== previousId);
+      }
+
+      if (candidates.length === 0) {
+        nextCard();
+        return;
+      }
+
+      const [replacement] = pickWeightedCards(candidates, 1);
+      const preparedReplacement = prepareCardForDisplay(replacement);
+      renderCardView(
+        preparedReplacement,
+        "Set aside for later so you can keep moving—no points lost."
+      );
+    }
+
+    function nextCard() {
+      selectedOptionIndex = null;
+      isEvaluated = false;
+      if (roundQueue.length === 0) {
+        state.domainCounts[roundDomainId] = (state.domainCounts[roundDomainId] || 0) + 1;
+        saveState();
+        playCue("sfx_node_complete");
+        renderDomains();
+        if (pendingMilestones.length > 0) {
+          renderMilestoneCelebration(pendingMilestones.shift());
+        } else {
+          renderRoundComplete();
+        }
+        return;
+      }
+
+      const upcomingCard = roundQueue.shift();
+      renderCardView(upcomingCard);
     }
 
     function evaluateAnswer() {
@@ -1109,7 +1174,7 @@
             <img src="assets/creatures/phi_owl.png" alt="Owl" onerror="this.style.display='none'" />
             <div>
               <strong>Examine Again (No Penalty)</strong>
-              <p style="margin:4px 0 0;">${formatText(currentCard.explanation, false)} This card will return once more so you can test your grasp again.</p>
+              <p style="margin:4px 0 0;">${formatText(currentCard.explanation, false)} This card will return once more so you can test your grasp again—or click <strong>Swap Card (Free)</strong> to move on.</p>
             </div>
           </div>
         `;
