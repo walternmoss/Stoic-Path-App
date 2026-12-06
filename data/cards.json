@@ -1,16 +1,15 @@
 {
   "meta": {
     "title": "Stoic Path Unified Card Bank",
-    "version": "2.2.0",
-    "notes": "Deduplicated, register-aligned (Greek/Latin), and length-balanced 4-option arcade card deck across History, Logic, Physics, and Ethics.",
-    "totalCards": 281
+    "version": "2.3.0",
+    "notes": "Deduplicated, register-aligned (Greek/Latin), and length-balanced 4-option arcade card deck across History, Logic, Physics, and Ethics, plus sourced Stoic maxim cards."
   },
   "cards": [
     {
       "id": "u2_n1_q1",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "Unlike modern formal logic, ancient Stoic Logikē encompassed two broad branches of rational discourse. What were they?",
+      "prompt": "Unlike modern formal logic, ancient Stoic *Logikē* encompassed two broad branches of rational discourse. What were they?",
       "options": [
         "Dialectic (question-and-answer inquiry and inference) and Rhetoric (continuous persuasive speech)",
         "Dialectic (cosmic fire and elemental change) and Poetics (tragic verse and rhythm)",
@@ -18,7 +17,7 @@
         "Epistemology (dream interpretation) and Dialectic (political lawmaking)"
       ],
       "answer": 0,
-      "explanation": "Both branches train the rational faculty (logos) to speak and reason truthfully in public and private life.",
+      "explanation": "Both branches train the rational faculty (*logos*) to speak and reason truthfully in public and private life.",
       "audio": null
     },
     {
@@ -27,7 +26,7 @@
       "tag": "Concept",
       "prompt": "How did Zeno and Chrysippus explain the origin of human concepts and knowledge?",
       "options": [
-        "From sensory impressions shaping an initially blank mind alongside natural preconceptions (prolēpseis)",
+        "From sensory impressions on a blank mind plus natural preconceptions",
         "From recalling eternal immaterial Forms contemplated prior to birth",
         "From pure deductions spun out by reason without any sensory contact",
         "From shifting emotional instincts independent of perception or reason"
@@ -40,15 +39,15 @@
       "id": "u2_n1_q3",
       "domain": "logic",
       "tag": "Translation Trap",
-      "prompt": "Why does translating the Stoic term 'phantasia' (Latin: visum) as 'fantasy' create an immediate misunderstanding?",
+      "prompt": "Why does translating the Stoic term 'phantasia' (Latin: *visum*) as 'fantasy' create an immediate misunderstanding?",
       "options": [
-        "Phantasia denotes any sensory appearance or mental presentation before judgment, not mere make-believe",
+        "Phantasia means any sensory or mental appearance prior to judgment",
         "Phantasia refers strictly to vivid dreams rather than waking perception",
         "Phantasia describes a fully proven theorem rather than a raw appearance",
         "Phantasia means an emotional desire rather than a cognitive presentation"
       ],
       "answer": 0,
-      "explanation": "Every sight, sound, or passing thought that strikes the ruling center is a phantasia prior to our verdict on its truth.",
+      "explanation": "Every sight, sound, or passing thought that strikes the ruling center is a *phantasia* prior to our verdict on its truth.",
       "audio": null
     },
     {
@@ -70,9 +69,9 @@
       "id": "u2_n1_q5",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "What makes a kataleptic impression (phantasia katalēptikē) the Stoic criterion of truth?",
+      "prompt": "What makes a kataleptic impression (*phantasia katalēptikē*) the Stoic criterion of truth?",
       "options": [
-        "It comes from a real object, matches it accurately, and could not arise from what is non-existent",
+        "It comes from a real object, matches it, and cannot arise from non-being",
         "It feels emotionally compelling and carries a strong sense of urgency",
         "It is endorsed by consensus among citizens in the public assembly",
         "It remains consistent across all possible future cosmic cycles"
@@ -85,15 +84,15 @@
       "id": "u2_n2_q1",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "In Zeno's famous gesture demonstration: spreading his fingers open stood for an impression, curling them slightly stood for ________ (synkatathesis), and closing them into a tight fist stood for cognitive grasp (katalēpsis).",
+      "prompt": "In Zeno's famous gesture demonstration: spreading his fingers open stood for an impression, curling them slightly stood for ________ (*synkatathesis*), and closing them into a tight fist stood for cognitive grasp (*katalēpsis*).",
       "options": [
         "assent",
         "impulse",
-        "lekton",
+        "*lekton*",
         "preconception"
       ],
       "answer": 0,
-      "explanation": "Zeno completed the demonstration by clasping his other hand tightly over the fist—illustrating systematic scientific knowledge (epistēmē).",
+      "explanation": "Zeno completed the demonstration by clasping his other hand tightly over the fist—illustrating systematic scientific knowledge (*epistēmē*).",
       "audio": null
     },
     {
@@ -102,7 +101,7 @@
       "tag": "Concept",
       "prompt": "Academic Skeptics argued that look-alike objects (such as identical twins or wax pomegranates) make infallible perception impossible. How do Stoics avoid being tricked?",
       "options": [
-        "By treating assent as voluntary and practicing epochē (withholding judgment) in ambiguous cases",
+        "By treating assent as voluntary and practicing *epochē* in unclear cases",
         "By insisting that identical-looking objects never appear alike to a healthy eye",
         "By restricting action to moments when every external detail is certain",
         "By replacing sensory impressions with pure guesswork in dim light"
@@ -117,10 +116,10 @@
       "tag": "Sequence",
       "prompt": "Order the psychological sequence from external encounter to voluntary verdict in the Stoic theory of mind: — Which step comes **first**?",
       "options": [
-        "1. An external object or event strikes the senses (phantasia)",
+        "1. An external object or event strikes the senses (*phantasia*)",
         "2. An automatic initial coloring or proto-reaction flickers",
         "3. The impression is articulated internally as an assertible proposition",
-        "4. The ruling center freely grants or withholds assent (synkatathesis)"
+        "4. The ruling center freely grants or withholds assent (*synkatathesis*)"
       ],
       "answer": 0,
       "explanation": "Between stimulus and response sits the propositional judgment where human moral agency lives.",
@@ -130,7 +129,7 @@
       "id": "u2_n2_q4",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "In a rational adult, how does an impulse toward action (hormē; Latin: impetus) arise?",
+      "prompt": "In a rational adult, how does an impulse toward action (*hormē*; Latin: *impetus*) arise?",
       "options": [
         "When the mind assents to a practical impression that acting now is fitting",
         "Whenever external objects exert direct physical pull upon the limbs",
@@ -149,11 +148,11 @@
       "options": [
         "Separate the bare physical event from the unverified insult story and withhold assent",
         "Grant immediate assent so you can correct their driving before anger settles in",
-        "Treat the sudden flash of irritation as a cognitive impression (phantasia katalēptikē)",
+        "Treat the sudden flash of irritation as a cognitive impression (*phantasia katalēptikē*)",
         "Treat the other driver's intent as a settled fact proven by the lane change"
       ],
       "answer": 0,
-      "explanation": "Marcus Aurelius advises sticking strictly to 'first impressions' without adding your own narrative commentary (Meditations VIII.49).",
+      "explanation": "Marcus Aurelius advises sticking strictly to 'first impressions' without adding your own narrative commentary (*Meditations* VIII.49).",
       "audio": null
     },
     {
@@ -175,7 +174,7 @@
       "id": "u2_n3_q2",
       "domain": "logic",
       "tag": "Translation Trap",
-      "prompt": "When Epictetus says human distress comes from our 'dogmata' rather than external events (Enchiridion 5), what does 'dogma' actually mean?",
+      "prompt": "When Epictetus says human distress comes from our 'dogmata' rather than external events (*Enchiridion* 5), what does 'dogma' actually mean?",
       "options": [
         "Your own operative judgments and value beliefs, not official decrees",
         "Formal rulings issued by magistrates or philosophical schools",
@@ -183,7 +182,7 @@
         "Abstract logical rules divorced from everyday desires"
       ],
       "answer": 0,
-      "explanation": "Changing our life begins with inspecting and revising the hidden dogmata our ruling center treats as true.",
+      "explanation": "Changing our life begins with inspecting and revising the hidden *dogmata* our ruling center treats as true.",
       "audio": null
     },
     {
@@ -194,7 +193,7 @@
       "options": [
         "impressions",
         "assent",
-        "lekta",
+        "*lekta*",
         "conclusions"
       ],
       "answer": 0,
@@ -207,10 +206,10 @@
       "tag": "Concept",
       "prompt": "Connect Epictetus's Discipline of Assent to its philosophical branch: — Which branch of Stoic philosophy does it primarily train?",
       "options": [
-        "Logic (Logikē)",
-        "Physics (Physikē)",
-        "Ethics (Ēthikē)",
-        "Rhetoric (Rhētorikē)"
+        "Logic (*Logikē*)",
+        "Physics (*Physikē*)",
+        "Ethics (*Ēthikē*)",
+        "Rhetoric (*Rhētorikē*)"
       ],
       "answer": 0,
       "explanation": "In Epictetus's curriculum, Logic is an intensely practical shield against self-deception.",
@@ -243,29 +242,29 @@
         "Hylē (passive matter)"
       ],
       "answer": 0,
-      "explanation": "While the spoken sound and the object referred to are corporeal bodies, the lekton (meaning) is incorporeal.",
+      "explanation": "While the spoken sound and the object referred to are corporeal bodies, the *lekton* (meaning) is incorporeal.",
       "audio": null
     },
     {
       "id": "u2_n4_q2",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "According to Stoic ontology, what is the ontological status of a lekton (sayable)?",
+      "prompt": "According to Stoic ontology, what is the ontological status of a *lekton* (sayable)?",
       "options": [
-        "It does not exist as a body, but subsists (hyphistanai) as an incorporeal",
+        "It does not exist as a body, but subsists (*hyphistanai*) as an incorporeal",
         "It exists as a physical body made of fine air moving from the voice",
         "It exists as an eternal Form separate from the physical cosmos",
         "It neither exists nor subsists in any sense within Stoic dialectic"
       ],
       "answer": 0,
-      "explanation": "Only bodies exist (einai); place, time, void, and sayables subsist (hyphistanai).",
+      "explanation": "Only bodies exist (*einai*); place, time, void, and sayables subsist (*hyphistanai*).",
       "audio": null
     },
     {
       "id": "u2_n4_q3",
       "domain": "logic",
       "tag": "Classification",
-      "prompt": "Sort this expression into Incomplete Sayables (predicates needing a subject) and Complete Sayables (truth-evaluable assertibles / axiōmata): — How is **\"'...debates in the Painted Porch'\"** classified?",
+      "prompt": "Sort this expression into Incomplete Sayables (predicates needing a subject) and Complete Sayables (truth-evaluable assertibles / *axiōmata*): — How is **\"'...debates in the Painted Porch'\"** classified?",
       "options": [
         "Incomplete Sayable",
         "Complete Sayable (Assertible)",
@@ -273,14 +272,14 @@
         "Exclusive Disjunction"
       ],
       "answer": 0,
-      "explanation": "Complete assertibles (axiōmata) are the only sayables that can be true or false and combined into syllogisms.",
+      "explanation": "Complete assertibles (*axiōmata*) are the only sayables that can be true or false and combined into syllogisms.",
       "audio": null
     },
     {
       "id": "u2_n4_q4",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "How did Chrysippus classify non-modal assertibles (axiōmata) in Stoic dialectic?",
+      "prompt": "How did Chrysippus classify non-modal assertibles (*axiōmata*) in Stoic dialectic?",
       "options": [
         "As true or false, and as simple or complex compounds",
         "As preferred or dispreferred, and as bodily or incorporeal",
@@ -340,7 +339,7 @@
       "id": "u2_n5_q3",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this 2nd Indemonstrable (modus tollendo tollens) inference:\nPremise 1: If Dion is in Athens, Dion is in Greece.\nPremise 2: Dion is not in Greece.",
+      "prompt": "Complete this 2nd Indemonstrable (*modus tollendo tollens*) inference:\nPremise 1: If Dion is in Athens, Dion is in Greece.\nPremise 2: Dion is not in Greece.",
       "options": [
         "Therefore, Dion is not in Athens.",
         "Therefore, Dion is in Athens.",
@@ -357,9 +356,9 @@
       "tag": "Syllogism",
       "prompt": "Chrysippus famously joked that even a hunting dog uses a disjunctive syllogism at a three-way crossroads after sniffing two trails with no scent:\n'The quarry went down Path 1, Path 2, or Path 3. It did not go down Path 1 or Path 2.' Which schema does the dog follow?",
       "options": [
-        "Disjunctive elimination (modus tollendo ponens)",
-        "Affirming the antecedent (modus ponendo ponens)",
-        "Negated conjunction (modus ponendo tollens)",
+        "Disjunctive elimination (*modus tollendo ponens*)",
+        "Affirming the antecedent (*modus ponendo ponens*)",
+        "Negated conjunction (*modus ponendo tollens*)",
         "Denying the antecedent (fallacious inference)"
       ],
       "answer": 0,
@@ -385,7 +384,7 @@
       "id": "u2_n6_q1",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this Stoic ethical deduction in modus ponendo ponens:\nPremise 1: If an action is virtuous (kalon), it contributes to human flourishing (eudaimonia).\nPremise 2: Keeping a promise fairly is virtuous.",
+      "prompt": "Complete this Stoic ethical deduction in *modus ponendo ponens*:\nPremise 1: If an action is virtuous (*kalon*), it contributes to human flourishing (*eudaimonia*).\nPremise 2: Keeping a promise fairly is virtuous.",
       "options": [
         "Therefore, keeping a promise fairly contributes to flourishing.",
         "Therefore, keeping a promise fairly is a dispreferred indifferent.",
@@ -417,10 +416,10 @@
       "tag": "Concept",
       "prompt": "In Zeno's hand metaphor for Stoic epistemology, what does the open palm represent?",
       "options": [
-        "The initial impression (phantasia) presented to the mind",
-        "Voluntary assent (synkatathesis) given to an appearance",
-        "Firm cognitive grasp (katalēpsis) of an accurate impression",
-        "Unshakeable scientific knowledge (epistēmē) of the Sage"
+        "The initial impression (*phantasia*) presented to the mind",
+        "Voluntary assent (*synkatathesis*) given to an appearance",
+        "Firm cognitive grasp (*katalēpsis*) of an accurate impression",
+        "Unshakeable scientific knowledge (*epistēmē*) of the Sage"
       ],
       "answer": 0,
       "explanation": "Zeno's hand metaphor made Stoic epistemology memorable for every newcomer in the Painted Porch.",
@@ -432,10 +431,10 @@
       "tag": "Case Study",
       "prompt": "A rumor about a colleague spreads rapidly at work, sparking immediate indignation. Which two Stoic Logic practices keep you grounded?",
       "options": [
-        "Prosochē (noticing the impression) and epochē (withholding assent until verified)",
-        "Prosochē (confirming your initial hunch) and katalēpsis (treating rumors as settled)",
-        "Epochē (acting immediately on suspicion) and hormē (correcting the colleague in public)",
-        "Dianoia (building a case from hearsay) and synkatathesis (endorsing the claim)"
+        "Prosochē (noticing the impression) and *epochē* (withholding assent until verified)",
+        "Prosochē (confirming your initial hunch) and *katalēpsis* (treating rumors as settled)",
+        "Epochē (acting immediately on suspicion) and *hormē* (correcting the colleague in public)",
+        "Dianoia (building a case from hearsay) and *synkatathesis* (endorsing the claim)"
       ],
       "answer": 0,
       "explanation": "Withholding assent from unverified reports prevents needless anger and injustice.",
@@ -447,10 +446,10 @@
       "tag": "Concept",
       "prompt": "While spoken words are corporeal vibrations in the air, the truth-evaluable propositional meaning carried by a sentence is an incorporeal ________.",
       "options": [
-        "lekton",
-        "pneuma",
-        "tonos",
-        "hexis"
+        "*lekton*",
+        "*pneuma*",
+        "*tonos*",
+        "*hexis*"
       ],
       "answer": 0,
       "explanation": "Lekta ('sayables') form the incorporeal subject matter of Stoic dialectic.",
@@ -468,29 +467,29 @@
         "Treat the sudden worry as a clear cognitive impression of their attitude"
       ],
       "answer": 0,
-      "explanation": "In Enchiridion 1.5, Epictetus advises saying to every harsh impression: 'You are only an appearance, and not at all the thing you claim to be.'",
+      "explanation": "In *Enchiridion* 1.5, Epictetus advises saying to every harsh impression: 'You are only an appearance, and not at all the thing you claim to be.'",
       "audio": null
     },
     {
       "id": "log_syl_09",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 1st Indemonstrable (modus ponendo ponens):\nPremise 1: If you have assented to a false impression, your ruling center (hēgemonikon) is in error.\nPremise 2: You have assented to a false impression.",
+      "prompt": "Complete Chrysippus's 1st Indemonstrable (*modus ponendo ponens*):\nPremise 1: If you have assented to a false impression, your ruling center (*hēgemonikon*) is in error.\nPremise 2: You have assented to a false impression.",
       "options": [
         "Therefore, your ruling center is in error.",
         "Therefore, the impression itself was up to you.",
-        "Therefore, you have withheld assent (epochē).",
+        "Therefore, you have withheld assent (*epochē*).",
         "Therefore, no conclusion follows."
       ],
       "answer": 0,
-      "explanation": "If the 1st, the 2nd; the 1st; therefore, the 2nd. Error enters at the moment of voluntary assent (synkatathesis).",
+      "explanation": "If the 1st, the 2nd; the 1st; therefore, the 2nd. Error enters at the moment of voluntary assent (*synkatathesis*).",
       "audio": null
     },
     {
       "id": "log_syl_10",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this Stoic cosmological inference (1st Indemonstrable):\nPremise 1: If the cosmos is rationally ordered (kosmos), it is governed by immanent Logos.\nPremise 2: The cosmos is rationally ordered.",
+      "prompt": "Complete this Stoic cosmological inference (1st Indemonstrable):\nPremise 1: If the cosmos is rationally ordered (*kosmos*), it is governed by immanent Logos.\nPremise 2: The cosmos is rationally ordered.",
       "options": [
         "Therefore, the cosmos is governed by immanent Logos.",
         "Therefore, the cosmos is governed by blind chance.",
@@ -505,7 +504,7 @@
       "id": "log_syl_11",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this Zeno-style ethical proof (1st Indemonstrable):\nPremise 1: If something is truly good, it contributes to a flourishing life (eudaimonia).\nPremise 2: Justice (dikaiosynē) is truly good.",
+      "prompt": "Complete this Zeno-style ethical proof (1st Indemonstrable):\nPremise 1: If something is truly good, it contributes to a flourishing life (*eudaimonia*).\nPremise 2: Justice (*dikaiosynē*) is truly good.",
       "options": [
         "Therefore, justice contributes to a flourishing life.",
         "Therefore, justice is a preferred indifferent.",
@@ -520,7 +519,7 @@
       "id": "log_syl_12",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 2nd Indemonstrable (modus tollendo tollens):\nPremise 1: If health were an intrinsic moral good, a vicious person could not possess it.\nPremise 2: A vicious person can possess physical health.",
+      "prompt": "Complete Chrysippus's 2nd Indemonstrable (*modus tollendo tollens*):\nPremise 1: If health were an intrinsic moral good, a vicious person could not possess it.\nPremise 2: A vicious person can possess physical health.",
       "options": [
         "Therefore, health is not an intrinsic moral good.",
         "Therefore, health is an intrinsic moral evil.",
@@ -528,14 +527,14 @@
         "Therefore, physical health is impossible."
       ],
       "answer": 0,
-      "explanation": "If the 1st, the 2nd; not the 2nd; therefore, not the 1st. Because externals can belong to anyone regardless of character, they are indifferents (adiaphora).",
+      "explanation": "If the 1st, the 2nd; not the 2nd; therefore, not the 1st. Because externals can belong to anyone regardless of character, they are indifferents (*adiaphora*).",
       "audio": null
     },
     {
       "id": "log_syl_13",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this Epictetan deduction (2nd Indemonstrable):\nPremise 1: If reputation were genuinely up to us (eph' hēmin), no one could slander us against our will.\nPremise 2: People can slander us against our will.",
+      "prompt": "Complete this Epictetan deduction (2nd Indemonstrable):\nPremise 1: If reputation were genuinely up to us (*eph' hēmin*), no one could slander us against our will.\nPremise 2: People can slander us against our will.",
       "options": [
         "Therefore, reputation is not genuinely up to us.",
         "Therefore, reputation is a moral good.",
@@ -550,7 +549,7 @@
       "id": "log_syl_14",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this Stoic psychology proof (2nd Indemonstrable):\nPremise 1: If turning pale in a storm were a full passion (pathos), the Sage would never turn pale.\nPremise 2: Even the Sage turns pale in a sudden storm (as Aulus Gellius records).",
+      "prompt": "Complete this Stoic psychology proof (2nd Indemonstrable):\nPremise 1: If turning pale in a storm were a full passion (*pathos*), the Sage would never turn pale.\nPremise 2: Even the Sage turns pale in a sudden storm (as Aulus Gellius records).",
       "options": [
         "Therefore, turning pale in a storm is not a full passion.",
         "Therefore, the Sage lacks courage in storms.",
@@ -558,7 +557,7 @@
         "Therefore, sudden storms are moral evils."
       ],
       "answer": 0,
-      "explanation": "Involuntary physiological reactions (propatheiai) precede rational assent and do not violate the Sage's equanimity.",
+      "explanation": "Involuntary physiological reactions (*propatheiai*) precede rational assent and do not violate the Sage's equanimity.",
       "audio": null
     },
     {
@@ -569,18 +568,18 @@
       "options": [
         "Therefore, the human soul is not incorporeal.",
         "Therefore, the physical body does not exist.",
-        "Therefore, pain is an incorporeal lekton.",
+        "Therefore, pain is an incorporeal *lekton*.",
         "Therefore, the soul is an unchanging substance."
       ],
       "answer": 0,
-      "explanation": "Cleanthes argued from mutual interaction (sympatheia between soul and body) that only bodies can act upon or be acted upon by bodies.",
+      "explanation": "Cleanthes argued from mutual interaction (*sympatheia* between soul and body) that only bodies can act upon or be acted upon by bodies.",
       "audio": null
     },
     {
       "id": "log_syl_16",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 3rd Indemonstrable (modus ponendo tollens):\nPremise 1: Not both: an external event is outside your control and it can corrupt your moral character (prohairesis).\nPremise 2: Being exiled from Rome is outside your control.",
+      "prompt": "Complete Chrysippus's 3rd Indemonstrable (*modus ponendo tollens*):\nPremise 1: Not both: an external event is outside your control and it can corrupt your moral character (*prohairesis*).\nPremise 2: Being exiled from Rome is outside your control.",
       "options": [
         "Therefore, exile cannot corrupt your moral character.",
         "Therefore, exile is an intrinsic moral evil.",
@@ -595,7 +594,7 @@
       "id": "log_syl_17",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 3rd Indemonstrable:\nPremise 1: Not both: you are withholding assent (epochē) to an unverified rumor and you are gripped by anger (orgē) over it.\nPremise 2: You are withholding assent to the unverified rumor.",
+      "prompt": "Complete Chrysippus's 3rd Indemonstrable:\nPremise 1: Not both: you are withholding assent (*epochē*) to an unverified rumor and you are gripped by anger (*orgē*) over it.\nPremise 2: You are withholding assent to the unverified rumor.",
       "options": [
         "Therefore, you are not gripped by anger over it.",
         "Therefore, the rumor must be factually true.",
@@ -603,7 +602,7 @@
         "Therefore, you have already judged the rumor."
       ],
       "answer": 0,
-      "explanation": "Because anger requires assenting to a judgment of injury, maintaining epochē excludes anger.",
+      "explanation": "Because anger requires assenting to a judgment of injury, maintaining *epochē* excludes anger.",
       "audio": null
     },
     {
@@ -625,7 +624,7 @@
       "id": "log_syl_19",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this 3rd Indemonstrable:\nPremise 1: Not both: a person is truly wise (sophos) and they envy a neighbor's wealth.\nPremise 2: Zeno is truly wise.",
+      "prompt": "Complete this 3rd Indemonstrable:\nPremise 1: Not both: a person is truly wise (*sophos*) and they envy a neighbor's wealth.\nPremise 2: Zeno is truly wise.",
       "options": [
         "Therefore, Zeno does not envy a neighbor's wealth.",
         "Therefore, wealth is an intrinsic moral good.",
@@ -633,14 +632,14 @@
         "Therefore, wealth is an intrinsic moral evil."
       ],
       "answer": 0,
-      "explanation": "Wisdom and irrational passions (pathē) are mutually incompatible.",
+      "explanation": "Wisdom and irrational passions (*pathē*) are mutually incompatible.",
       "audio": null
     },
     {
       "id": "log_syl_20",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 4th Indemonstrable (exclusive disjunction, denying the 1st):\nPremise 1: Either an action is virtuous (kalon), vicious (kakon), or indifferent (adiaphoron).\nPremise 2: Walking across the Agora is neither virtuous nor vicious in itself.",
+      "prompt": "Complete Chrysippus's 4th Indemonstrable (exclusive disjunction, denying the 1st):\nPremise 1: Either an action is virtuous (*kalon*), vicious (*kakon*), or indifferent (*adiaphoron*).\nPremise 2: Walking across the Agora is neither virtuous nor vicious in itself.",
       "options": [
         "Therefore, walking across the Agora is indifferent in itself.",
         "Therefore, walking across the Agora is a moral vice.",
@@ -655,7 +654,7 @@
       "id": "log_syl_21",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 5th Indemonstrable (exclusive disjunction, denying the 2nd):\nPremise 1: Either time (chronos) is a corporeal body or time is an incorporeal (asōmaton).\nPremise 2: Time is not a corporeal body.",
+      "prompt": "Complete Chrysippus's 5th Indemonstrable (exclusive disjunction, denying the 2nd):\nPremise 1: Either time (*chronos*) is a corporeal body or time is an incorporeal (*asōmaton*).\nPremise 2: Time is not a corporeal body.",
       "options": [
         "Therefore, time is an incorporeal (it subsists).",
         "Therefore, time neither exists nor subsists.",
@@ -663,14 +662,14 @@
         "Therefore, time is a corporeal body."
       ],
       "answer": 0,
-      "explanation": "Either the 1st or the 2nd; not the 2nd; therefore, the 1st. Time is one of the four Stoic incorporeals alongside place, void, and lekta.",
+      "explanation": "Either the 1st or the 2nd; not the 2nd; therefore, the 1st. Time is one of the four Stoic incorporeals alongside place, void, and *lekta*.",
       "audio": null
     },
     {
       "id": "log_syl_22",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete this 4th Indemonstrable:\nPremise 1: Either a spoken sentence expresses a complete assertible (axiōma) or it is an incomplete predicate.\nPremise 2: '...walks beneath the Painted Porch' does not express a complete assertible.",
+      "prompt": "Complete this 4th Indemonstrable:\nPremise 1: Either a spoken sentence expresses a complete assertible (*axiōma*) or it is an incomplete predicate.\nPremise 2: '...walks beneath the Painted Porch' does not express a complete assertible.",
       "options": [
         "Therefore, '...walks beneath the Painted Porch' is an incomplete predicate.",
         "Therefore, '...walks beneath the Painted Porch' is a complete assertible.",
@@ -678,7 +677,7 @@
         "Therefore, the utterance is an incorporeal body."
       ],
       "answer": 0,
-      "explanation": "Until a subject ('Zeno') is supplied, a predicate remains an incomplete lekton rather than a truth-evaluable axiōma.",
+      "explanation": "Until a subject ('Zeno') is supplied, a predicate remains an incomplete *lekton* rather than a truth-evaluable *axiōma*.",
       "audio": null
     },
     {
@@ -687,10 +686,10 @@
       "tag": "Syllogism",
       "prompt": "Identify the Chrysippean schema:\n'If the 1st, then the 2nd; not the 2nd; therefore, not the 1st.'",
       "options": [
-        "2nd Indemonstrable (modus tollendo tollens)",
-        "1st Indemonstrable (modus ponendo ponens)",
-        "3rd Indemonstrable (modus ponendo tollens)",
-        "4th Indemonstrable (modus tollendo ponens)"
+        "2nd Indemonstrable (*modus tollendo tollens*)",
+        "1st Indemonstrable (*modus ponendo ponens*)",
+        "3rd Indemonstrable (*modus ponendo tollens*)",
+        "4th Indemonstrable (*modus tollendo ponens*)"
       ],
       "answer": 0,
       "explanation": "Chrysippus stated his five indemonstrables using ordinal numbers ('the 1st', 'the 2nd') rather than letter variables.",
@@ -702,10 +701,10 @@
       "tag": "Syllogism",
       "prompt": "Identify the Chrysippean schema:\n'Not both the 1st and the 2nd; the 1st; therefore, not the 2nd.'",
       "options": [
-        "3rd Indemonstrable (modus ponendo tollens)",
-        "1st Indemonstrable (modus ponendo ponens)",
-        "2nd Indemonstrable (modus tollendo tollens)",
-        "4th Indemonstrable (modus tollendo ponens)"
+        "3rd Indemonstrable (*modus ponendo tollens*)",
+        "1st Indemonstrable (*modus ponendo ponens*)",
+        "2nd Indemonstrable (*modus tollendo tollens*)",
+        "4th Indemonstrable (*modus tollendo ponens*)"
       ],
       "answer": 0,
       "explanation": "The 3rd Indemonstrable operates on a negated conjunction ('Not both...') by affirming one conjunct to rule out the other.",
@@ -747,7 +746,7 @@
       "tag": "Syllogism",
       "prompt": "Spot the flaw in this argument:\nPremise 1: Not both: Dion is in Athens and Dion is in Rhodes.\nPremise 2: Dion is not in Athens.\nConclusion: Therefore, Dion is in Rhodes.",
       "options": [
-        "Invalid — 'Not both' allows both parts to be false (Dion could be elsewhere)",
+        "Invalid — 'Not both' allows both parts to be false",
         "Valid — follows Chrysippus's 3rd Indemonstrable schema",
         "Valid — follows Chrysippus's 4th Indemonstrable schema",
         "Invalid — affirms the consequent of a negated conjunction"
@@ -777,13 +776,13 @@
       "tag": "Syllogism",
       "prompt": "Consider the Megarian/Stoic 'Heap' paradox (Sorites): '1 grain of wheat is not a heap; adding 1 grain never turns a non-heap into a heap; therefore 10,000 grains are not a heap.' How did Chrysippus advise responding as the grains increase?",
       "options": [
-        "Pause and withhold assent (epochē) just before the vague threshold",
+        "Pause and withhold assent (*epochē*) just before the vague threshold",
         "Set a fixed grain count where every pile suddenly becomes a heap",
         "Treat the first grain that feels noticeably heavier as certain grasp",
         "Reject conditional premises so every Sorites chain fails"
       ],
       "answer": 0,
-      "explanation": "Recorded by Sextus Empiricus and Cicero (Academica 2.93), Chrysippus recommended falling silent (hesitating/withholding assent) as vague boundaries approach.",
+      "explanation": "Recorded by Sextus Empiricus and Cicero (*Academica* 2.93), Chrysippus recommended falling silent (hesitating/withholding assent) as vague boundaries approach.",
       "audio": null
     },
     {
@@ -794,11 +793,11 @@
       "options": [
         "Premise 1 presupposes you once possessed everything you have not lost",
         "It commits the fallacy of affirming the consequent",
-        "Horns are incorporeal lekta rather than corporeal bodies",
+        "Horns are incorporeal *lekta* rather than corporeal bodies",
         "It denies the antecedent of a true conditional premise"
       ],
       "answer": 0,
-      "explanation": "Chrysippus analyzed sophisms (sophismata) like the Horned Argument to train students to spot hidden equivocations and false premises.",
+      "explanation": "Chrysippus analyzed sophisms (*sophismata*) like the Horned Argument to train students to spot hidden equivocations and false premises.",
       "audio": null
     },
     {
@@ -807,7 +806,7 @@
       "tag": "Syllogism",
       "prompt": "Examine the 'Nobody' (Outis) sophism: 'If someone is in Athens, they are not in Megara; Man is in Athens; therefore, Man is not in Megara.' How did Chrysippus solve it?",
       "options": [
-        "By treating 'Man' in general as an abstraction ('not-something'), not a definite individual",
+        "By treating 'Man' as an abstract universal, not a definite individual",
         "By treating Athens and Megara as the same location in premise two",
         "By denying that any individual human can travel between cities",
         "By accepting that 'Man' as a universal is a corporeal body"
@@ -820,7 +819,7 @@
       "id": "log_syl_32",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Multi-step Stoic Deduction (Thema reduction):\nPremise 1: If Providence (pronoia) governs the cosmos, nothing happens without a rational cause.\nPremise 2: If nothing happens without a rational cause, random uncaused chance does not exist.\nPremise 3: Providence governs the cosmos.",
+      "prompt": "Multi-step Stoic Deduction (Thema reduction):\nPremise 1: If Providence (*pronoia*) governs the cosmos, nothing happens without a rational cause.\nPremise 2: If nothing happens without a rational cause, random uncaused chance does not exist.\nPremise 3: Providence governs the cosmos.",
       "options": [
         "Therefore, random uncaused chance does not exist.",
         "Therefore, Providence does not govern the cosmos.",
@@ -828,37 +827,37 @@
         "Therefore, Premise 1 is logically invalid."
       ],
       "answer": 0,
-      "explanation": "Two chained applications of the 1st Indemonstrable (modus ponens) link cosmic Providence to unbroken causal order.",
+      "explanation": "Two chained applications of the 1st Indemonstrable (*modus ponens*) link cosmic Providence to unbroken causal order.",
       "audio": null
     },
     {
       "id": "log_syl_33",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Multi-step Stoic Deduction on Passions:\nPremise 1: If a person experiences an irrational passion (pathos), they have judged an indifferent to be good or evil.\nPremise 2: If a person knows that only virtue is good and only vice is evil, they never judge an indifferent to be good or evil.\nPremise 3: The Sage knows that only virtue is good and only vice is evil.",
+      "prompt": "Multi-step Stoic Deduction on Passions:\nPremise 1: If a person experiences an irrational passion (*pathos*), they have judged an indifferent to be good or evil.\nPremise 2: If a person knows that only virtue is good and only vice is evil, they never judge an indifferent to be good or evil.\nPremise 3: The Sage knows that only virtue is good and only vice is evil.",
       "options": [
         "Therefore, the Sage never experiences an irrational passion.",
-        "Therefore, the Sage never experiences rational joy (chara).",
+        "Therefore, the Sage never experiences rational joy (*chara*).",
         "Therefore, indifferents are true moral evils.",
         "Therefore, passions are involuntary reflexes."
       ],
       "answer": 0,
-      "explanation": "Combining the 1st Indemonstrable with the 2nd Indemonstrable proves why the Sage enjoys apatheia.",
+      "explanation": "Combining the 1st Indemonstrable with the 2nd Indemonstrable proves why the Sage enjoys *apatheia*.",
       "audio": null
     },
     {
       "id": "log_syl_34",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Multi-step Stoic Deduction on Cosmopolitan Duty:\nPremise 1: If all humans share in rational Logos, all humans are fellow citizens of one Cosmopolis.\nPremise 2: If all humans are fellow citizens of one Cosmopolis, harming another human harms the common good.\nPremise 3: All humans share in rational Logos.",
+      "prompt": "Multi-step Stoic Deduction on Cosmopolitan Duty:\nPremise 1: If all humans share in rational Logos, all humans are fellow citizens of one *Cosmopolis*.\nPremise 2: If all humans are fellow citizens of one *Cosmopolis*, harming another human harms the common good.\nPremise 3: All humans share in rational Logos.",
       "options": [
         "Therefore, harming another human harms the common good.",
         "Therefore, humans do not share in rational Logos.",
         "Therefore, civic duty applies only within one's city.",
-        "Therefore, the Cosmopolis is an incorporeal lekton."
+        "Therefore, the *Cosmopolis* is an incorporeal *lekton*."
       ],
       "answer": 0,
-      "explanation": "Chained modus ponens derives cosmopolitan duty directly from shared human reason.",
+      "explanation": "Chained *modus ponens* derives cosmopolitan duty directly from shared human reason.",
       "audio": null
     },
     {
@@ -888,14 +887,14 @@
         "Therefore, no human choice lies within your control."
       ],
       "answer": 0,
-      "explanation": "Dividing all events exhaustively into ta eph' hēmin and ta ouk eph' hēmin leaves no rational foothold for anxious panic.",
+      "explanation": "Dividing all events exhaustively into *ta eph' hēmin* and *ta ouk eph' hēmin* leaves no rational foothold for anxious panic.",
       "audio": null
     },
     {
       "id": "log_syl_exp_01",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 1st Indemonstrable (modus ponendo ponens):\nPremise 1: If a person possesses practical wisdom (phronēsis), they possess all the virtues.\nPremise 2: The Sage possesses practical wisdom.",
+      "prompt": "Complete Chrysippus's 1st Indemonstrable (*modus ponendo ponens*):\nPremise 1: If a person possesses practical wisdom (*phronēsis*), they possess all the virtues.\nPremise 2: The Sage possesses practical wisdom.",
       "options": [
         "Therefore, the Sage possesses all the virtues.",
         "Therefore, practical wisdom stands apart from justice.",
@@ -912,8 +911,8 @@
       "tag": "Syllogism",
       "prompt": "Evaluate this argument:\nPremise 1: If wealth is intrinsically good, it cannot be used badly.\nPremise 2: Wealth can be used badly.\nConclusion: Therefore, wealth is not intrinsically good.",
       "options": [
-        "Valid — 2nd Indemonstrable (modus tollendo tollens)",
-        "Valid — 1st Indemonstrable (modus ponendo ponens)",
+        "Valid — 2nd Indemonstrable (*modus tollendo tollens*)",
+        "Valid — 1st Indemonstrable (*modus ponendo ponens*)",
         "Invalid — fallacy of affirming the consequent",
         "Valid — 4th Indemonstrable (disjunctive syllogism)"
       ],
@@ -925,7 +924,7 @@
       "id": "log_syl_exp_03",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 3rd Indemonstrable (modus ponendo tollens):\nPremise 1: Not both: an action is vicious (kakia) and it is in agreement with Nature.\nPremise 2: Betraying a friend for profit is vicious.",
+      "prompt": "Complete Chrysippus's 3rd Indemonstrable (*modus ponendo tollens*):\nPremise 1: Not both: an action is vicious (*kakia*) and it is in agreement with Nature.\nPremise 2: Betraying a friend for profit is vicious.",
       "options": [
         "Therefore, betraying a friend for profit is not in agreement with Nature.",
         "Therefore, betraying a friend is in agreement with Nature.",
@@ -940,7 +939,7 @@
       "id": "log_syl_exp_04",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 4th Indemonstrable (modus tollendo ponens):\nPremise 1: Either an external event is up to us (eph' hēmin) or it is not up to us.\nPremise 2: Tomorrow's weather is not up to us.",
+      "prompt": "Complete Chrysippus's 4th Indemonstrable (*modus tollendo ponens*):\nPremise 1: Either an external event is up to us (*eph' hēmin*) or it is not up to us.\nPremise 2: Tomorrow's weather is not up to us.",
       "options": [
         "Therefore, tomorrow's weather is not up to us.",
         "Therefore, tomorrow's weather is up to us.",
@@ -955,7 +954,7 @@
       "id": "log_syl_exp_05",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Complete Chrysippus's 5th Indemonstrable (modus tollendo ponens, denying the second disjunct):\nPremise 1: Either the cosmos is governed by rational Providence (pronoia) or it is a chaos of blind atoms.\nPremise 2: The cosmos is not a chaos of blind atoms.",
+      "prompt": "Complete Chrysippus's 5th Indemonstrable (*modus tollendo ponens*, denying the second disjunct):\nPremise 1: Either the cosmos is governed by rational Providence (*pronoia*) or it is a chaos of blind atoms.\nPremise 2: The cosmos is not a chaos of blind atoms.",
       "options": [
         "Therefore, the cosmos is governed by rational Providence.",
         "Therefore, Providence does not govern the cosmos.",
@@ -970,7 +969,7 @@
       "id": "log_syl_exp_06",
       "domain": "logic",
       "tag": "Syllogism",
-      "prompt": "Spot the logical flaw in this non-Stoic inference:\nPremise 1: If a person is a Stoic Sage, they are free from irrational passions (apatheia).\nPremise 2: Marcus is calm and free from anger right now.\nConclusion: Therefore, Marcus is a Stoic Sage.",
+      "prompt": "Spot the logical flaw in this non-Stoic inference:\nPremise 1: If a person is a Stoic Sage, they are free from irrational passions (*apatheia*).\nPremise 2: Marcus is calm and free from anger right now.\nConclusion: Therefore, Marcus is a Stoic Sage.",
       "options": [
         "Invalid — affirms the consequent from a temporary state of calm",
         "Invalid — denies the antecedent from an absence of anger",
@@ -1008,16 +1007,16 @@
         "Therefore, nothing in human life can ever benefit."
       ],
       "answer": 0,
-      "explanation": "Combining two modus tollens steps proves that physical strength is a preferred indifferent rather than an intrinsic moral Good.",
+      "explanation": "Combining two *modus tollens* steps proves that physical strength is a preferred indifferent rather than an intrinsic moral Good.",
       "audio": null
     },
     {
       "id": "log_case_exp_12",
       "domain": "logic",
       "tag": "Case Study",
-      "prompt": "You read an alarming headline online claiming a disaster is imminent based on vague speculation. How do you apply Zeno's katalepsis and epochē?",
+      "prompt": "You read an alarming headline online claiming a disaster is imminent based on vague speculation. How do you apply Zeno's *katalepsis* and *epochē*?",
       "options": [
-        "Withhold assent (epochē) until credible evidence supports cognitive grasp",
+        "Withhold assent (*epochē*) until credible evidence supports cognitive grasp",
         "Grant immediate assent so you can act quickly before details emerge",
         "Treat every sensational headline as either pure truth or pure deception",
         "Infer that a disaster is certain because the claim sounds urgent"
@@ -1045,9 +1044,9 @@
       "id": "u4_n1_q1",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "How did Zeno and Cleanthes define the supreme end (telos) of human existence?",
+      "prompt": "How did Zeno and Cleanthes define the supreme end (*telos*) of human existence?",
       "options": [
-        "Living in agreement with Nature (homologoumenōs tē physei zēn)",
+        "Living in agreement with Nature (*homologoumenōs tē physei zēn*)",
         "Maximizing tranquil pleasure while avoiding physical pain",
         "Securing lasting honor and civic prosperity for one's household",
         "Withdrawing from public life to contemplate eternal Forms"
@@ -1060,7 +1059,7 @@
       "id": "u4_n1_q2",
       "domain": "ethics",
       "tag": "Translation Trap",
-      "prompt": "Why do translators often retain the Greek 'aretē' (Latin: virtus) rather than relying solely on modern English 'virtue'?",
+      "prompt": "Why do translators often retain the Greek 'aretē' (Latin: *virtus*) rather than relying solely on modern English 'virtue'?",
       "options": [
         "Aretē means peak functional excellence as a rational social being, not narrow moralizing",
         "Aretē refers strictly to physical courage and endurance during military campaigns",
@@ -1068,7 +1067,7 @@
         "Aretē applies only to solitary sages who have withdrawn from civic obligations"
       ],
       "answer": 0,
-      "explanation": "Just as a sharp blade has the aretē of a blade, a human being fulfills their nature through rational and moral excellence.",
+      "explanation": "Just as a sharp blade has the *aretē* of a blade, a human being fulfills their nature through rational and moral excellence.",
       "audio": null
     },
     {
@@ -1090,7 +1089,7 @@
       "id": "u4_n1_q4",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "What separated the Stoics from Aristotle's Peripatetic school on the question of human flourishing (eudaimonia; Latin: vita beata)?",
+      "prompt": "What separated the Stoics from Aristotle's Peripatetic school on the question of human flourishing (*eudaimonia*; Latin: *vita beata*)?",
       "options": [
         "Stoics held that virtue alone suffices for flourishing, while Aristotelians required external goods too",
         "Stoics argued that external health outweighs virtue, while Aristotelians held virtue alone suffices",
@@ -1098,7 +1097,7 @@
         "Stoics defined flourishing as freedom from pain, while Aristotelians defined it as civic honor"
       ],
       "answer": 0,
-      "explanation": "By grounding eudaimonia in virtue alone, Stoicism places flourishing entirely within our own moral agency (eph' hēmin).",
+      "explanation": "By grounding *eudaimonia* in virtue alone, Stoicism places flourishing entirely within our own moral agency (*eph' hēmin*).",
       "audio": null
     },
     {
@@ -1109,7 +1108,7 @@
       "options": [
         "Because virtue is complete rational consistency, admitting no middle ground between wise and unwise",
         "Because moral progress is impossible once a person develops flawed habits in youth",
-        "Because ordinary appropriate actions (kathēkonta) have zero practical value for beginners",
+        "Because ordinary appropriate actions (*kathēkonta*) have zero practical value for beginners",
         "Because external fortune bends human character regardless of how we examine impressions"
       ],
       "answer": 0,
@@ -1122,7 +1121,7 @@
       "tag": "Concept",
       "prompt": "Into which three fundamental value classes did Zeno sort everything that exists?",
       "options": [
-        "Good (virtue), Bad (vice), and Indifferent (adiaphora)",
+        "Good (virtue), Bad (vice), and Indifferent (*adiaphora*)",
         "Pleasurable, painful, and emotionally neutral states",
         "Natural, conventional, and divinely mandated goods",
         "Noble, useful, and bodily external advantages"
@@ -1135,7 +1134,7 @@
       "id": "u4_n2_q2",
       "domain": "ethics",
       "tag": "Translation Trap",
-      "prompt": "What is the biggest misconception when modern readers hear that health, wealth, and reputation are 'indifferents' (adiaphora)?",
+      "prompt": "What is the biggest misconception when modern readers hear that health, wealth, and reputation are 'indifferents' (*adiaphora*)?",
       "options": [
         "Assuming 'indifferent' means 'to be ignored' rather than the raw material for practicing virtue",
         "Assuming 'indifferent' means health and wealth are moral vices to be actively rejected",
@@ -1150,7 +1149,7 @@
       "id": "u4_n2_q3",
       "domain": "ethics",
       "tag": "Classification",
-      "prompt": "Sort this external condition into Preferred Indifferents (proēgmena) or Dispreferred Indifferents (apoproēgmena): — How is **\"Physical health and sharp eyesight\"** classified?",
+      "prompt": "Sort this external condition into Preferred Indifferents (*proēgmena*) or Dispreferred Indifferents (*apoproēgmena*): — How is **\"Physical health and sharp eyesight\"** classified?",
       "options": [
         "Preferred Indifferent",
         "Dispreferred Indifferent",
@@ -1158,7 +1157,7 @@
         "Perfected Right Action"
       ],
       "answer": 0,
-      "explanation": "Preferred indifferents hold positive selective value (axia) aligned with human nature, making them rational to choose whenever virtue permits.",
+      "explanation": "Preferred indifferents hold positive selective value (*axia*) aligned with human nature, making them rational to choose whenever virtue permits.",
       "audio": null
     },
     {
@@ -1195,7 +1194,7 @@
       "id": "u4_n3_q1",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "What did Zeno mean by an 'appropriate action' (kathēkon; Latin: officium)?",
+      "prompt": "What did Zeno mean by an 'appropriate action' (*kathēkon*; Latin: *officium*)?",
       "options": [
         "An action that admits of a sound rational defense given human nature and roles",
         "An action performed solely from the Sage's completely perfected moral wisdom",
@@ -1203,14 +1202,14 @@
         "An action restricted to extraordinary crises rather than ordinary household duties"
       ],
       "answer": 0,
-      "explanation": "Tending one's health, honoring family obligations, and fulfilling civic duties are daily kathēkonta practiced by progressors (prokoptontes).",
+      "explanation": "Tending one's health, honoring family obligations, and fulfilling civic duties are daily *kathēkonta* practiced by progressors (*prokoptontes*).",
       "audio": null
     },
     {
       "id": "u4_n3_q2",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "How does a 'perfected right action' (katōrthōma; Latin: recte factum) differ from an ordinary appropriate action (kathēkon)?",
+      "prompt": "How does a 'perfected right action' (*katōrthōma*; Latin: *recte factum*) differ from an ordinary appropriate action (*kathēkon*)?",
       "options": [
         "It springs from the Sage's unshakeable, perfected virtue rather than outward compliance alone",
         "It involves grand public deeds rather than ordinary everyday responsibilities",
@@ -1218,14 +1217,14 @@
         "It requires withholding assent from all practical impressions before acting"
       ],
       "answer": 0,
-      "explanation": "Outwardly the deed may look identical (such as returning a borrowed deposit), but katōrthōma reflects completely perfected inner wisdom.",
+      "explanation": "Outwardly the deed may look identical (such as returning a borrowed deposit), but *katōrthōma* reflects completely perfected inner wisdom.",
       "audio": null
     },
     {
       "id": "u4_n3_q3",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Stoics distinguished unconditional appropriate actions (like acting fairly) from 'circumstantial' ones (kata peristasin). Which scenario illustrates a circumstantial duty?",
+      "prompt": "Stoics distinguished unconditional appropriate actions (like acting fairly) from 'circumstantial' ones (*kata peristasin*). Which scenario illustrates a circumstantial duty?",
       "options": [
         "Sacrificing one's property or physical health when urgent civic duty demands it",
         "Caring steadily for one's bodily health and nutrition under normal conditions",
@@ -1240,22 +1239,22 @@
       "id": "u4_n3_q4",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "In his landmark Roman treatise 'De Officiis' (On Duties), Cicero rendered the Greek term kathēkon with the Latin word ________.",
+      "prompt": "In his landmark Roman treatise 'De Officiis' (On Duties), Cicero rendered the Greek term *kathēkon* with the Latin word ________.",
       "options": [
-        "officium",
-        "virtus",
-        "conciliatio",
-        "gaudium"
+        "*officium*",
+        "*virtus*",
+        "*conciliatio*",
+        "*gaudium*"
       ],
       "answer": 0,
-      "explanation": "Drawing heavily on Panaetius, Cicero gave Greek kathēkon a distinctly Roman civic resonance.",
+      "explanation": "Drawing heavily on Panaetius, Cicero gave Greek *kathēkon* a distinctly Roman civic resonance.",
       "audio": null
     },
     {
       "id": "u4_n3_q5",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Across daily life, how do appropriate actions (kathēkonta) relate to both indifferents and virtue?",
+      "prompt": "Across daily life, how do appropriate actions (*kathēkonta*) relate to both indifferents and virtue?",
       "options": [
         "They span reasonable selections among preferred indifferents and actions rooted in virtue",
         "They apply solely to avoiding dispreferred indifferents like illness and poverty",
@@ -1272,20 +1271,20 @@
       "tag": "Concept",
       "prompt": "Aulus Gellius (Attic Nights 19.1) recounts a Stoic philosopher turning pale during a fierce sea tempest while retaining complete inner composure. How does Stoic psychology explain his pale face?",
       "options": [
-        "It was an involuntary proto-passion (propatheia) prior to assent, not the passion of fear",
+        "It was an involuntary proto-passion (*propatheia*) prior to assent, not the passion of fear",
         "It showed a brief lapse into the passion of fear before reason restored calm",
-        "It reflected rational caution (eulabeia) guarding against physical shipwreck",
+        "It reflected rational caution (*eulabeia*) guarding against physical shipwreck",
         "It proved that external storms are genuine moral evils even for the wise"
       ],
       "answer": 0,
-      "explanation": "Even the Sage experiences automatic bodily reflexes like flinching or turning pale; a true passion (pathos) arises only if the ruling center assents that an evil is at hand.",
+      "explanation": "Even the Sage experiences automatic bodily reflexes like flinching or turning pale; a true passion (*pathos*) arises only if the ruling center assents that an evil is at hand.",
       "audio": null
     },
     {
       "id": "u4_n4_q2",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Destructive passions (pathē; Latin: adfectus) fall within our moral responsibility because they are generated only when our ruling center grants ________ to a false value judgment.",
+      "prompt": "Destructive passions (*pathē*; Latin: *adfectus*) fall within our moral responsibility because they are generated only when our ruling center grants ________ to a false value judgment.",
       "options": [
         "assent",
         "caution",
@@ -1300,7 +1299,7 @@
       "id": "u4_n4_q3",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Chrysippus organized the four primary irrational passions (pathē) by whether they falsely judge an external to be Good or Evil, and Present or Future. Which judgment defines **Distress / Grief (lypē)**?",
+      "prompt": "Chrysippus organized the four primary irrational passions (*pathē*) by whether they falsely judge an external to be Good or Evil, and Present or Future. Which judgment defines **Distress / Grief (lypē)**?",
       "options": [
         "False verdict that a genuine EVIL is PRESENT",
         "False verdict that a genuine EVIL is FUTURE",
@@ -1332,9 +1331,9 @@
       "tag": "Concept",
       "prompt": "Why is 'apatheia' best understood as 'clear-headed equanimity' rather than modern English 'apathy'?",
       "options": [
-        "Apatheia removes turbulent passions (pathē) so rational joy and goodwill can flourish",
+        "Apatheia removes turbulent passions (*pathē*) so rational joy and goodwill can flourish",
         "Apatheia suppresses all feeling so externals neither attract nor repel action",
-        "Apatheia eliminates involuntary startle reflexes (propatheiai) through mental training",
+        "Apatheia eliminates involuntary startle reflexes (*propatheiai*) through mental training",
         "Apatheia detaches a person from family and civic roles to preserve inner quiet"
       ],
       "answer": 0,
@@ -1345,22 +1344,22 @@
       "id": "u4_n5_q1",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Refuting the myth of the emotionless Stoic, what are the three rational 'good feelings' (eupatheiai) experienced by a wise person?",
+      "prompt": "Refuting the myth of the emotionless Stoic, what are the three rational 'good feelings' (*eupatheiai*) experienced by a wise person?",
       "options": [
-        "Joy (chara), Caution (eulabeia), and Rational Wishing / Goodwill (boulēsis)",
-        "Pleasure (hēdonē), Fear (phobos), and Craving (epithymia)",
-        "Serenity (ataraxia), Pity (eleos), and Detachment (epochē)",
-        "Gladness (chara), Distress (lypē), and Ambition (philotimia)"
+        "Joy (*chara*), Caution (*eulabeia*), and Rational Wishing / Goodwill (*boulēsis*)",
+        "Pleasure (*hēdonē*), Fear (*phobos*), and Craving (*epithymia*)",
+        "Serenity (*ataraxia*), Pity (eleos), and Detachment (*epochē*)",
+        "Gladness (*chara*), Distress (*lypē*), and Ambition (philotimia)"
       ],
       "answer": 0,
-      "explanation": "Notice there is no rational counterpart to present distress (lypē), because a wise person never experiences the presence of true moral evil.",
+      "explanation": "Notice there is no rational counterpart to present distress (*lypē*), because a wise person never experiences the presence of true moral evil.",
       "audio": null
     },
     {
       "id": "u4_n5_q2",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Which description characterizes the Stoic eupatheia of **Joy (chara)**?",
+      "prompt": "Which description characterizes the Stoic *eupatheia* of **Joy (chara)**?",
       "options": [
         "Cheerfulness, peace of mind, and serene gladness grounded in virtue",
         "Modesty and reverence—wise avoidance of genuine moral vice",
@@ -1368,14 +1367,14 @@
         "Involuntary startle or physiological uplift prior to rational assent"
       ],
       "answer": 0,
-      "explanation": "Each eupatheia replaces an irrational passion with a healthy affective response aligned with truth.",
+      "explanation": "Each *eupatheia* replaces an irrational passion with a healthy affective response aligned with truth.",
       "audio": null
     },
     {
       "id": "u4_n5_q3",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "What three hallmarks qualify an emotional state as a genuine Stoic good feeling (eupatheia)?",
+      "prompt": "What three hallmarks qualify an emotional state as a genuine Stoic good feeling (*eupatheia*)?",
       "options": [
         "Grounded in truth, expressive of virtue, and centered on character rather than externals",
         "Triggered by preferred indifferents, proportional to circumstances, and brief in duration",
@@ -1383,7 +1382,7 @@
         "Moderated by reason, balanced between excess and defect, and aimed at social honor"
       ],
       "answer": 0,
-      "explanation": "Because eupatheiai rest on internal virtue rather than luck, external setbacks cannot strip them away.",
+      "explanation": "Because *eupatheiai* rest on internal virtue rather than luck, external setbacks cannot strip them away.",
       "audio": null
     },
     {
@@ -1392,24 +1391,24 @@
       "tag": "Case Study",
       "prompt": "After mentoring a younger colleague through a tough project, you experience a calm, grounded gladness even though no one else knows you helped. How would Seneca classify this feeling?",
       "options": [
-        "Chara / gaudium (rational joy)—a genuine eupatheia rooted in virtuous action",
+        "Chara / *gaudium* (rational joy)—a genuine *eupatheia* rooted in virtuous action",
         "Hēdonē (sensory pleasure)—an external delight dependent on favorable results",
         "Propatheia (proto-passion)—an automatic uplift prior to rational judgment",
         "Epithymia (irrational craving)—an excessive attachment to helping others"
       ],
       "answer": 0,
-      "explanation": "In Moral Letters 23, Seneca distinguishes fleeting external thrills from real joy (verum gaudium), which springs from a clear conscience and noble action.",
+      "explanation": "In Moral Letters 23, Seneca distinguishes fleeting external thrills from real joy (*verum gaudium*), which springs from a clear conscience and noble action.",
       "audio": null
     },
     {
       "id": "u4_n5_q5",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Unlike irrational fear (which shrinks from pain or poverty), rational caution (eulabeia) guards solely against genuine moral harm—namely, ________ (vice).",
+      "prompt": "Unlike irrational fear (which shrinks from pain or poverty), rational caution (*eulabeia*) guards solely against genuine moral harm—namely, ________ (vice).",
       "options": [
-        "kakia",
-        "lypē",
-        "atonia",
+        "*kakia*",
+        "*lypē*",
+        "*atonia*",
         "tyche"
       ],
       "answer": 0,
@@ -1420,7 +1419,7 @@
       "id": "u4_n6_q1",
       "domain": "ethics",
       "tag": "Concept",
-      "prompt": "Contra Epicurus, what did Chrysippus identify as the primary natural impulse (oikeiōsis; Latin: conciliatio) in every newborn animal?",
+      "prompt": "Contra Epicurus, what did Chrysippus identify as the primary natural impulse (*oikeiōsis*; Latin: *conciliatio*) in every newborn animal?",
       "options": [
         "Self-preservation and affinity for its own constitution, even through discomfort",
         "Pursuit of sensory pleasure and immediate avoidance of every bodily pain",
@@ -1435,7 +1434,7 @@
       "id": "u4_n6_q2",
       "domain": "ethics",
       "tag": "Sequence",
-      "prompt": "Hierocles pictured social oikeiōsis as concentric circles surrounding the mind. Arrange them from the innermost center outward: — Which circle comes **first**?",
+      "prompt": "Hierocles pictured social *oikeiōsis* as concentric circles surrounding the mind. Arrange them from the innermost center outward: — Which circle comes **first**?",
       "options": [
         "1. One's own mind and physical body",
         "2. Immediate family (parents, spouse, children, siblings)",
@@ -1452,13 +1451,13 @@
       "tag": "Concept",
       "prompt": "Once a human being matures into rationality, what does 'self-preservation' mean in Stoic ethics?",
       "options": [
-        "Preserving rational moral integrity (aretē), even above prolonging biological life",
+        "Preserving rational moral integrity (*aretē*), even above prolonging biological life",
         "Securing sufficient wealth and health to safeguard bodily comfort in old age",
         "Avoiding risky civic obligations whenever they threaten personal safety",
         "Maintaining bodily survival at all costs as the highest natural priority"
       ],
       "answer": 0,
-      "explanation": "Because our essential self is our rational hēgemonikon, betraying justice to save one's skin destroys the very self we sought to preserve.",
+      "explanation": "Because our essential self is our rational *hēgemonikon*, betraying justice to save one's skin destroys the very self we sought to preserve.",
       "audio": null
     },
     {
@@ -1482,13 +1481,13 @@
       "tag": "Concept",
       "prompt": "Because all human beings share in divine Reason (Logos), Stoics viewed humanity as belonging to a single universal city, or ________.",
       "options": [
-        "cosmopolis",
+        "*cosmopolis*",
         "politeia",
-        "sympatheia",
+        "*sympatheia*",
         "oikonomia"
       ],
       "answer": 0,
-      "explanation": "As Marcus Aurelius reminds himself (Meditations II.1), human beings are made for cooperation like hands, feet, and eyelids.",
+      "explanation": "As Marcus Aurelius reminds himself (*Meditations* II.1), human beings are made for cooperation like hands, feet, and eyelids.",
       "audio": null
     },
     {
@@ -1498,7 +1497,7 @@
       "prompt": "Epictetus structured practical Stoic training around Three Disciplines (topoi) mapped onto the three classical parts of philosophy. Which branch grounds the **Discipline of Desire & Aversion**?",
       "options": [
         "Physics — welcoming fate and aligning with cosmic Nature",
-        "Ethics — fulfilling appropriate social roles and duties (kathēkonta)",
+        "Ethics — fulfilling appropriate social roles and duties (*kathēkonta*)",
         "Logic — examining impressions carefully before judging",
         "Rhetoric — expressing moral principles persuasively in public"
       ],
@@ -1518,7 +1517,7 @@
         "Because ethical excellence produces tangible external results like a craft"
       ],
       "answer": 0,
-      "explanation": "In Enchiridion 46, Epictetus notes that sheep digest grass to produce wool rather than regurgitating grass to prove how much they ate.",
+      "explanation": "In *Enchiridion* 46, Epictetus notes that sheep digest grass to produce wool rather than regurgitating grass to prove how much they ate.",
       "audio": null
     },
     {
@@ -1527,7 +1526,7 @@
       "tag": "Concept",
       "prompt": "Musonius Rufus asked whether a sick patient would choose an eloquent lecturer who has never treated anyone, or an experienced physician with a record of cures. What lesson did he draw?",
       "options": [
-        "Theoretical principles heal the soul only when paired with daily training (askēsis)",
+        "Theoretical principles heal the soul only when paired with daily training (*askēsis*)",
         "Medical expertise is more valuable to human flourishing than philosophical debate",
         "Rhetorical skill inevitably undermines sincere commitment to moral practice",
         "Reading philosophical texts is unnecessary once basic habits are established"
@@ -1557,8 +1556,8 @@
       "tag": "Case Study",
       "prompt": "Across ongoing rounds in the Painted Porch, how would an ancient Stoic describe a student steadily applying these principles in daily life?",
       "options": [
-        "As a committed prokoptōn—practicing vigilant attention (prosochē) and serving the common good",
-        "As a perfected sophos—having permanently eliminated every involuntary startle (propatheia)",
+        "As a committed *prokoptōn*—practicing vigilant attention (*prosochē*) and serving the common good",
+        "As a perfected *sophos*—having permanently eliminated every involuntary startle (*propatheia*)",
         "As an aloof observer—detaching from civic duties so external events never disturb peace",
         "As an Academic skeptic—suspending all practical action until infallible certainty arrives"
       ],
@@ -1570,7 +1569,7 @@
       "id": "eth_case_exp_01",
       "domain": "ethics",
       "tag": "Case Study",
-      "prompt": "You prepare thoroughly for a major presentation, holding the outcome with a reserve clause (hupexairesis: 'fate permitting'). On the morning of the talk, a city-wide power outage cancels the event. How does a Stoic respond?",
+      "prompt": "You prepare thoroughly for a major presentation, holding the outcome with a reserve clause (*hupexairesis*: 'fate permitting'). On the morning of the talk, a city-wide power outage cancels the event. How does a Stoic respond?",
       "options": [
         "Accept the cancellation calmly as part of the causal Whole, keeping composure intact",
         "Treat the wasted preparation as a sign to invest less effort in uncertain plans",
@@ -1578,7 +1577,7 @@
         "Conclude that holding a reserve clause reduces commitment to preparing well"
       ],
       "answer": 0,
-      "explanation": "With hupexairesis, your goal is acting well in the preparation and response—external completion always remains subject to fate.",
+      "explanation": "With *hupexairesis*, your goal is acting well in the preparation and response—external completion always remains subject to fate.",
       "audio": null
     },
     {
@@ -1587,10 +1586,10 @@
       "tag": "Case Study",
       "prompt": "A sudden loud crash behind you makes your heart pound and your shoulders flinch before you even turn around. According to Stoic psychology, have you failed morally?",
       "options": [
-        "No — an involuntary startle (propatheia) precedes assent and carries no moral fault",
+        "No — an involuntary startle (*propatheia*) precedes assent and carries no moral fault",
         "Yes — any physical flinch shows underlying attachment to bodily safety over virtue",
         "No — provided you suppress the heart rate quickly before anyone notices the reaction",
-        "Yes — a trained progressor eliminates automatic reflexes through daily askēsis"
+        "Yes — a trained progressor eliminates automatic reflexes through daily *askēsis*"
       ],
       "answer": 0,
       "explanation": "Epictetus (Fragment 9 / Gellius 19.1) stresses that involuntary reflexes happen to everyone; wisdom lies in what you assent to next.",
@@ -1608,7 +1607,7 @@
         "Accept the criticism silently as accurate rather than risk any interpersonal friction"
       ],
       "answer": 0,
-      "explanation": "Marcus Aurelius reminds himself (Meditations II.1) that people act wrongly out of ignorance of good and evil, and we are made for cooperation.",
+      "explanation": "Marcus Aurelius reminds himself (*Meditations* II.1) that people act wrongly out of ignorance of good and evil, and we are made for cooperation.",
       "audio": null
     },
     {
@@ -1630,7 +1629,7 @@
       "id": "eth_case_exp_06",
       "domain": "ethics",
       "tag": "Case Study",
-      "prompt": "You spend two weeks preparing a talk or proposal, and at the last minute a scheduling change cuts your time in half. How do you apply the Stoic 'archer vs. target' analogy (Cicero, De Finibus 3.22)?",
+      "prompt": "You spend two weeks preparing a talk or proposal, and at the last minute a scheduling change cuts your time in half. How do you apply the Stoic 'archer vs. target' analogy (Cicero, *De Finibus* 3.22)?",
       "options": [
         "Focus on aiming and speaking well while treating the shortened slot as beyond your control",
         "Judge the effort a failure unless the shortened talk still wins the audience's full approval",
@@ -1653,14 +1652,14 @@
         "Feel quietly inferior while reminding yourself to suppress any outward sign of envy"
       ],
       "answer": 0,
-      "explanation": "True autarkeia (self-sufficiency) means not needing status comparisons to feel whole.",
+      "explanation": "True *autarkeia* (self-sufficiency) means not needing status comparisons to feel whole.",
       "audio": null
     },
     {
       "id": "eth_case_exp_08",
       "domain": "ethics",
       "tag": "Case Study",
-      "prompt": "You are traveling abroad and a train delay costs you an afternoon excursion you were looking forward to. How do you practice amor fati and prosochē?",
+      "prompt": "You are traveling abroad and a train delay costs you an afternoon excursion you were looking forward to. How do you practice *amor fati* and *prosochē*?",
       "options": [
         "Notice the initial disappointment, accept the delay as what is, and use the time well",
         "Press station staff repeatedly until they provide an alternative route that saves the plan",
@@ -1668,14 +1667,14 @@
         "Conclude that planning specific excursions abroad invites needless frustration"
       ],
       "answer": 0,
-      "explanation": "As Epictetus reminds us (Enchiridion 8), do not wish that things happen as you wish—wish that things happen as they do, and your path flows smoothly.",
+      "explanation": "As Epictetus reminds us (*Enchiridion* 8), do not wish that things happen as you wish—wish that things happen as they do, and your path flows smoothly.",
       "audio": null
     },
     {
       "id": "eth_case_exp_09",
       "domain": "ethics",
       "tag": "Case Study",
-      "prompt": "A family member or student makes a careless mistake that creates extra work for you. Which Stoic response best balances justice (dikaiosynē) and kindness (eunoia)?",
+      "prompt": "A family member or student makes a careless mistake that creates extra work for you. Which Stoic response best balances justice (*dikaiosynē*) and kindness (*eunoia*)?",
       "options": [
         "Address the error calmly and constructively, remembering everyone stumbles and needs guidance",
         "Express sharp displeasure so the seriousness of the extra work leaves a lasting impression",
@@ -1692,13 +1691,13 @@
       "tag": "Case Study",
       "prompt": "You are weighing whether to take on a demanding mentoring or volunteer role that asks for steady time and patience with no flashy reward. How does Stoic role ethics guide the decision?",
       "options": [
-        "Assess whether it fits your capacities and duties (kathēkonta), then serve steadily if it does",
+        "Assess whether it fits your capacities and duties (*kathēkonta*), then serve steadily if it does",
         "Decline roles without public recognition since reputation is a rational preferred indifferent",
         "Accept every request for help regardless of capacity so you never appear self-centered",
         "Take the role out of obligation while treating the lack of recognition as a minor hardship"
       ],
       "answer": 0,
-      "explanation": "In Stoicism, appropriate action (kathēkon) is measured by fitness to character and community, not spotlight.",
+      "explanation": "In Stoicism, appropriate action (*kathēkon*) is measured by fitness to character and community, not spotlight.",
       "audio": null
     },
     {
@@ -1709,18 +1708,18 @@
       "options": [
         "Care for the body sensibly as a dispreferred indifferent without letting it disturb calm",
         "Ignore rest and push through recklessly so bodily discomfort never shapes your routine",
-        "Treat the lingering fatigue as a sign of weak pneumatic tension (atonia) in character",
+        "Treat the lingering fatigue as a sign of weak pneumatic tension (*atonia*) in character",
         "View physical pain as a minor evil that temporarily reduces human flourishing"
       ],
       "answer": 0,
-      "explanation": "Caring sensibly for the body is a normal kathēkon, while keeping inner equanimity intact keeps pain from becoming suffering.",
+      "explanation": "Caring sensibly for the body is a normal *kathēkon*, while keeping inner equanimity intact keeps pain from becoming suffering.",
       "audio": null
     },
     {
       "id": "eth_case_exp_16",
       "domain": "ethics",
       "tag": "Case Study",
-      "prompt": "A close friend asks for honest feedback on a creative project they care deeply about, and there are a couple of rough spots. How do you respond with dikaiosynē and boulēsis?",
+      "prompt": "A close friend asks for honest feedback on a creative project they care deeply about, and there are a couple of rough spots. How do you respond with *dikaiosynē* and *boulēsis*?",
       "options": [
         "Offer honest, constructive, and kind suggestions aimed at helping their work grow",
         "Praise the project unreservedly so you preserve warmth and avoid discouraging them",
@@ -1728,19 +1727,19 @@
         "Decline to comment on the rough spots since artistic success is an external indifferent"
       ],
       "answer": 0,
-      "explanation": "Genuine goodwill (boulēsis / eunoia) combines honesty with care for the other person's growth.",
+      "explanation": "Genuine goodwill (*boulēsis* / *eunoia*) combines honesty with care for the other person's growth.",
       "audio": null
     },
     {
       "id": "eth_case_exp_17",
       "domain": "ethics",
       "tag": "Case Study",
-      "prompt": "At the end of a busy day, you notice you felt snappy during an afternoon errand. Using Seneca's nightly review (De Ira 3.36), what is the most Stoic way to close the day?",
+      "prompt": "At the end of a busy day, you notice you felt snappy during an afternoon errand. Using Seneca's nightly review (*De Ira* 3.36), what is the most Stoic way to close the day?",
       "options": [
         "Examine the hasty judgment calmly without self-anger and note how to pause sooner next time",
         "Reproach yourself sternly for losing composure so the regret deters future impatience",
         "Set the moment aside without reviewing it so negative memories do not disturb your sleep",
-        "Excuse the irritation as an unavoidable bodily reflex (propatheia) caused by a long day"
+        "Excuse the irritation as an unavoidable bodily reflex (*propatheia*) caused by a long day"
       ],
       "answer": 0,
       "explanation": "Calm self-examination turns everyday friction into practical training without turning into self-punishment.",
@@ -1750,9 +1749,9 @@
       "id": "u3_n1_q1",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "How did Zeno define what truly 'exists' (einai) in the physical cosmos?",
+      "prompt": "How did Zeno define what truly 'exists' (*einai*) in the physical cosmos?",
       "options": [
-        "Only bodies (sōmata) exist—defined as anything able to act or be acted upon",
+        "Only bodies (*sōmata*) exist—defined as anything able to act or be acted upon",
         "Only eternal Forms exist—defined as unchangeable models outside space and time",
         "Only incorporeal subsistents exist—defined as spatial and temporal structures",
         "Only indivisible atoms exist—defined as solid particles moving through void"
@@ -1773,14 +1772,14 @@
         "Because only corporeal objects can be contemplated by a rational mind"
       ],
       "answer": 0,
-      "explanation": "Since only a body can touch or move another body, soul and virtue are states of fine corporeal pneuma permeating the organism.",
+      "explanation": "Since only a body can touch or move another body, soul and virtue are states of fine corporeal *pneuma* permeating the organism.",
       "audio": null
     },
     {
       "id": "u3_n1_q3",
       "domain": "physics",
       "tag": "Classification",
-      "prompt": "Stoic metaphysics separates Bodies (which exist) from the Four Incorporeals (which subsist, hyphistanai). How is **\"Place (topos) and Void (kenon)\"** classified?",
+      "prompt": "Stoic metaphysics separates Bodies (which exist) from the Four Incorporeals (which subsist, *hyphistanai*). How is **\"Place (topos) and Void (kenon)\"** classified?",
       "options": [
         "Subsists (Incorporeal / Asōmaton)",
         "Exists (Body / Sōma)",
@@ -1797,9 +1796,9 @@
       "tag": "Concept",
       "prompt": "How did Chrysippus treat universal concepts (such as 'Humanity in general' or Plato's eternal Ideas)?",
       "options": [
-        "As mental abstractions ('not-somethings', outina) rather than independently existing things",
+        "As mental abstractions ('not-somethings', *outina*) rather than independently existing things",
         "As divine living bodies residing in the upper celestial region of the cosmos",
-        "As incorporeal subsistents alongside place, time, void, and sayables (lekta)",
+        "As incorporeal subsistents alongside place, time, void, and sayables (*lekta*)",
         "As subtle pneumatic qualities shared by every rational human soul"
       ],
       "answer": 0,
@@ -1813,7 +1812,7 @@
       "prompt": "Because time is an incorporeal continuum in Stoic physics, what is the ontological status of the present moment?",
       "options": [
         "It subsists as a divisible boundary where past and future meet, rather than a body",
-        "It exists as a brief corporeal pulse of pneuma moving through the cosmos",
+        "It exists as a brief corporeal pulse of *pneuma* moving through the cosmos",
         "It neither exists nor subsists because only complete intervals are real",
         "It subsists as a static container holding past and future events apart"
       ],
@@ -1825,12 +1824,12 @@
       "id": "u3_n2_q1",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "Stoic physics resolves reality into two inseparable corporeal principles: passive, unqualified matter (hylē) and the active, rational organizing principle, ________ (identified with God).",
+      "prompt": "Stoic physics resolves reality into two inseparable corporeal principles: passive, unqualified matter (*hylē*) and the active, rational organizing principle, ________ (identified with God).",
       "options": [
         "Logos",
-        "kenon",
-        "topos",
-        "chronos"
+        "*kenon*",
+        "*topos*",
+        "*chronos*"
       ],
       "answer": 0,
       "explanation": "Rather than dualism, the Stoics maintained strict monism: active Logos and passive matter are two inseparable aspects of one unified cosmos acting upon itself.",
@@ -1848,14 +1847,14 @@
         "Pneuma stretching across an object to hold its parts in cohesive tension"
       ],
       "answer": 0,
-      "explanation": "Total blending (krasis di' holōn) explains how active pneuma thoroughly pervades passive matter without losing its rational nature.",
+      "explanation": "Total blending (*krasis di' holōn*) explains how active *pneuma* thoroughly pervades passive matter without losing its rational nature.",
       "audio": null
     },
     {
       "id": "u3_n2_q3",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "Pneuma (a fiery-airy breath; Latin: spiritus) sustains reality across four ascending grades of cohesive tension (tonos). Which role belongs to **Cohesion (hexis)**?",
+      "prompt": "Pneuma (a fiery-airy breath; Latin: *spiritus*) sustains reality across four ascending grades of cohesive tension (*tonos*). Which role belongs to **Cohesion (hexis)**?",
       "options": [
         "Holding stones, metals, and bones together as unified objects",
         "Driving nutrition, growth, and metabolism in plants and living tissues",
@@ -1863,18 +1862,18 @@
         "Governing language, deliberation, and voluntary assent in rational beings"
       ],
       "answer": 0,
-      "explanation": "A rational human being integrates all four pneumatic levels—from mineral cohesion in the skeleton up to rational judgment in the hēgemonikon.",
+      "explanation": "A rational human being integrates all four pneumatic levels—from mineral cohesion in the skeleton up to rational judgment in the *hēgemonikon*.",
       "audio": null
     },
     {
       "id": "u3_n2_q4",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "How does the operation of pneuma in adult humans differ from that in non-rational animals?",
+      "prompt": "How does the operation of *pneuma* in adult humans differ from that in non-rational animals?",
       "options": [
-        "Humans possess rational assent (synkatathesis) between impression and impulse",
+        "Humans possess rational assent (*synkatathesis*) between impression and impulse",
         "Animals act on internal impressions, while humans respond to external triggers alone",
-        "Humans receive sensory appearances through logos rather than bodily pneuma",
+        "Humans receive sensory appearances through *logos* rather than bodily *pneuma*",
         "Animals possess weak pneumatic tension, while humans possess fixed unalterable tension"
       ],
       "answer": 0,
@@ -1885,22 +1884,22 @@
       "id": "u3_n2_q5",
       "domain": "physics",
       "tag": "Translation Trap",
-      "prompt": "Why is it misleading to translate 'pneuma' (Latin: spiritus) as an 'immaterial spirit' or 'ghost'?",
+      "prompt": "Why is it misleading to translate 'pneuma' (Latin: *spiritus*) as an 'immaterial spirit' or 'ghost'?",
       "options": [
-        "In Stoic physics, pneuma is a physical blend of fire and air whose tension shapes bodies",
-        "In Stoic physics, pneuma is a cool watery vapor rather than an active breath",
-        "In Stoic physics, pneuma refers to an incorporeal subsistent outside the cosmos",
-        "In Stoic physics, pneuma exists only in living souls rather than inanimate matter"
+        "In Stoic physics, *pneuma* is a physical blend of fire and air whose tension shapes bodies",
+        "In Stoic physics, *pneuma* is a cool watery vapor rather than an active breath",
+        "In Stoic physics, *pneuma* refers to an incorporeal subsistent outside the cosmos",
+        "In Stoic physics, *pneuma* exists only in living souls rather than inanimate matter"
       ],
       "answer": 0,
-      "explanation": "Even moral weakness (atonia) was understood literally by the Stoics as insufficient pneumatic tension in the ruling center.",
+      "explanation": "Even moral weakness (*atonia*) was understood literally by the Stoics as insufficient pneumatic tension in the ruling center.",
       "audio": null
     },
     {
       "id": "u3_n3_q1",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "How did Zeno, Cleanthes, and Chrysippus conceive of God (Theos) in relation to the physical universe?",
+      "prompt": "How did Zeno, Cleanthes, and Chrysippus conceive of God (*Theos*) in relation to the physical universe?",
       "options": [
         "As immanent rational Reason (Logos) permeating and ordering the living cosmos",
         "As a transcendent craftsman outside the cosmos who shapes matter from afar",
@@ -1915,11 +1914,11 @@
       "id": "u3_n3_q2",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "Chrysippus drew a careful cosmological distinction between 'The Whole' (to holon) and 'The All' (to pan). What is the difference?",
+      "prompt": "Chrysippus drew a careful cosmological distinction between 'The Whole' (*to holon*) and 'The All' (*to pan*). What is the difference?",
       "options": [
         "The Whole is the finite ordered cosmos; The All is the cosmos plus infinite void",
         "The Whole is the cosmos plus infinite void; The All is the finite ordered cosmos",
-        "The Whole is passive matter and pneuma; The All is the four incorporeals combined",
+        "The Whole is passive matter and *pneuma*; The All is the four incorporeals combined",
         "The Whole is the upper celestial realm; The All is Earth and its surrounding air"
       ],
       "answer": 0,
@@ -1930,7 +1929,7 @@
       "id": "u3_n3_q3",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "What happens to the cosmos at the culmination of each Great Year according to the Early Stoic doctrine of 'ekpyrōsis' (Latin: conflagratio)?",
+      "prompt": "What happens to the cosmos at the culmination of each Great Year according to the Early Stoic doctrine of 'ekpyrōsis' (Latin: *conflagratio*)?",
       "options": [
         "Everything resolves into crafting fire before regenerating in a new cosmic cycle",
         "The cosmos cools into motionless earth and water until a new spark ignites",
@@ -1938,14 +1937,14 @@
         "Only the celestial region burns while Earth and its oceans remain unchanged"
       ],
       "answer": 0,
-      "explanation": "Early Stoics saw ekpyrōsis as periodic cosmic purification and renewal—like a phoenix rising from its own fire.",
+      "explanation": "Early Stoics saw *ekpyrōsis* as periodic cosmic purification and renewal—like a phoenix rising from its own fire.",
       "audio": null
     },
     {
       "id": "u3_n3_q4",
       "domain": "physics",
       "tag": "Translation Trap",
-      "prompt": "When Marcus Aurelius meditates on 'sympatheia' (Meditations IV.40, VII.9), what is the Translation Trap if we read it merely as modern 'sympathy'?",
+      "prompt": "When Marcus Aurelius meditates on 'sympatheia' (*Meditations* IV.40, VII.9), what is the Translation Trap if we read it merely as modern 'sympathy'?",
       "options": [
         "Sympatheia denotes real physical interdependence across the cosmos, not mere pity",
         "Sympatheia refers strictly to fellow-feeling among citizens of the same city",
@@ -1953,14 +1952,14 @@
         "Sympatheia means emotional agreement between friends rather than natural order"
       ],
       "answer": 0,
-      "explanation": "Posidonius pointed to ocean tides responding to the moon as visible proof of cosmic sympatheia.",
+      "explanation": "Posidonius pointed to ocean tides responding to the moon as visible proof of cosmic *sympatheia*.",
       "audio": null
     },
     {
       "id": "u3_n3_q5",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "How does Stoic Providence (pronoia; Latin: providentia) govern the natural world?",
+      "prompt": "How does Stoic Providence (*pronoia*; Latin: *providentia*) govern the natural world?",
       "options": [
         "Through rational natural laws ordering the cosmos for the coherence of the Whole",
         "Through deliberate interventions that suspend natural laws to spare the wise",
@@ -1968,22 +1967,22 @@
         "By guiding the stars while leaving earthly weather and health to chance"
       ],
       "answer": 0,
-      "explanation": "In De Providentia, Seneca argues that natural challenges follow cosmic order and give human beings the arena to exercise courage and wisdom.",
+      "explanation": "In *De Providentia*, Seneca argues that natural challenges follow cosmic order and give human beings the arena to exercise courage and wisdom.",
       "audio": null
     },
     {
       "id": "u3_n4_q1",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "Ancient critics raised the 'Lazy Argument' (argos logos): 'If your recovery from illness is already fated, calling a doctor is pointless.' How did Chrysippus dismantle this sophism?",
+      "prompt": "Ancient critics raised the 'Lazy Argument' (*argos logos*): 'If your recovery from illness is already fated, calling a doctor is pointless.' How did Chrysippus dismantle this sophism?",
       "options": [
-        "Via co-fated events (syneimarmena): recovery is causally tied to choosing treatment",
+        "Via co-fated events (*syneimarmena*): recovery is causally tied to choosing treatment",
         "By arguing that illness lies outside fate while recovery belongs to fate",
         "By holding that medical care only accelerates outcomes that fate already fixed",
         "By denying that antecedent causes link health to earlier bodily actions"
       ],
       "answer": 0,
-      "explanation": "Fate operates through our choices, not around them—just as winning a footrace is co-fated (syneimarmena) with actually running.",
+      "explanation": "Fate operates through our choices, not around them—just as winning a footrace is co-fated (*syneimarmena*) with actually running.",
       "audio": null
     },
     {
@@ -1992,7 +1991,7 @@
       "tag": "Case Study",
       "prompt": "In Chrysippus's cylinder analogy (preserved by Cicero and Aulus Gellius): a hand pushes a cylinder, giving it an initial shove, yet it continues rolling because of its own cylindrical shape. What does that shape symbolize?",
       "options": [
-        "Our own character and moral will (prohairesis) as the principal cause of response",
+        "Our own character and moral will (*prohairesis*) as the principal cause of response",
         "External circumstances triggering an impulse from outside the ruling center",
         "The unbroken chain of antecedent causes linking prior events across time",
         "The initial bodily movement before rational assent has taken place"
@@ -2067,10 +2066,10 @@
       "tag": "Concept",
       "prompt": "Which Latin term did Seneca and Cicero regularly use to translate Greek **Λόγος (Logos)**?",
       "options": [
-        "ratio (cosmic and human reason)",
-        "spiritus (fiery-airy breath)",
-        "fatum (unbroken causal chain)",
-        "conflagratio (cosmic renewal)"
+        "*ratio* (cosmic and human reason)",
+        "*spiritus* (fiery-airy breath)",
+        "*fatum* (unbroken causal chain)",
+        "*conflagratio* (cosmic renewal)"
       ],
       "answer": 0,
       "explanation": "Seneca's Natural Questions bridges Greek Stoic cosmology and Roman natural philosophy.",
@@ -2110,22 +2109,22 @@
       "id": "u3_n5_q5",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "In Meditations VI.44, Marcus Aurelius expresses Stoic cosmopolitanism: 'As Antoninus, my city and fatherland is Rome; as a human being, it is the ________.'",
+      "prompt": "In *Meditations* VI.44, Marcus Aurelius expresses Stoic cosmopolitanism: 'As Antoninus, my city and fatherland is Rome; as a human being, it is the ________.'",
       "options": [
         "cosmos",
-        "pneuma",
-        "hexis",
-        "topos"
+        "*pneuma*",
+        "*hexis*",
+        "*topos*"
       ],
       "answer": 0,
-      "explanation": "Understanding the unity of the Kosmos lays the direct foundation for Stoic ethics and human brotherhood.",
+      "explanation": "Understanding the unity of the *Kosmos* lays the direct foundation for Stoic ethics and human brotherhood.",
       "audio": null
     },
     {
       "id": "phy_exp_01",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "In Stoic elemental physics, which two elements are active and hot/light (constituting pneuma), and which two are passive and cold/heavy?",
+      "prompt": "In Stoic elemental physics, which two elements are active and hot/light (constituting *pneuma*), and which two are passive and cold/heavy?",
       "options": [
         "Fire and Air are active; Earth and Water are passive",
         "Fire and Earth are active; Air and Water are passive",
@@ -2133,52 +2132,52 @@
         "Fire and Water are active; Air and Earth are passive"
       ],
       "answer": 0,
-      "explanation": "Chrysippus held that fiery-airy pneuma permeates and organizes earthy and watery matter through dynamic tension (tonos).",
+      "explanation": "Chrysippus held that fiery-airy *pneuma* permeates and organizes earthy and watery matter through dynamic tension (*tonos*).",
       "audio": null
     },
     {
       "id": "phy_exp_02",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "How did Zeno and Cleanthes distinguish 'crafting fire' (pyr technikon) from ordinary destructive household fire (pyr atechnon)?",
+      "prompt": "How did Zeno and Cleanthes distinguish 'crafting fire' (*pyr technikon*) from ordinary destructive household fire (*pyr atechnon*)?",
       "options": [
         "Crafting fire is creative cosmic fire that orders and sustains living things",
         "Crafting fire burns only in the celestial realm without affecting earthly bodies",
-        "Crafting fire acts as passive matter while household fire acts as active pneuma",
+        "Crafting fire acts as passive matter while household fire acts as active *pneuma*",
         "Crafting fire consumes matter without regenerating new cosmic order afterward"
       ],
       "answer": 0,
-      "explanation": "At ekpyrōsis, the cosmos resolves into pure pyr technikon—the rational seed-fire from which a new world-order unfolds.",
+      "explanation": "At *ekpyrōsis*, the cosmos resolves into pure *pyr technikon*—the rational seed-fire from which a new world-order unfolds.",
       "audio": null
     },
     {
       "id": "phy_exp_03",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "What are the 'seminal reasons' (spermatikoi logoi) in Stoic cosmology?",
+      "prompt": "What are the 'seminal reasons' (*spermatikoi logoi*) in Stoic cosmology?",
       "options": [
-        "Rational generative principles within pneuma guiding how things unfold in order",
+        "Rational generative principles within *pneuma* guiding how things unfold in order",
         "Incorporeal patterns existing apart from matter like Platonic Forms",
         "Physical seeds storing elemental fire and air until spring growth begins",
         "Logical rules governing how propositions combine in Stoic syllogisms"
       ],
       "answer": 0,
-      "explanation": "Just as a seed contains the developmental blueprint of an oak tree, cosmic Logos contains the spermatikoi logoi of the entire universe.",
+      "explanation": "Just as a seed contains the developmental blueprint of an oak tree, cosmic Logos contains the *spermatikoi logoi* of the entire universe.",
       "audio": null
     },
     {
       "id": "phy_exp_04",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "Why did Chrysippus argue that there is NO void (kenon) inside the cosmos, even though infinite void surrounds the cosmos?",
+      "prompt": "Why did Chrysippus argue that there is NO void (*kenon*) inside the cosmos, even though infinite void surrounds the cosmos?",
       "options": [
-        "Because unbroken physical continuity sustains pneumatic tension and sympatheia",
+        "Because unbroken physical continuity sustains pneumatic tension and *sympatheia*",
         "Because void cannot subsist inside a finite sphere bounded by the heavens",
         "Because internal void would break passive matter into indivisible atoms",
         "Because void exists only where bodies fail to blend completely with one another"
       ],
       "answer": 0,
-      "explanation": "Inside the spherical kosmos, matter is a continuous plenum; outside it, infinite incorporeal void accommodates expansion during ekpyrōsis.",
+      "explanation": "Inside the spherical *kosmos*, matter is a continuous plenum; outside it, infinite incorporeal void accommodates expansion during *ekpyrōsis*.",
       "audio": null
     },
     {
@@ -2193,14 +2192,14 @@
         "Auxiliary causes belong to fate, while principal causes belong to chance"
       ],
       "answer": 0,
-      "explanation": "This two-tier causal distinction allowed Chrysippus to defend universal determinism (heimarmenē) while preserving moral responsibility.",
+      "explanation": "This two-tier causal distinction allowed Chrysippus to defend universal determinism (*heimarmenē*) while preserving moral responsibility.",
       "audio": null
     },
     {
       "id": "phy_exp_06",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "What did Stoic physics mean by 'eternal recurrence' (apokatastasis) following each cosmic conflagration (ekpyrōsis)?",
+      "prompt": "What did Stoic physics mean by 'eternal recurrence' (*apokatastasis*) following each cosmic conflagration (*ekpyrōsis*)?",
       "options": [
         "Each renewed cycle unfolds the same rational order governed by wise Providence",
         "Each renewed cycle repeats only the virtues of the Sage while leaving error behind",
@@ -2217,13 +2216,13 @@
       "tag": "Physics & Cosmology",
       "prompt": "Why did the Stoics reject ancient atomism (Leucippus, Democritus, and Epicurus), which posited indivisible atoms moving through empty void?",
       "options": [
-        "Because matter is infinitely divisible and linked by continuous pneuma",
+        "Because matter is infinitely divisible and linked by continuous *pneuma*",
         "Because indivisible atoms could not move across infinite incorporeal void",
         "Because atomism treated empty space as a corporeal body rather than void",
-        "Because disconnected atoms could not sustain rational providence or sympatheia"
+        "Because disconnected atoms could not sustain rational providence or *sympatheia*"
       ],
       "answer": 0,
-      "explanation": "Continuous pneumatic tension (tonos) across a plenum explains both physical cohesion and cosmic sympatheia, whereas disconnected atoms in void cannot sustain unified organismic order.",
+      "explanation": "Continuous pneumatic tension (*tonos*) across a plenum explains both physical cohesion and cosmic *sympatheia*, whereas disconnected atoms in void cannot sustain unified organismic order.",
       "audio": null
     },
     {
@@ -2245,7 +2244,7 @@
       "id": "phy_exp_09",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "What are the 'four genera' (genē) or categories that Stoics used to classify everything that 'is something' (ti)?",
+      "prompt": "What are the 'four genera' (*genē*) or categories that Stoics used to classify everything that 'is something' (*ti*)?",
       "options": [
         "Substrates, Qualities, Dispositions, and Relative Dispositions",
         "Bodies, Incorporeals, Substrates, and Universal Abstractions",
@@ -2260,24 +2259,24 @@
       "id": "phy_exp_10",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "How did the Stoics distinguish a 'quality' (poion) from a 'disposition' (pōs echon)?",
+      "prompt": "How did the Stoics distinguish a 'quality' (*poion*) from a 'disposition' (*pōs echon*)?",
       "options": [
         "A quality is a stable trait of a body; a disposition is a changeable state or posture",
         "A quality is a changeable posture of a body; a disposition is a permanent trait",
-        "A quality belongs to passive matter alone; a disposition belongs to active pneuma",
+        "A quality belongs to passive matter alone; a disposition belongs to active *pneuma*",
         "A quality is an incorporeal feature; a disposition is a corporeal body"
       ],
       "answer": 0,
-      "explanation": "Being seated, holding a hand open or closed, or standing beside a column are dispositions (pōs echonta) of a body.",
+      "explanation": "Being seated, holding a hand open or closed, or standing beside a column are dispositions (*pōs echonta*) of a body.",
       "audio": null
     },
     {
       "id": "phy_exp_11",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "In the ancient 'Growing Argument' (auxētikos logos)—e.g., Dion grows or loses a foot—how did Chrysippus explain how Dion remains the same individual over time?",
+      "prompt": "In the ancient 'Growing Argument' (*auxētikos logos*)—e.g., Dion grows or loses a foot—how did Chrysippus explain how Dion remains the same individual over time?",
       "options": [
-        "Dion's peculiar quality (idion poion) persists while material parts shift",
+        "Dion's peculiar quality (*idion poion*) persists while material parts shift",
         "Dion's material substance remains unchanged while his outward shape varies",
         "Dion's identity rests on an incorporeal subsistent rather than a body",
         "Dion stays the same only when gaining matter, not when losing a limb"
@@ -2290,9 +2289,9 @@
       "id": "phy_exp_12",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "Why did the Stoics compare the universe as a whole to a single living animal (zōon logikon)?",
+      "prompt": "Why did the Stoics compare the universe as a whole to a single living animal (*zōon logikon*)?",
       "options": [
-        "Because a single ruling pneuma and rational Logos unify its parts as one whole",
+        "Because a single ruling *pneuma* and rational Logos unify its parts as one whole",
         "Because celestial bodies move through the heavens by their own animal impulse",
         "Because cosmic nature possesses perception and desire without rational foresight",
         "Because the cosmos shares bodily organs analogous to plants and animals"
@@ -2305,15 +2304,15 @@
       "id": "phy_exp_13",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "Where did Early Stoics locate the 'ruling center' (hēgemonikon) of the cosmos itself?",
+      "prompt": "Where did Early Stoics locate the 'ruling center' (*hēgemonikon*) of the cosmos itself?",
       "options": [
-        "In the celestial region (linked with the heavens or sun), radiating pneuma outward",
+        "In the celestial region (linked with the heavens or sun), radiating *pneuma* outward",
         "At the center of Earth, where passive matter and water gather together",
         "In the boundary layer separating the finite cosmos from surrounding void",
         "Distributed evenly without a focal seat across the four elements"
       ],
       "answer": 0,
-      "explanation": "Just as the human hēgemonikon coordinates impressions, impulses, and assent across the body, cosmic hēgemonikon orders the living universe.",
+      "explanation": "Just as the human *hēgemonikon* coordinates impressions, impulses, and assent across the body, cosmic *hēgemonikon* orders the living universe.",
       "audio": null
     },
     {
@@ -2335,15 +2334,15 @@
       "id": "phy_exp_15",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "In Stoic physics, why can two bodies NOT occupy the exact same place by mere 'juxtaposition' (parathesis), yet pneuma can permeate matter via 'total blending' (krasis di' holōn)?",
+      "prompt": "In Stoic physics, why can two bodies NOT occupy the exact same place by mere 'juxtaposition' (*parathesis*), yet *pneuma* can permeate matter via 'total blending' (*krasis di' holōn*)?",
       "options": [
         "Total blending lets bodies interpenetrate through the same volume while keeping distinct traits",
         "Total blending merges two bodies into one new substance with no separable traits",
         "Juxtaposition blends two bodies throughout while leaving their surfaces untouched",
-        "Total blending reduces active pneuma to an incorporeal presence inside matter"
+        "Total blending reduces active *pneuma* to an incorporeal presence inside matter"
       ],
       "answer": 0,
-      "explanation": "Chrysippus's doctrine of krasis di' holōn was a signature physics innovation designed to explain co-extension without mutual destruction.",
+      "explanation": "Chrysippus's doctrine of *krasis di' holōn* was a signature physics innovation designed to explain co-extension without mutual destruction.",
       "audio": null
     },
     {
@@ -2365,15 +2364,15 @@
       "id": "phy_exp_17",
       "domain": "physics",
       "tag": "Physics & Cosmology",
-      "prompt": "In Stoic physics, how is a human's rational soul (logikē psychē) related to the divine Logos of the universe?",
+      "prompt": "In Stoic physics, how is a human's rational soul (*logikē psychē*) related to the divine Logos of the universe?",
       "options": [
-        "As an offshoot (apospasma) of cosmic Logos, sharing rational kinship with all humans",
-        "As a distinct rational pneuma formed independently of cosmic Logos at birth",
+        "As an offshoot (*apospasma*) of cosmic Logos, sharing rational kinship with all humans",
+        "As a distinct rational *pneuma* formed independently of cosmic Logos at birth",
         "As a temporary state of bodily tension without direct kinship to cosmic Logos",
         "As a partial reflection of Logos that becomes identical to it only in the Sage"
       ],
       "answer": 0,
-      "explanation": "Because human reason is akin to cosmic Logos, aligning our judgment with reason is also aligning with Nature (physis).",
+      "explanation": "Because human reason is akin to cosmic Logos, aligning our judgment with reason is also aligning with Nature (*physis*).",
       "audio": null
     },
     {
@@ -2382,20 +2381,20 @@
       "tag": "Physics & Cosmology",
       "prompt": "What happens to the human soul after death according to Cleanthes and Chrysippus (as summarized in ancient testimonies)?",
       "options": [
-        "As corporeal pneuma, it persists for a time before dispersing into the cosmos",
-        "It dissolves immediately at death because pneuma cannot hold together without breath",
+        "As corporeal *pneuma*, it persists for a time before dispersing into the cosmos",
+        "It dissolves immediately at death because *pneuma* cannot hold together without breath",
         "It survives intact across cosmic cycles regardless of its pneumatic tension",
         "It passes into a new body through reincarnation across successive lifetimes"
       ],
       "answer": 0,
-      "explanation": "Because the soul is physical pneuma, its post-mortem duration was debated within the Early Stoa—while neither made immortality the basis of ethics.",
+      "explanation": "Because the soul is physical *pneuma*, its post-mortem duration was debated within the Early Stoa—while neither made immortality the basis of ethics.",
       "audio": null
     },
     {
       "id": "phy_case_exp_14",
       "domain": "physics",
       "tag": "Case Study",
-      "prompt": "Watching a sudden downpour soak a garden bed right after you finished tidying it, how does a Stoic view the rain through pronoia and sympatheia?",
+      "prompt": "Watching a sudden downpour soak a garden bed right after you finished tidying it, how does a Stoic view the rain through *pronoia* and *sympatheia*?",
       "options": [
         "See it within the natural order of the Whole and adapt calmly without annoyance",
         "Treat the disruption as a dispreferred indifferent that undoes your effort",
@@ -2403,7 +2402,7 @@
         "Focus on restoring the tidy bed while setting aside broader cosmic considerations"
       ],
       "answer": 0,
-      "explanation": "What inconveniences one small plan often serves the broader web of Nature (physis).",
+      "explanation": "What inconveniences one small plan often serves the broader web of Nature (*physis*).",
       "audio": null
     },
     {
@@ -2412,13 +2411,13 @@
       "tag": "Concept",
       "prompt": "Why is Stoicism named after a building rather than its founder Zeno of Citium?",
       "options": [
-        "Zeno and his followers taught publicly beneath the Stoa Poikile ('Painted Porch') in Athens",
+        "Zeno and his followers taught publicly beneath the *Stoa Poikile* ('Painted Porch') in Athens",
         "Zeno asked students to avoid naming the school after him until after his death",
         "The school received imperial patronage to hold lectures inside a civic temple",
         "Stoa designated a secluded countryside estate outside the city walls"
       ],
       "answer": 0,
-      "explanation": "Originally called 'Zenonians,' the school soon took its name from the Stoa Poikile—a public colonnade decorated with historical battle murals right in Athens's civic square.",
+      "explanation": "Originally called 'Zenonians,' the school soon took its name from the *Stoa Poikile*—a public colonnade decorated with historical battle murals right in Athens's civic square.",
       "audio": null
     },
     {
@@ -2478,7 +2477,7 @@
         "Ancient Stoics kept their core teachings restricted to a small circle of Roman elites"
       ],
       "answer": 0,
-      "explanation": "Apatheia means freedom from irrational, destructive passions (pathē)—not cold apathy.",
+      "explanation": "Apatheia means freedom from irrational, destructive passions (*pathē*)—not cold apathy.",
       "audio": null
     },
     {
@@ -2545,7 +2544,7 @@
       "id": "u1_n2_q5",
       "domain": "history",
       "tag": "Concept",
-      "prompt": "Stoics acknowledged that a perfected Sage (sophos) is extraordinarily rare. What Greek term describes an everyday student actively training toward wisdom?",
+      "prompt": "Stoics acknowledged that a perfected Sage (*sophos*) is extraordinarily rare. What Greek term describes an everyday student actively training toward wisdom?",
       "options": [
         "Prokoptōn (student actively training toward wisdom)",
         "Sophos (perfected Sage of unshakeable wisdom)",
@@ -2553,7 +2552,7 @@
         "Skeptikos (Academic inquirer suspending judgment)"
       ],
       "answer": 0,
-      "explanation": "Stoic ethics is crafted specifically for prokoptontes (Latin: proficientes)—learners steadily refining their judgments day by day.",
+      "explanation": "Stoic ethics is crafted specifically for *prokoptontes* (Latin: *proficientes*)—learners steadily refining their judgments day by day.",
       "audio": null
     },
     {
@@ -2637,10 +2636,10 @@
       "tag": "Concept",
       "prompt": "Which Latin term did Cicero or Seneca use to render the Greek Stoic keyword **ἀρετή (aretē)**?",
       "options": [
-        "virtus (moral excellence)",
-        "officium (appropriate action / duty)",
-        "conciliatio (natural affinity)",
-        "principale (ruling center of the soul)"
+        "*virtus* (moral excellence)",
+        "*officium* (appropriate action / duty)",
+        "*conciliatio* (natural affinity)",
+        "*principale* (ruling center of the soul)"
       ],
       "answer": 0,
       "explanation": "Mastering both vocabularies bridges Hellenistic Greek Stoicism and Roman Latin treatises.",
@@ -2667,10 +2666,10 @@
       "tag": "Concept",
       "prompt": "Using Greek prefix clues: 'syn-' means 'together' and 'eu-' means 'good/well.' Which pair accurately decodes both Stoic terms?",
       "options": [
-        "synkatathesis = assent ('putting together in the mind'); eupatheiai = rational good feelings",
-        "synkatathesis = cosmic conflagration; eupatheiai = involuntary startle reactions",
-        "synkatathesis = suspension of judgment; eupatheiai = preferred external advantages",
-        "synkatathesis = shared cosmic kinship; eupatheiai = everyday appropriate duties"
+        "*synkatathesis* = assent ('putting together in the mind'); *eupatheiai* = rational good feelings",
+        "*synkatathesis* = cosmic conflagration; *eupatheiai* = involuntary startle reactions",
+        "*synkatathesis* = suspension of judgment; *eupatheiai* = preferred external advantages",
+        "*synkatathesis* = shared cosmic kinship; *eupatheiai* = everyday appropriate duties"
       ],
       "answer": 0,
       "explanation": "Prefixes act as built-in signposts across Greek philosophical vocabulary.",
@@ -2682,7 +2681,7 @@
       "tag": "Case Study",
       "prompt": "After reading a chapter on Stoic ethics, a student asks Epictetus how to actually change deeply ingrained habits of anger and worry. What does Epictetus emphasize?",
       "options": [
-        "Pairing theoretical study with daily cognitive exercises (askēsis) and self-review",
+        "Pairing theoretical study with daily cognitive exercises (*askēsis*) and self-review",
         "Mastering technical definitions first so arguments are easy to win in discussion",
         "Stepping back from demanding social roles until emotional habits are steadier",
         "Focusing on external habits first so inner judgments settle down on their own"
@@ -2772,7 +2771,7 @@
       "tag": "History & Lineage",
       "prompt": "What carbonized papyrus roll discovered at Herculaneum preserves part of Chrysippus's technical treatise *Logical Questions* (*Logika Zētēmata*)?",
       "options": [
-        "PHerc. 307 (from the Villa of the Papyri)",
+        "PHerc. 307 (Herculaneum papyrus)",
         "Codex Vaticanus Graecus 1950",
         "The Strasbourg Papyrus",
         "The Oxyrhynchus Hymn"
@@ -2853,7 +2852,7 @@
         "Posidonius of Apamea"
       ],
       "answer": 0,
-      "explanation": "A student of both Zeno and Cleanthes, Sphaerus helped revive traditional Spartan communal training (agōgē) and wrote on definitions and ethics.",
+      "explanation": "A student of both Zeno and Cleanthes, Sphaerus helped revive traditional Spartan communal training (*agōgē*) and wrote on definitions and ethics.",
       "audio": null
     },
     {
@@ -2883,7 +2882,7 @@
         "It survives on an inscribed bronze tablet recovered from Roman Britain"
       ],
       "answer": 0,
-      "explanation": "Preserved by Stobaeus, the 39-line hexameter hymn addresses Zeus as cosmic Law (koinos nomos) guiding all things toward harmony.",
+      "explanation": "Preserved by Stobaeus, the 39-line hexameter hymn addresses Zeus as cosmic Law (*koinos nomos*) guiding all things toward harmony.",
       "audio": null
     },
     {
@@ -2892,7 +2891,7 @@
       "tag": "History & Lineage",
       "prompt": "Which bitter philosophical rival in the 3rd–2nd century BCE challenged Chrysippus's criterion of cognitive impressions (*phantasiai katalēptikai*), forcing Chrysippus to fortify Stoic epistemology?",
       "options": [
-        "The Academic Skeptics (led by Arcesilaus and later Carneades)",
+        "The Academic Skeptics (Arcesilaus and Carneades)",
         "The Epicureans of the Garden",
         "The Pythagoreans of southern Italy",
         "The Peripatetic commentators of Alexandria"
@@ -2937,13 +2936,13 @@
       "tag": "History & Lineage",
       "prompt": "How did Panaetius of Rhodes modify traditional Early Stoic cosmology and ethics?",
       "options": [
-        "He doubted cosmic conflagration (ekpyrōsis) and emphasized practical social roles",
+        "He doubted cosmic conflagration (*ekpyrōsis*) and emphasized practical social roles",
         "He treated external prosperity as a component of flourishing alongside virtue",
         "He advised withdrawing from public life when political offices required compromise",
         "He separated ethical training from theoretical inquiry into logic and physics"
       ],
       "answer": 0,
-      "explanation": "Panaetius's four-persona theory of social roles directly shaped Books 1 and 2 of Cicero's De Officiis.",
+      "explanation": "Panaetius's four-persona theory of social roles directly shaped Books 1 and 2 of Cicero's *De Officiis*.",
       "audio": null
     },
     {
@@ -2984,7 +2983,7 @@
       "options": [
         "They drew on Stoic moral autonomy and civic duty to resist imperial tyranny",
         "They campaigned to replace Greek philosophical instruction with Roman law",
-        "They sought to restore the Athenian Stoa Poikile as a center of political rule",
+        "They sought to restore the Athenian *Stoa Poikile* as a center of political rule",
         "They rejected Epictetus's boundary between things up to us and not up to us"
       ],
       "answer": 0,
@@ -2997,13 +2996,13 @@
       "tag": "History & Lineage",
       "prompt": "Which Stoic poet, a close friend of Persius and student of Cornutus, died under Nero after writing the epic *Pharsalia*—in which Cato the Younger declares that Jupiter is wherever we look and wherever we move?",
       "options": [
-        "Lucan (Seneca's nephew and author of Pharsalia)",
+        "Lucan (Seneca's nephew and author of *Pharsalia*)",
         "Horace (Roman lyric poet and author of the Odes)",
-        "Lucretius (Roman Epicurean poet of De Rerum Natura)",
+        "Lucretius (Roman Epicurean poet of *De Rerum Natura*)",
         "Ovid (Roman poet of the Metamorphoses and Fasti)"
       ],
       "answer": 0,
-      "explanation": "In Book 9 of Lucan's Pharsalia, Cato refuses to consult an oracle, embodying the Stoic conviction that divine reason dwells within conscience.",
+      "explanation": "In Book 9 of Lucan's *Pharsalia*, Cato refuses to consult an oracle, embodying the Stoic conviction that divine reason dwells within conscience.",
       "audio": null
     },
     {
@@ -3042,13 +3041,13 @@
       "tag": "History & Lineage",
       "prompt": "Who were the two Stoic teachers who most deeply shaped the young Marcus Aurelius, as honored in Book 1 of the *Meditations*?",
       "options": [
-        "Junius Rusticus (who lent Marcus Epictetus's notes) and Apollonius of Chalcedon",
+        "Junius Rusticus and Apollonius of Chalcedon",
         "Panaetius of Rhodes and Posidonius of Apamea",
         "Chrysippus of Soli and Diogenes of Babylon",
         "Musonius Rufus and Hierocles of Alexandria"
       ],
       "answer": 0,
-      "explanation": "In Meditations I.7–8, Marcus thanks Rusticus for introducing him to Epictetus's notes and Apollonius for modeling unwavering steadiness.",
+      "explanation": "In *Meditations* I.7–8, Marcus thanks Rusticus for introducing him to Epictetus's notes and Apollonius for modeling unwavering steadiness.",
       "audio": null
     },
     {
@@ -3093,7 +3092,7 @@
         "Persaeus of Citium (Early Stoic pupil of Zeno)"
       ],
       "answer": 0,
-      "explanation": "Simplicius valued Epictetus's Enchiridion as an indispensable ethical preparation for every serious student of philosophy.",
+      "explanation": "Simplicius valued Epictetus's *Enchiridion* as an indispensable ethical preparation for every serious student of philosophy.",
       "audio": null
     },
     {
@@ -3132,7 +3131,7 @@
       "tag": "Case Study",
       "prompt": "You are starting a long-term study habit—whether reading *Meditations*, learning a language, or practicing daily reflection—and miss two days because of a busy week. How would a Stoic coach you?",
       "options": [
-        "Resume steadily today as a progressor (prokoptōn) rather than dwelling on missed days",
+        "Resume steadily today as a progressor (*prokoptōn*) rather than dwelling on missed days",
         "Treat the break as a reason to reset your routine at the start of next month",
         "Tighten your schedule sharply so future busy weeks cannot interrupt the habit",
         "Treat the gap as evidence that daily practice only helps when kept unbroken"
@@ -3149,12 +3148,11 @@
       "options": [
         "Active rational principle ordering the cosmos and human reason",
         "Withholding assent when an impression is unclear or unverified",
-        "Corporeal pneuma in animals enabling perception and impulse",
+        "Corporeal *pneuma* in animals enabling perception and impulse",
         "Incorporeal meaning expressed by speech and grasped by mind"
       ],
       "answer": 0,
-      "explanation": "The active, rational, providential principle organizing the cosmos, as well as the rational faculty in human beings. Translation trap: Often reduced to 'word' or 'logic,' missing its cosmic meaning as the living, immanent intelligence of Nature.",
-      "audio": "audio/greek/grc_logos.mp3",
+      "explanation": "The active, immanent rational principle organizing the cosmos and manifesting in human reason. Translation trap: Often reduced to 'word' or 'logic,' missing its role as the living, immanent intelligence within Nature.",
       "greekId": "logos"
     },
     {
@@ -3169,8 +3167,7 @@
         "Finite rationally ordered living universe governed by divine Logos"
       ],
       "answer": 0,
-      "explanation": "The ruling center of the human soul responsible for impressions, assent, impulse, and rational judgment. Translation trap: Translating it merely as 'brain' misses that Stoics understood it as a dynamic center of fiery-airy pneuma governing character.",
-      "audio": "audio/greek/grc_hegemonikon.mp3",
+      "explanation": "The ruling center of the human soul responsible for impressions, assent, impulse, and rational judgment. Translation trap: Translating it merely as 'mind' or 'brain' obscures its executive role governing character and the rest of the soul's *pneuma*.",
       "greekId": "hegemonikon"
     },
     {
@@ -3185,8 +3182,7 @@
         "Immanent rational foresight ordering the cosmos as a whole"
       ],
       "answer": 0,
-      "explanation": "Epictetus's core term for our moral character, volition, and capacity to choose how we respond to impressions. Translation trap: Translating it simply as 'choice' understates its weight as your enduring moral character and the sole thing truly 'up to us.'",
-      "audio": "audio/greek/grc_prohairesis.mp3",
+      "explanation": "Epictetus's core term for our enduring moral character, volition, and capacity to choose how we respond to impressions—the sole domain strictly 'up to us.' Translation trap: Rendering it simply as 'choice' or 'free will' misses that *prohairesis* is an enduring moral disposition shaped by habitual judgments rather than isolated whims.",
       "greekId": "prohairesis"
     },
     {
@@ -3201,8 +3197,7 @@
         "Unbroken chain of antecedent causes linking events in the cosmos"
       ],
       "answer": 0,
-      "explanation": "Any sensory perception or mental impression stamped upon the ruling center prior to judgment. Translation trap: Do not confuse with English 'fantasy'—in Stoic Logic, every sight, sound, or passing thought is a phantasia.",
-      "audio": "audio/greek/grc_phantasia.mp3",
+      "explanation": "Any sensory perception or mental impression stamped upon the ruling center prior to judgment. Translation trap: Do not confuse with English 'fantasy'—every sight, sound, or passing thought is a *phantasia* before assent, and even a cognitive impression requires rational assent to become firm knowledge (*epistēmē*).",
       "greekId": "phantasia"
     },
     {
@@ -3217,8 +3212,7 @@
         "Periodic cosmic renewal when the universe resolves into crafting fire"
       ],
       "answer": 0,
-      "explanation": "The voluntary act by which the ruling center endorses an impression as true or appropriate. Translation trap: Often overlooked in casual summaries, yet it is the exact hinge between automatic impression and moral responsibility.",
-      "audio": "audio/greek/grc_synkatathesis.mp3",
+      "explanation": "The voluntary act by which the ruling center endorses an impression as true or appropriate. Translation trap: Impressions arrive automatically, whereas assent is voluntary and forms the exact hinge of moral agency and responsibility.",
       "greekId": "synkatathesis"
     },
     {
@@ -3233,8 +3227,7 @@
         "Physical interdependence across parts of the unified cosmos"
       ],
       "answer": 0,
-      "explanation": "Firm cognitive grasp of a clear, accurate impression—illustrated by Zeno closing his hand into a fist. Translation trap: It is not yet full wisdom (epistēmē), which requires an unshakeable web of grasped truths.",
-      "audio": "audio/greek/grc_katalepsis.mp3",
+      "explanation": "Firm cognitive grasp of a clear, accurate impression—illustrated by Zeno closing his hand into a fist. Translation trap: It is not yet full wisdom (*epistēmē*), which requires an unshakeable system of grasped truths.",
       "greekId": "katalepsis"
     },
     {
@@ -3250,7 +3243,6 @@
       ],
       "answer": 0,
       "explanation": "Secure, systematic knowledge that cannot be shaken by argument—possessed completely by the Sage. Translation trap: Broader than modern 'science'; it signifies moral and rational certainty anchored in cosmic truth.",
-      "audio": "audio/greek/grc_episteme.mp3",
       "greekId": "episteme"
     },
     {
@@ -3261,12 +3253,11 @@
       "options": [
         "Withholding assent when an impression is unclear or unverified",
         "Active rational principle ordering the cosmos and human reason",
-        "Corporeal pneuma in animals enabling perception and impulse",
+        "Corporeal *pneuma* in animals enabling perception and impulse",
         "Enduring flourishing and smooth flow of life grounded in virtue"
       ],
       "answer": 0,
-      "explanation": "Withholding assent when an impression is unclear, hasty, or unverified. Translation trap: Not cynical paralysis—it is the disciplined pause that prevents false beliefs and emotional overreaction.",
-      "audio": "audio/greek/grc_epoche.mp3",
+      "explanation": "Withholding assent when an impression is unclear, hasty, or unverified. Translation trap: In Stoicism, *epochē* is a targeted cognitive pause on unverified impressions—not cynical paralysis or permanent skepticism about all reality.",
       "greekId": "epoche"
     },
     {
@@ -3281,8 +3272,7 @@
         "Moral and rational excellence—the sole intrinsic Good"
       ],
       "answer": 0,
-      "explanation": "Continuous, vigilant mindfulness over one's ruling center and incoming impressions. Translation trap: Unlike passive relaxation, prosochē is active ethical alertness to how you are judging the present moment.",
-      "audio": "audio/greek/grc_prosoche.mp3",
+      "explanation": "Continuous, vigilant mindfulness over one's ruling center and incoming impressions. Translation trap: Not passive relaxation; it is active ethical vigilance over how you are judging the present moment.",
       "greekId": "prosoche"
     },
     {
@@ -3294,11 +3284,10 @@
         "Operative belief or value judgment held by the ruling center",
         "Passive unqualified matter shaped by active Logos in the cosmos",
         "Immanent rational foresight ordering the cosmos as a whole",
-        "What is morally admirable and good—interchangeable with aretē"
+        "What is morally admirable and good—interchangeable with *aretē*"
       ],
       "answer": 0,
-      "explanation": "An underlying value judgment or operative belief held by the ruling center that shapes emotions and actions. Translation trap: Does not mean rigid religious decree; in Epictetus, your dogmata are your own habitual assumptions.",
-      "audio": "audio/greek/grc_dogma.mp3",
+      "explanation": "An underlying value judgment or operative belief held by the ruling center that shapes emotions and actions. Translation trap: Strip away modern connotations of rigid ecclesiastical decree; in Stoicism, *dogmata* are your own foundational operative judgments.",
       "greekId": "dogma"
     },
     {
@@ -3313,8 +3302,7 @@
         "Moral corruption and irrationality—the sole true evil"
       ],
       "answer": 0,
-      "explanation": "The psychological movement toward action generated in adults when the ruling center assents to a practical impression. Translation trap: Do not confuse with modern 'hormones' or blind animal urges; rational human hormē follows assent.",
-      "audio": "audio/greek/grc_horme.mp3",
+      "explanation": "The psychological movement toward action generated in adults when the ruling center assents to a practical impression. Translation trap: Do not confuse with modern 'hormones' or blind animal urges; rational human *hormē* follows assent.",
       "greekId": "horme"
     },
     {
@@ -3329,8 +3317,7 @@
         "Virtue of discerning good, bad, and indifferent in action"
       ],
       "answer": 0,
-      "explanation": "The incorporeal propositional meaning expressed by spoken words and grasped by a rational mind. Translation trap: Distinct from both the physical sound waves spoken and the physical object referred to.",
-      "audio": "audio/greek/grc_lekton.mp3",
+      "explanation": "The incorporeal propositional meaning expressed by spoken words and grasped by a rational mind. Translation trap: Distinct from both the physical vocal sound waves spoken and the physical object referred to.",
       "greekId": "lekton"
     },
     {
@@ -3345,8 +3332,7 @@
         "Virtue of steadfast endurance and knowing what to endure or fear"
       ],
       "answer": 0,
-      "explanation": "A complete sayable (lekton) that is either true or false and serves as a building block in Chrysippean syllogisms. Translation trap: Does not mean an unproven mathematical 'axiom'; any true-or-false declarative statement is an axiōma.",
-      "audio": "audio/greek/grc_axioma.mp3",
+      "explanation": "A complete sayable (*lekton*) that is either true or false and serves as a building block in Chrysippean syllogisms. Translation trap: Does not mean an unproven mathematical 'axiom'; any true-or-false declarative statement is an *axiōma*.",
       "greekId": "axioma"
     },
     {
@@ -3362,7 +3348,6 @@
       ],
       "answer": 0,
       "explanation": "Step-by-step rational deliberation and reasoning through propositions. Translation trap: Captures active, sequential reasoning rather than passive daydreaming.",
-      "audio": "audio/greek/grc_dianoia.mp3",
       "greekId": "dianoia"
     },
     {
@@ -3372,13 +3357,12 @@
       "prompt": "What does the Stoic term **νοῦς** (*nous*, lit. \"mind, intellect, intelligence\") signify?",
       "options": [
         "Rational intelligence operating in the cosmos and human mind",
-        "Corporeal pneuma in animals enabling perception and impulse",
+        "Corporeal *pneuma* in animals enabling perception and impulse",
         "Enduring flourishing and smooth flow of life grounded in virtue",
         "Virtue of self-command, balance, and discernment over desires"
       ],
       "answer": 0,
-      "explanation": "Rational intelligence—both cosmic Mind permeating the universe and the rational intellect within humans. Translation trap: In Stoicism, nous is not a disembodied ghost; it is rational pneuma operating within the cosmos.",
-      "audio": "audio/greek/grc_nous.mp3",
+      "explanation": "Rational intelligence—both cosmic Mind permeating the universe and the rational intellect within humans. Translation trap: In Stoicism, *nous* is not a disembodied ghost; it is rational *pneuma* operating within the cosmos.",
       "greekId": "nous"
     },
     {
@@ -3393,8 +3377,7 @@
         "External conditions that neither make a person virtuous nor vicious"
       ],
       "answer": 0,
-      "explanation": "Anything three-dimensional capable of acting upon something or being acted upon—the sole category of true existence (einai). Translation trap: Stoics included the soul, virtues, and pneuma among sōmata because they interact causally with the physical world.",
-      "audio": "audio/greek/grc_soma.mp3",
+      "explanation": "Anything three-dimensional capable of acting upon something or being acted upon—the sole category of true existence (*einai*). Translation trap: Stoics included the soul, virtues, and *pneuma* among *sōmata* because they interact causally with the physical world.",
       "greekId": "soma"
     },
     {
@@ -3405,12 +3388,11 @@
       "options": [
         "Passive unqualified matter shaped by active Logos in the cosmos",
         "Immanent rational foresight ordering the cosmos as a whole",
-        "What is morally admirable and good—interchangeable with aretē",
+        "What is morally admirable and good—interchangeable with *aretē*",
         "Preferred indifferents with positive selective value aligned with nature"
       ],
       "answer": 0,
       "explanation": "The passive, unqualified corporeal substrate upon which active Logos acts to form the cosmos. Translation trap: Never exists separately from Logos; matter and active reason are two inseparable aspects of one reality.",
-      "audio": "audio/greek/grc_hyle.mp3",
       "greekId": "hyle"
     },
     {
@@ -3425,8 +3407,7 @@
         "Dispreferred indifferents contrary to natural preference without moral evil"
       ],
       "answer": 0,
-      "explanation": "A dynamic physical mixture of fire and air pervading all matter and giving bodies cohesion, life, and rationality. Translation trap: Avoid translating as an 'immaterial spirit'; in Stoic physics, pneuma is a real, active physical body.",
-      "audio": "audio/greek/grc_pneuma.mp3",
+      "explanation": "A dynamic physical mixture of fire and air pervading all matter and giving bodies cohesion, life, and rationality. Translation trap: Avoid translating as an 'immaterial spirit'; in Stoic physics, *pneuma* is a real, active physical body.",
       "greekId": "pneuma"
     },
     {
@@ -3441,8 +3422,7 @@
         "Appropriate action or duty supported by sound rational justification"
       ],
       "answer": 0,
-      "explanation": "The inward-and-outward pneumatic tension that holds physical objects together and gives the soul moral strength. Translation trap: Moral courage was literally understood as strong pneumatic tension (eutonia) in the ruling center.",
-      "audio": "audio/greek/grc_tonos.mp3",
+      "explanation": "The inward-and-outward pneumatic tension that holds physical objects together and gives the soul moral strength. Translation trap: Moral courage was literally understood as strong pneumatic tension (*eutonia*) in the ruling center, while moral weakness (*atonia*) is a slackening of tension.",
       "greekId": "tonos"
     },
     {
@@ -3458,7 +3438,6 @@
       ],
       "answer": 0,
       "explanation": "The foundational level of pneumatic tension giving cohesion to stones and bones, and also an enduring moral disposition. Translation trap: Means an ingrained, stable state—not a casual 'habit' easily dropped.",
-      "audio": "audio/greek/grc_hexis.mp3",
       "greekId": "hexis"
     },
     {
@@ -3473,8 +3452,7 @@
         "Involuntary physiological startle or pang prior to assent"
       ],
       "answer": 0,
-      "explanation": "Both the rational ordering principle of the entire universe and the organic vital force governing growth in plants and living beings. Translation trap: Living 'according to physis' does not mean following crude animal instincts; human physis is rational and social.",
-      "audio": "audio/greek/grc_physis.mp3",
+      "explanation": "Both the rational ordering principle of the entire universe and the organic vital force governing growth in plants and living beings. Translation trap: Living 'according to physis' does not mean following crude animal instincts; human *physis* is rational and social.",
       "greekId": "physis"
     },
     {
@@ -3483,14 +3461,13 @@
       "tag": "Greek Term",
       "prompt": "What does the Stoic term **ψυχή** (*psychē*, lit. \"breath of life, soul\") signify?",
       "options": [
-        "Corporeal pneuma in animals enabling perception and impulse",
+        "Corporeal *pneuma* in animals enabling perception and impulse",
         "Enduring flourishing and smooth flow of life grounded in virtue",
         "Virtue of self-command, balance, and discernment over desires",
         "Irrational movement of soul caused by assenting to false value"
       ],
       "answer": 0,
-      "explanation": "The corporeal pneuma in animals and humans responsible for perception (phantasia) and impulse (hormē). Translation trap: Not an immortal, non-physical ghost; it is a warm, perceptive breath permeating the living body.",
-      "audio": "audio/greek/grc_psyche.mp3",
+      "explanation": "The corporeal *pneuma* in animals and humans responsible for perception (*phantasia*) and impulse (*hormē*). Translation trap: Not an immortal, non-physical ghost; it is a warm, perceptive breath permeating the living body.",
       "greekId": "psyche"
     },
     {
@@ -3505,8 +3482,7 @@
         "Clear-headed equanimity gained by uprooting destructive passions"
       ],
       "answer": 0,
-      "explanation": "The single, finite, rationally ordered living universe governed by divine Logos. Translation trap: Retains the root sense of beauty and harmonious order (whence English 'cosmetic').",
-      "audio": "audio/greek/grc_kosmos.mp3",
+      "explanation": "The single, finite, rationally ordered living universe governed by divine Logos. Translation trap: Retains the root sense of beauty and harmonious order (whence English 'cosmetic'), distinct from infinite void outside it.",
       "greekId": "kosmos"
     },
     {
@@ -3516,13 +3492,12 @@
       "prompt": "What does the Stoic term **πρόνοια** (*pronoia*, lit. \"forethought, providence\") signify?",
       "options": [
         "Immanent rational foresight ordering the cosmos as a whole",
-        "What is morally admirable and good—interchangeable with aretē",
+        "What is morally admirable and good—interchangeable with *aretē*",
         "Preferred indifferents with positive selective value aligned with nature",
         "Rational affective state rooted in truth and virtue"
       ],
       "answer": 0,
-      "explanation": "The immanent rational foresight with which Logos orders the cosmos for the coherence of the Whole. Translation trap: Does not imply supernatural miracles suspending nature; pronoia works through unbroken natural causality.",
-      "audio": "audio/greek/grc_pronoia.mp3",
+      "explanation": "The immanent rational foresight with which Logos orders the cosmos for the coherence of the Whole. Translation trap: Stoic *pronoia* is immanent rational order working through unbroken natural causality, not arbitrary supernatural intervention from outside the cosmos.",
       "greekId": "pronoia"
     },
     {
@@ -3538,7 +3513,6 @@
       ],
       "answer": 0,
       "explanation": "The unbroken chain of antecedent causes linking every event in the cosmos. Translation trap: Compatibilist rather than fatalistic: our own internal character remains the primary cause of our choices.",
-      "audio": "audio/greek/grc_heimarmene.mp3",
       "greekId": "heimarmene"
     },
     {
@@ -3554,7 +3528,6 @@
       ],
       "answer": 0,
       "explanation": "The periodic cosmic renewal at the end of a Great Year when the universe resolves into pure crafting fire before regenerating. Translation trap: Viewed by Early Stoics as purification and rebirth rather than tragic destruction.",
-      "audio": "audio/greek/grc_ekpyrosis.mp3",
       "greekId": "ekpyrosis"
     },
     {
@@ -3569,8 +3542,7 @@
         "Rational goodwill and wishing genuine good to others"
       ],
       "answer": 0,
-      "explanation": "The physical interconnectedness of all parts of the unified cosmos—such as the moon governing ocean tides. Translation trap: Much broader than emotional 'sympathy' or pity; it denotes real causal interdependence across the universe.",
-      "audio": "audio/greek/grc_sympatheia.mp3",
+      "explanation": "The physical interconnectedness of all parts of the unified cosmos—such as the moon governing ocean tides. Translation trap: Much broader than sentimental 'sympathy' or pity; it denotes real causal interdependence across the universe.",
       "greekId": "sympatheia"
     },
     {
@@ -3585,8 +3557,7 @@
         "Natural impulse from self-preservation toward human kinship"
       ],
       "answer": 0,
-      "explanation": "The supreme purpose of human life: living in agreement with Nature (homologoumenōs tē physei zēn). Translation trap: Means ultimate fulfillment and aim, not merely stopping or finishing.",
-      "audio": "audio/greek/grc_telos.mp3",
+      "explanation": "The supreme purpose of human life: living in agreement with Nature (*homologoumenōs tē physei zēn*). Translation trap: Not a distant finish line or retirement state, but the organizing purpose fulfilled in every virtuous act now.",
       "greekId": "telos"
     },
     {
@@ -3601,8 +3572,7 @@
         "Ideal of a human being with completely perfected reason and virtue"
       ],
       "answer": 0,
-      "explanation": "True human flourishing and a smooth flow of life achieved solely through virtue. Translation trap: Translating as 'happiness' suggests fleeting mood; eudaimonia is an enduring state of rational excellence.",
-      "audio": "audio/greek/grc_eudaimonia.mp3",
+      "explanation": "True human flourishing and a smooth flow of life achieved solely through virtue. Translation trap: Translating as 'happiness' suggests a fleeting mood; *eudaimonia* is an enduring state of rational excellence across a whole life.",
       "greekId": "eudaimonia"
     },
     {
@@ -3617,8 +3587,7 @@
         "Student steadily training judgments and habits toward wisdom"
       ],
       "answer": 0,
-      "explanation": "Moral and rational excellence—the sole intrinsic Good in Stoic ethics. Translation trap: Free of Victorian prudishness; aretē is fulfilling your highest function as a rational, social human being.",
-      "audio": "audio/greek/grc_arete.mp3",
+      "explanation": "Moral and rational excellence—the sole intrinsic Good in Stoic ethics. Translation trap: Strip away Victorian moralizing; *aretē* means fulfilling one's function as a rational, social human being at peak excellence.",
       "greekId": "arete"
     },
     {
@@ -3627,14 +3596,13 @@
       "tag": "Greek Term",
       "prompt": "What does the Stoic term **καλόν** (*kalon*, lit. \"beautiful, noble, honorable\") signify?",
       "options": [
-        "What is morally admirable and good—interchangeable with aretē",
+        "What is morally admirable and good—interchangeable with *aretē*",
         "Preferred indifferents with positive selective value aligned with nature",
         "Rational affective state rooted in truth and virtue",
         "Daily cognitive and behavioral training turning theory into character"
       ],
       "answer": 0,
-      "explanation": "What is morally admirable and intrinsically good—used interchangeably with aretē. Translation trap: Links moral goodness directly with aesthetic harmony and nobility.",
-      "audio": "audio/greek/grc_kalon.mp3",
+      "explanation": "What is morally admirable and intrinsically good—used interchangeably with *aretē*. Translation trap: Links moral goodness directly with aesthetic harmony and nobility.",
       "greekId": "kalon"
     },
     {
@@ -3649,8 +3617,7 @@
         "Natural general concepts refined through philosophy for particular cases"
       ],
       "answer": 0,
-      "explanation": "Moral corruption and irrationality—the only true evil in Stoicism. Translation trap: External pain, poverty, or illness are never kakia; only voluntary corruption of character is.",
-      "audio": "audio/greek/grc_kakia.mp3",
+      "explanation": "Moral corruption and irrationality—the only true evil in Stoicism. Translation trap: External pain, illness, poverty, and death are dispreferred indifferents, never truly *kakia* (evils); only voluntary corruption of character is.",
       "greekId": "kakia"
     },
     {
@@ -3665,8 +3632,7 @@
         "Evaluative belief or supposition formed about an impression"
       ],
       "answer": 0,
-      "explanation": "The cardinal virtue of knowing what is genuinely good, bad, and indifferent in concrete situations. Translation trap: Not abstract trivia; it is lived practical judgment.",
-      "audio": "audio/greek/grc_phronesis.mp3",
+      "explanation": "The cardinal virtue of knowing what is genuinely good, bad, and indifferent in concrete situations. Translation trap: Not abstract trivia; it is lived ethical discernment in action, distinct from broader *sophia* (wisdom of things divine and human).",
       "greekId": "phronesis"
     },
     {
@@ -3682,7 +3648,6 @@
       ],
       "answer": 0,
       "explanation": "The cardinal virtue of steadfast endurance and knowledge of what is truly to be feared (vice) versus endured (external hardship). Translation trap: Applies equally to quiet moral integrity under pressure as to physical danger.",
-      "audio": "audio/greek/grc_andreia.mp3",
       "greekId": "andreia"
     },
     {
@@ -3697,8 +3662,7 @@
         "Practical selective value of preferred indifferents aligned with nature"
       ],
       "answer": 0,
-      "explanation": "The cardinal virtue of rendering each person their due and serving the common good of human society. Translation trap: Grounded in natural human kinship (oikeiōsis), not mere legal compliance.",
-      "audio": "audio/greek/grc_dikaiosyne.mp3",
+      "explanation": "The cardinal virtue of rendering each person their due and serving the common good of human society. Translation trap: Grounded in natural human kinship (*oikeiōsis*), not mere legal compliance.",
       "greekId": "dikaiosyne"
     },
     {
@@ -3714,7 +3678,6 @@
       ],
       "answer": 0,
       "explanation": "The cardinal virtue of rational self-command, balance, and discernment over desires and impulses. Translation trap: Literally 'soundness of mind,' far richer than grim self-denial.",
-      "audio": "audio/greek/grc_sophrosyne.mp3",
       "greekId": "sophrosyne"
     },
     {
@@ -3729,8 +3692,7 @@
         "Excessive impulse toward something falsely judged to be good"
       ],
       "answer": 0,
-      "explanation": "External conditions (health, wealth, reputation, life, death) that neither guarantee virtue nor corrupt character. Translation trap: Does NOT mean 'unimportant'—externals are the raw material through which we practice virtue.",
-      "audio": "audio/greek/grc_adiaphora.mp3",
+      "explanation": "External conditions (health, wealth, reputation, life, death) that neither guarantee virtue nor corrupt character. Translation trap: 'Indifferent' does not mean 'worthless' or 'to be ignored'—externals are the raw material through which we practice virtue.",
       "greekId": "adiaphora"
     },
     {
@@ -3746,7 +3708,6 @@
       ],
       "answer": 0,
       "explanation": "Preferred indifferents (such as health, friendship, and adequate resources) that hold positive selective value aligned with nature. Translation trap: Rational to select when virtue allows, yet never mistaken for true moral Good.",
-      "audio": "audio/greek/grc_proegmena.mp3",
       "greekId": "proegmena"
     },
     {
@@ -3761,8 +3722,7 @@
         "Enduring moral character shaped over time through repeated choices"
       ],
       "answer": 0,
-      "explanation": "Dispreferred indifferents (such as illness, poverty, or slander) that run counter to natural preference without being moral evils. Translation trap: Reasonable to avoid when honorable, yet fully bearable without losing eudaimonia.",
-      "audio": "audio/greek/grc_apoproegmena.mp3",
+      "explanation": "Dispreferred indifferents (such as illness, poverty, or slander) that run counter to natural preference without being moral evils. Translation trap: Reasonable to avoid when honorable, yet fully bearable without losing *eudaimonia*.",
       "greekId": "apoproegmena"
     },
     {
@@ -3777,8 +3737,7 @@
         "Morally admirable and honorable quality of virtue and right action"
       ],
       "answer": 0,
-      "explanation": "An appropriate action or social duty that admits of a sound rational justification given our human nature and roles. Translation trap: Practiced daily by moral progressors (prokoptontes), even before achieving the Sage's perfection.",
-      "audio": "audio/greek/grc_kathekon.mp3",
+      "explanation": "An appropriate action or social duty that admits of a sound rational justification given our human nature and roles. Translation trap: Practiced daily by moral progressors (*prokoptontes*), even before achieving the Sage's perfection.",
       "greekId": "kathekon"
     },
     {
@@ -3793,8 +3752,7 @@
         "Deep-seated chronic distortion of evaluative judgment"
       ],
       "answer": 0,
-      "explanation": "A perfected right action performed from the Sage's unshakeable, virtuous disposition. Translation trap: Distinguished from an ordinary kathēkon by the perfected inner wisdom motivating it.",
-      "audio": "audio/greek/grc_katorthoma.mp3",
+      "explanation": "A perfected right action performed from the Sage's unshakeable, virtuous disposition. Translation trap: Distinguished from an ordinary *kathēkon* by the perfected inner wisdom motivating it.",
       "greekId": "katorthoma"
     },
     {
@@ -3809,8 +3767,7 @@
         "Local civic community and universal city of rational beings"
       ],
       "answer": 0,
-      "explanation": "An involuntary physiological startle, blush, or pang prior to rational assent—experienced even by the Sage. Translation trap: Not a moral failing; a passion (pathos) begins only if the mind assents to a false judgment afterward.",
-      "audio": "audio/greek/grc_propatheia.mp3",
+      "explanation": "An involuntary physiological startle, blush, or pang prior to rational assent—experienced even by the Sage. Translation trap: Even the Stoic Sage experiences *propatheiai*; they are natural physiological reflexes, not moral failures—a passion (*pathos*) begins only if the mind assents afterward.",
       "greekId": "propatheia"
     },
     {
@@ -3825,8 +3782,7 @@
         "Irrational expectation or judgment of a future evil"
       ],
       "answer": 0,
-      "explanation": "An irrational, excessive movement of the soul caused by assenting to a false value judgment about externals. Translation trap: Does not mean all feeling; it specifically denotes destructive emotions like rage, panic, envy, and grief.",
-      "audio": "audio/greek/grc_pathos.mp3",
+      "explanation": "An irrational, excessive movement of the soul caused by assenting to a false value judgment about externals. Translation trap: Stoics did not reject all feeling—they distinguished destructive *pathē* from rational good feelings (*eupatheiai*) and involuntary proto-passions (*propatheiai*).",
       "greekId": "pathos"
     },
     {
@@ -3841,8 +3797,7 @@
         "Physical or moral weakness from insufficient pneumatic tension"
       ],
       "answer": 0,
-      "explanation": "Clear-headed equanimity achieved by uprooting destructive passions (pathē). Translation trap: Never means cold modern 'apathy'—it clears space for rational joy, courage, and active goodwill.",
-      "audio": "audio/greek/grc_apatheia.mp3",
+      "explanation": "Clear-headed equanimity achieved by uprooting destructive passions (*pathē*). Translation trap: Never means cold modern 'apathy' or listlessness—it clears space for rational joy, courage, and active goodwill.",
       "greekId": "apatheia"
     },
     {
@@ -3857,8 +3812,7 @@
         "Immanent divine providence or active cosmic ordering principle"
       ],
       "answer": 0,
-      "explanation": "A rational emotional state grounded in truth and virtue—comprising joy, caution, and goodwill. Translation trap: Refutes the stereotype that Stoics sought to eliminate all emotion.",
-      "audio": "audio/greek/grc_eupatheia.mp3",
+      "explanation": "A rational emotional state grounded in truth and virtue—comprising joy, caution, and goodwill. Translation trap: Refutes the stereotype of the emotionless Stoic; virtue produces steady rational joy and benevolence.",
       "greekId": "eupatheia"
     },
     {
@@ -3873,8 +3827,7 @@
         "Unified finite ordered cosmos as a single living whole"
       ],
       "answer": 0,
-      "explanation": "The rational eupatheia of calm, serene gladness springing from virtuous character and living well. Translation trap: Contrasted with fleeting sensory pleasure (hēdonē), which depends on unstable externals.",
-      "audio": "audio/greek/grc_chara.mp3",
+      "explanation": "The rational *eupatheia* of calm, serene gladness springing from virtuous character and living well. Translation trap: Contrasted with fleeting sensory pleasure (*hēdonē*), which depends on unstable externals.",
       "greekId": "chara"
     },
     {
@@ -3889,8 +3842,7 @@
         "Outcomes causally bound up with choices within the order of Fate"
       ],
       "answer": 0,
-      "explanation": "The rational eupatheia of wise circumspection and reverence that guards against moral vice. Translation trap: Replaces anxious fear (phobos) of external misfortune with alert care for character.",
-      "audio": "audio/greek/grc_eulabeia.mp3",
+      "explanation": "The rational *eupatheia* of wise circumspection and reverence that guards against moral vice. Translation trap: Replaces anxious fear (*phobos*) of external misfortune with alert care for character.",
       "greekId": "eulabeia"
     },
     {
@@ -3905,8 +3857,7 @@
         "Deliberate mental rehearsal and steady philosophical practice"
       ],
       "answer": 0,
-      "explanation": "The rational eupatheia of benevolence, friendliness, and wishing genuine good to others. Translation trap: Replaces selfish craving (epithymia) with calm, generous goodwill.",
-      "audio": "audio/greek/grc_boulesis.mp3",
+      "explanation": "The rational *eupatheia* of benevolence, friendliness, and wishing genuine good to others. Translation trap: Replaces selfish craving (*epithymia*) with calm, generous goodwill.",
       "greekId": "boulesis"
     },
     {
@@ -3921,8 +3872,7 @@
         "Core philosophical principles kept ready at hand for daily action"
       ],
       "answer": 0,
-      "explanation": "The natural developmental impulse from self-preservation toward recognizing all rational human beings as kin. Translation trap: Derived from oikos (household); it grounds universal justice in natural human affinity.",
-      "audio": "audio/greek/grc_oikeiosis.mp3",
+      "explanation": "The natural developmental impulse from self-preservation toward recognizing all rational human beings as kin. Translation trap: Derived from *oikos* (household); it grounds universal justice in natural human affinity.",
       "greekId": "oikeiosis"
     },
     {
@@ -3937,8 +3887,7 @@
         "Pursuing preferred ends conditionally under a reserve clause"
       ],
       "answer": 0,
-      "explanation": "The Stoic ideal of a human being whose reason is completely perfected and whose character is unshakeably virtuous. Translation trap: Serves as a guiding North Star rather than a reason for beginners to feel discouraged.",
-      "audio": "audio/greek/grc_sophos.mp3",
+      "explanation": "The Stoic ideal of a human being whose reason is completely perfected and whose character is unshakeably virtuous. Translation trap: Serves as a guiding moral compass rather than a reason for beginners to feel discouraged.",
       "greekId": "sophos"
     },
     {
@@ -3953,8 +3902,7 @@
         "Personal written notes or reminders used to digest teachings"
       ],
       "answer": 0,
-      "explanation": "An everyday student of Stoicism steadily training their judgments and habits toward wisdom. Translation trap: All practical Stoic advice in Seneca, Epictetus, and Marcus Aurelius is written for prokoptontes.",
-      "audio": "audio/greek/grc_prokopton.mp3",
+      "explanation": "An everyday student of Stoicism steadily training their judgments and habits toward wisdom. Translation trap: All practical Stoic training in Seneca, Epictetus, and Marcus Aurelius is designed for *prokoptontes*; not yet being a Sage is the normal starting point, not discouragement.",
       "greekId": "prokopton"
     },
     {
@@ -3970,8 +3918,22 @@
       ],
       "answer": 0,
       "explanation": "Daily cognitive and behavioral practice—such as premeditation, journaling, and voluntary simplicity—that turns theory into character. Translation trap: Borrowed from Greek athletics; it means constructive mental conditioning, not harsh self-punishment.",
-      "audio": "audio/greek/grc_askesis.mp3",
       "greekId": "askesis"
+    },
+    {
+      "id": "grc_eupatheiai",
+      "domain": "ethics",
+      "tag": "Greek Term",
+      "prompt": "What does the Stoic term **εὐπάθειαι** (*eupatheiai*, lit. \"good feelings, healthy affective states\") signify?",
+      "options": [
+        "Rational affective states rooted in truth and virtue",
+        "Involuntary physiological startles or pangs prior to assent",
+        "Irrational movements of soul caused by assenting to false value",
+        "Preferred indifferents with positive selective value aligned with nature"
+      ],
+      "answer": 0,
+      "explanation": "The plural rational good feelings—joy (*chara*), caution (*eulabeia*), and goodwill (*boulēsis*)—experienced by a wise person. Translation trap: Plural of *eupatheia*; refutes the stereotype of the emotionless Stoic and refers to healthy rational feelings rather than cold emotional detachment.",
+      "greekId": "eupatheiai"
     },
     {
       "id": "grc_prolepseis",
@@ -3986,8 +3948,22 @@
       ],
       "answer": 0,
       "explanation": "Naturally developed general concepts (such as the good, justice, or the beneficial) that philosophy trains us to apply accurately to particular cases. Translation trap: Not fully formed innate theories—they are natural starting concepts requiring careful refinement.",
-      "audio": "audio/greek/grc_prolepseis.mp3",
       "greekId": "prolepseis"
+    },
+    {
+      "id": "grc_propatheiai",
+      "domain": "ethics",
+      "tag": "Greek Term",
+      "prompt": "What does the Stoic term **προπάθειαι** (*propatheiai*, lit. \"preliminary feelings, proto-passions\") signify?",
+      "options": [
+        "Involuntary physiological startles or pangs prior to assent",
+        "Rational affective states rooted in truth and virtue",
+        "Clear-headed equanimity gained by uprooting destructive passions",
+        "Enduring moral character shaped over time through repeated choices"
+      ],
+      "answer": 0,
+      "explanation": "Involuntary physiological reactions—such as turning pale, flinching, or blushing—that strike prior to rational assent, even in the Sage. Translation trap: Plural of *propatheia*; automatic bodily or affective reactions prior to assent are not full passions (*pathē*) or moral failures.",
+      "greekId": "propatheiai"
     },
     {
       "id": "grc_hypolepsis",
@@ -4001,8 +3977,7 @@
         "Moral character, volition, and agency over how we use impressions"
       ],
       "answer": 0,
-      "explanation": "An evaluative belief or supposition formed about an event or impression. Translation trap: Often linked with assent and dogma as the cognitive judgment driving emotional reactions.",
-      "audio": "audio/greek/grc_hypolepsis.mp3",
+      "explanation": "An evaluative belief or supposition formed about an event or impression. Translation trap: External events rarely disturb us on their own; our *hypolēpsis* about what an event means drives our emotional reactions.",
       "greekId": "hypolepsis"
     },
     {
@@ -4017,8 +3992,7 @@
         "Sensory perception or mental impression stamped on the soul"
       ],
       "answer": 0,
-      "explanation": "Anchors Stoic role ethics and our shared rational, social nature as members of the Cosmopolis. Translation trap: In Stoic ethics, recognizing shared anthropos grounds universal fairness across all people.",
-      "audio": "audio/greek/grc_anthropos.mp3",
+      "explanation": "Anchors Stoic role ethics and our shared rational, social nature as members of the *Cosmopolis*. Translation trap: In Stoic ethics, recognizing shared *anthropos* grounds universal fairness across all people.",
       "greekId": "anthropos"
     },
     {
@@ -4033,8 +4007,7 @@
         "Voluntary act by which the ruling center endorses an impression"
       ],
       "answer": 0,
-      "explanation": "The practical selective value possessed by preferred indifferents (proēgmena) when aligned with our natural constitution. Translation trap: Selective value (axia) is distinct from true moral goodness (aretē/kalon).",
-      "audio": "audio/greek/grc_axia.mp3",
+      "explanation": "The practical selective value possessed by preferred indifferents (*proēgmena*) when aligned with our natural constitution. Translation trap: Selective value (*axia*) is distinct from true moral goodness (*aretē*/*kalon*).",
       "greekId": "axia"
     },
     {
@@ -4049,8 +4022,7 @@
         "Firm cognitive grasp of a clear, accurate impression of reality"
       ],
       "answer": 0,
-      "explanation": "The recognition that virtue alone suffices for human flourishing (eudaimonia) without dependence on external fortune. Translation trap: Does not mean cutting off friends or community—it means inner moral completeness regardless of externals.",
-      "audio": "audio/greek/grc_autarkeia.mp3",
+      "explanation": "The recognition that virtue alone suffices for human flourishing (*eudaimonia*) without dependence on external fortune. Translation trap: Does not mean isolating yourself from family, friends, or community—it means inner moral completeness regardless of externals.",
       "greekId": "autarkeia"
     },
     {
@@ -4065,8 +4037,7 @@
         "Secure, unshakeable system of knowledge possessed by the Sage"
       ],
       "answer": 0,
-      "explanation": "One of the four primary irrational passions—an excessive impulse toward something mistakenly judged to be a true good. Translation trap: Contrasted with rational wishing (boulēsis), which seeks genuine moral good.",
-      "audio": "audio/greek/grc_epithymia.mp3",
+      "explanation": "One of the four primary irrational passions—an excessive impulse toward something mistakenly judged to be a true good. Translation trap: Contrasted with rational wishing (*boulēsis*), which seeks genuine moral good.",
       "greekId": "epithymia"
     },
     {
@@ -4082,7 +4053,6 @@
       ],
       "answer": 0,
       "explanation": "Rational goodwill and benevolent wishing directed toward the well-being of another person. Translation trap: Rooted in shared human kinship rather than fleeting self-interest.",
-      "audio": "audio/greek/grc_eunoia.mp3",
       "greekId": "eunoia"
     },
     {
@@ -4097,8 +4067,7 @@
         "Continuous vigilant attention over one's ruling center and impressions"
       ],
       "answer": 0,
-      "explanation": "Enduring moral character or habitual disposition shaped over time through repeated choices and training. Translation trap: Distinct from ethos with an epsilon (ἔθος, custom/habit), though closely related in character formation.",
-      "audio": "audio/greek/grc_ethos.mp3",
+      "explanation": "Enduring moral character or habitual disposition shaped over time through repeated choices and training. Translation trap: Stoic ethics aims at transforming *ēthos* from within rather than merely following external rules or customs (*ethos* with an epsilon).",
       "greekId": "ethos"
     },
     {
@@ -4113,8 +4082,7 @@
         "Operative belief or value judgment held by the ruling center"
       ],
       "answer": 0,
-      "explanation": "Morally admirable and honorable—capturing the intrinsic beauty of virtuous character and right action. Translation trap: In Stoic ethics, moral nobility (kalon/kalos) is the true standard of excellence.",
-      "audio": "audio/greek/grc_kalos.mp3",
+      "explanation": "Morally admirable and honorable—capturing the intrinsic beauty of virtuous character and right action. Translation trap: Unites aesthetic nobility with moral goodness—virtue is what makes a human life admirable.",
       "greekId": "kalos"
     },
     {
@@ -4130,7 +4098,6 @@
       ],
       "answer": 0,
       "explanation": "A deeply entrenched, chronic distortion of evaluative judgment (such as greed or excessive ambition). Translation trap: Stoics used medical metaphors to treat chronic mental distortions through philosophy.",
-      "audio": "audio/greek/grc_nosema.mp3",
       "greekId": "nosema"
     },
     {
@@ -4145,8 +4112,7 @@
         "Incorporeal meaning expressed by speech and grasped by mind"
       ],
       "answer": 0,
-      "explanation": "Both one's local civic community and the universal city of all rational beings (the Cosmopolis). Translation trap: Stoics expanded loyalty from a single city-state to the shared cosmic city of all rational beings.",
-      "audio": "audio/greek/grc_polis.mp3",
+      "explanation": "Both one's local civic community and the universal city of all rational beings (the *Cosmopolis*). Translation trap: Stoics expanded loyalty from a single city-state to the shared cosmic city of all rational beings.",
       "greekId": "polis"
     },
     {
@@ -4161,8 +4127,7 @@
         "Complete sayable that is true or false and enters syllogisms"
       ],
       "answer": 0,
-      "explanation": "One of the four primary irrational passions—an irrational expectation or judgment of a future evil. Translation trap: Contrasted with rational caution (eulabeia), which guards strictly against moral vice.",
-      "audio": "audio/greek/grc_phobos.mp3",
+      "explanation": "One of the four primary irrational passions—an irrational expectation or judgment of a future evil. Translation trap: Contrasted with rational caution (*eulabeia*), which guards strictly against moral vice.",
       "greekId": "phobos"
     },
     {
@@ -4177,8 +4142,7 @@
         "Sequential rational deliberation and reasoning through propositions"
       ],
       "answer": 0,
-      "explanation": "Physical or moral weakness resulting from insufficient cohesive tension (tonos) in the soul's pneuma. Translation trap: Links psychological resolve directly to pneumatic tension (tonos).",
-      "audio": "audio/greek/grc_atonia.mp3",
+      "explanation": "Physical or moral weakness resulting from insufficient cohesive tension (*tonos*) in the soul's *pneuma*. Translation trap: Links psychological resolve directly to pneumatic tension (*tonos*).",
       "greekId": "atonia"
     },
     {
@@ -4194,7 +4158,6 @@
       ],
       "answer": 0,
       "explanation": "Immanent divine Providence or active rational ordering principle—identified pantheistically with Nature (Physis), Logos, and Zeus. Translation trap: Not an external supernatural creator outside space; immanent within the living cosmos.",
-      "audio": "audio/greek/grc_theos.mp3",
       "greekId": "theos"
     },
     {
@@ -4209,8 +4172,7 @@
         "Three-dimensional body capable of acting or being acted upon"
       ],
       "answer": 0,
-      "explanation": "The unified, finite, ordered cosmos as a single living organism (to holon), as opposed to the infinite void beyond it. Translation trap: Helps situate individual events within the larger coherence of the Whole.",
-      "audio": "audio/greek/grc_holos.mp3",
+      "explanation": "The unified, finite, ordered cosmos as a single living organism (*to holon*), as opposed to the infinite void beyond it. Translation trap: Helps situate individual events within the larger coherence of the Whole.",
       "greekId": "holos"
     },
     {
@@ -4226,7 +4188,6 @@
       ],
       "answer": 0,
       "explanation": "Outcomes causally bound together with our own rational choices and actions within the order of Fate. Translation trap: Shows how Fate works through human agency rather than making effort pointless.",
-      "audio": "audio/greek/grc_syneimarmena.mp3",
       "greekId": "syneimarmena"
     },
     {
@@ -4242,7 +4203,6 @@
       ],
       "answer": 0,
       "explanation": "Deliberate mental rehearsal, meditation, and steady practice of philosophical principles. Translation trap: Requires active repetition so principles are ready when challenges strike.",
-      "audio": "audio/greek/grc_melete.mp3",
       "greekId": "melete"
     },
     {
@@ -4258,7 +4218,6 @@
       ],
       "answer": 0,
       "explanation": "Keeping core philosophical principles distilled and immediately ready at hand for daily situations. Translation trap: A principle only helps in the moment if it is already 'ready to hand' in memory.",
-      "audio": "audio/greek/grc_procheiron.mp3",
       "greekId": "procheiron"
     },
     {
@@ -4274,7 +4233,6 @@
       ],
       "answer": 0,
       "explanation": "The Stoic 'clause of reservation'—pursuing preferred outcomes earnestly while holding them conditionally ('fate permitting'). Translation trap: Preserves wholehearted effort while keeping inner peace intact if circumstances block the outcome.",
-      "audio": "audio/greek/grc_hupexairesis.mp3",
       "greekId": "hupexairesis"
     },
     {
@@ -4290,8 +4248,292 @@
       ],
       "answer": 0,
       "explanation": "Personal written notes, reminders, or reflections used to digest and internalize philosophical teachings. Translation trap: Personal notebooks for inner training rather than polished books written for public display.",
-      "audio": "audio/greek/grc_hypomnemata.mp3",
       "greekId": "hypomnemata"
+    },
+    {
+      "id": "max_01_eph_hemin",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Epictetus): *\"Some things are up to us and some things are not up to us.\"* — Which situation is strictly \"up to us\" (*eph' hēmin*)?",
+      "options": [
+        "How we judge and respond to an unexpected delay in our plans",
+        "Whether a train or flight arrives on schedule during bad weather",
+        "Whether a colleague speaks fairly about our work in a meeting",
+        "Whether an illness or physical injury strikes our body this year"
+      ],
+      "answer": 0,
+      "explanation": "External events and other people's actions fall outside our *prohairesis*; our assent, impulses, and character remain within our moral agency.",
+      "audio": null
+    },
+    {
+      "id": "max_02_judgements",
+      "domain": "logic",
+      "tag": "Maxim",
+      "prompt": "Maxim (Epictetus): *\"It is not things that disturb us, but our judgements about those things.\"* — When an offhand remark stings, what does this maxim point to?",
+      "options": [
+        "Our own evaluative judgment (*hypolēpsis*) that an insult or slight occurred",
+        "The speaker's tone of voice as an automatic cause of inner distress",
+        "The objective fact that the remark itself carries moral harm",
+        "The physical noise waves reaching our ears during the conversation"
+      ],
+      "answer": 0,
+      "explanation": "Distress arises when the ruling center (*hēgemonikon*) assents to a value judgment turning an external into a perceived harm.",
+      "audio": null
+    },
+    {
+      "id": "max_03_impediment",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius, *Meditations* V.20): *\"The impediment to action advances action. What stands in the way becomes the way.\"* — How do you apply this when a project hits a sudden roadblock?",
+      "options": [
+        "Treat the obstacle as fresh material for patience, adaptability, and wise pivot",
+        "Insist on the exact original plan until the obstacle clears on its own",
+        "Treat every roadblock as a sign that the goal itself was unworthy",
+        "Pause effort altogether until external conditions match your first plan"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* V.20 (Greek: *πρὸ ὁδοῦ γίνεται τὸ τῆς ὁδοῦ ταύτης ἐνστατικόν*), Marcus notes that while externals can block a particular task, the ruling center adapts the obstacle into fresh material for virtue.",
+      "audio": null
+    },
+    {
+      "id": "max_04_leave_life",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"You could leave life right now. Let that determine what you do and say and think.\"* — What practical shift does this prompt?",
+      "options": [
+        "Dropping petty resentment and vanity to focus on what is right and decent now",
+        "Rushing through tasks carelessly so nothing is left unfinished at dusk",
+        "Withdrawing from family and civic duties to hoard private leisure",
+        "Treating present obligations as trivial because life is temporary"
+      ],
+      "answer": 0,
+      "explanation": "Keeping mortality in view (*meletē thanatou*) strips away pettiness and clarifies what matters in each present act.",
+      "audio": null
+    },
+    {
+      "id": "max_05_two_handles",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Epictetus): *\"Everything has two handles, one by which it may be carried and the other by which it cannot.\"* — Applying this to a difficult family or work situation means:",
+      "options": [
+        "Grasping the handle of our own duty and response rather than others' faults",
+        "Focusing on how unfair the other person's behavior is to prove you are right",
+        "Searching for a clever argument that forces the situation to become effortless",
+        "Deciding that any situation with a hard side cannot be handled constructively"
+      ],
+      "answer": 0,
+      "explanation": "In *Enchiridion* 43, Epictetus contrasts the unliftable handle ('my brother wronged me') with the carryable handle ('he is my brother, raised together').",
+      "audio": null
+    },
+    {
+      "id": "max_06_imagination",
+      "domain": "logic",
+      "tag": "Maxim",
+      "prompt": "Maxim (Seneca): *\"We suffer more often in imagination than in reality.\"* — How does this maxim help when anticipating a tough conversation or outcome?",
+      "options": [
+        "Separating worst-case mental projections from what has actually occurred",
+        "Rehearsing every possible disaster in detail so reality feels milder",
+        "Ignoring real warning signs so you never worry ahead of time",
+        "Treating vivid mental fears as reliable forecasts of what will happen"
+      ],
+      "answer": 0,
+      "explanation": "In *Moral Letters* 13, Seneca warns against multiplying present troubles with imagined futures before they even arrive.",
+      "audio": null
+    },
+    {
+      "id": "max_07_be_one",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"Waste no more time arguing what a good man should be. Be one.\"* — What is the core contrast in this line?",
+      "options": [
+        "Lived moral action and character versus endless theoretical debate",
+        "Studying classical texts versus caring for daily duties and neighbors",
+        "Speaking persuasively in public versus keeping quiet around friends",
+        "Aiming at perfection immediately versus practicing step by step"
+      ],
+      "answer": 0,
+      "explanation": "Definitions and debates are useful tools, but character is formed only by acting with fairness, courage, and self-command.",
+      "audio": null
+    },
+    {
+      "id": "max_08_right_and_true",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"If it is not right, do not do it; if it is not true, do not say it.\"* — Which pairing guides impulse and speech here?",
+      "options": [
+        "Justice/fittingness in action and truthfulness/precision in speech",
+        "Popular approval in action and cleverness/persuasion in speech",
+        "Speed in action and caution/silence in every conversation",
+        "Personal convenience in action and bluntness in every remark"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* XII.17, Marcus pairs our ruling center's two basic standards: doing only what is just/fitting and speaking only what is true.",
+      "audio": null
+    },
+    {
+      "id": "max_09_fear_of_death",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Seneca): *\"He who fears death will never do anything worthy of a man who is alive.\"* — Why does dread of death hold back living well?",
+      "options": [
+        "It tempts us to trade integrity, courage, or duty just to stay safe",
+        "It makes every ordinary pleasure feel dull compared to survival",
+        "It prevents us from planning carefully for future responsibilities",
+        "It turns every physical risk into an irrational moral vice"
+      ],
+      "answer": 0,
+      "explanation": "When avoiding death or discomfort becomes our top priority, we become willing to compromise honor and justice to protect it.",
+      "audio": null
+    },
+    {
+      "id": "max_10_embody_it",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Epictetus, *Enchiridion* 46): *\"Never call yourself a philosopher, nor talk a great deal among the unlearned about theorems, but act conformably to them.\"* — How does a Stoic show progress in daily life?",
+      "options": [
+        "Through steady calm, fairness, and reliability rather than lecturing others",
+        "By quoting Stoic maxims whenever someone reacts with anger or worry",
+        "By correcting others' judgments so they adopt Stoic terminology",
+        "By avoiding philosophical books so ideas stay purely practical"
+      ],
+      "answer": 0,
+      "explanation": "In *Enchiridion* 46, Epictetus adds that sheep do not bring up grass to show the shepherd how much they ate—they digest it and produce wool and milk.",
+      "audio": null
+    },
+    {
+      "id": "max_11_best_revenge",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"The best revenge is to be unlike him who performed the injury.\"* — What does refusing to mirror an injury accomplish?",
+      "options": [
+        "It keeps the wrongdoer's vice from corrupting your own character",
+        "It convinces the wrongdoer immediately to apologize and make amends",
+        "It treats the injury as a sign that you owe the person extra favors",
+        "It hides your genuine feelings so others think nothing happened"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* VI.6, Marcus reminds himself that matching cruelty with cruelty lets someone else's bad choice shape your soul.",
+      "audio": null
+    },
+    {
+      "id": "max_12_woven_together",
+      "domain": "physics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"All things are woven together and the common bond is sacred.\"* — How does this connect Physics to Ethics?",
+      "options": [
+        "Cosmic interdependence (*sympatheia*) grounds human kinship and fairness",
+        "Every event is tied to a single fixed outcome that removes human effort",
+        "Sacred order belongs only to temples and rituals rather than daily life",
+        "Individual actions have no effect on the broader human community"
+      ],
+      "answer": 0,
+      "explanation": "Seeing all things as interwoven (*sympatheia*) makes cooperation and justice natural rather than optional add-ons.",
+      "audio": null
+    },
+    {
+      "id": "max_13_one_living_being",
+      "domain": "physics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"Constantly regard the universe as one living being, having one substance and one soul.\"* — What perspective does this cultivate?",
+      "options": [
+        "Seeing yourself as a connected part of a unified whole rather than isolated",
+        "Viewing physical matter as lifeless and separate from rational order",
+        "Treating every natural event as a personal reward or punishment",
+        "Replacing rational inquiry with poetic imagery alone"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* IV.40, viewing the *kosmos* as a single living organism helps place personal setbacks inside a larger whole.",
+      "audio": null
+    },
+    {
+      "id": "max_14_hot_bath",
+      "domain": "physics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"Frightened of change? But what can exist without it? Can you take a hot bath and leave the firewood as it was?\"* — What does the firewood example illustrate?",
+      "options": [
+        "Transformation is built into nature—new states require old fuel to change",
+        "Heat can be generated in nature without any material transformation",
+        "Change is a temporary flaw that disappears once a system settles",
+        "Only human choices change while physical matter remains static"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* VII.19 (echoing Heraclitus), transformation of substance is the very engine of natural processes.",
+      "audio": null
+    },
+    {
+      "id": "max_15_nature_changes",
+      "domain": "physics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"Nature, which governs the whole, will soon change all things which you see, and out of their substance will make other things.\"* — Which Stoic physics idea is central here?",
+      "options": [
+        "Ongoing reconfiguration of matter (*hylē*) within a continuous cosmic cycle",
+        "Creation of brand-new matter out of nothing at every moment",
+        "Permanent destruction of substance so nothing remains for future cycles",
+        "Random shifting of things without any governing order (*Logos*)"
+      ],
+      "answer": 0,
+      "explanation": "Stoic physics holds that nothing vanishes into nothingness; *physis* continually reshapes existing substance into new forms.",
+      "audio": null
+    },
+    {
+      "id": "max_16_change_and_opinion",
+      "domain": "logic",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"The universe is change; life is opinion.\"* — Which two Stoic domains meet cleanly in this short maxim?",
+      "options": [
+        "Physics (continuous flux in nature) and Logic/Psychology (judgment/assent)",
+        "History (biographies of sages) and Rhetoric (public persuasion)",
+        "Physics (static eternal forms) and Ethics (pleasure as the goal)",
+        "Logic (syllogisms only) and Astronomy (star charts)"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* IV.3, external reality is in constant change while our experience of life is shaped by our judgments (*hypolēpseis* / *dogmata*).",
+      "audio": null
+    },
+    {
+      "id": "max_17_fate_and_people",
+      "domain": "ethics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"Accept the things to which fate binds you, and love the people with whom fate brings you together, but do so with all your heart.\"* — What balance does this strike?",
+      "options": [
+        "Wholehearted warmth toward others paired with clear-eyed acceptance of fate",
+        "Emotional detachment from people so circumstances cannot hurt you",
+        "Choosing only companions who already share your exact temperament",
+        "Resisting fate whenever it pairs you with challenging people"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* VI.39, cosmic acceptance never means coldness toward neighbors or family—it calls for genuine, wholehearted goodwill.",
+      "audio": null
+    },
+    {
+      "id": "max_19_as_it_should",
+      "domain": "physics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius, *Meditations* IV.10): *\"Consider that everything which happens, happens justly, and if you observe carefully, you will find it to be so.\"* — How should a careful Stoic read \"happens justly\" (*dikaiōs*)?",
+      "options": [
+        "Fitting within the causal and providential order of the Whole, not excusing vice",
+        "Proving that every human action is morally right and beyond criticism",
+        "Meaning that unpleasant events are actually pleasant if ignored long enough",
+        "Showing that human effort to improve character is unnecessary"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* IV.10, Marcus explicitly clarifies that things happen not merely in causal sequence (*kata to hexēs*) but according to due proportion within the whole (*kat' axian*), without excusing human vice.",
+      "audio": null
+    },
+    {
+      "id": "max_20_walk_of_stars",
+      "domain": "physics",
+      "tag": "Maxim",
+      "prompt": "Maxim (Marcus Aurelius): *\"Meditate on the walk of the stars: watch them as if you yourself were running with them in their courses.\"* — What kind of practice is this?",
+      "options": [
+        "A cosmic perspective exercise linking the mind to universal order",
+        "An astronomical measurement drill for predicting eclipses",
+        "A wish to escape earthly responsibilities for stargazing",
+        "A proof that human choices move like planets without assent"
+      ],
+      "answer": 0,
+      "explanation": "In *Meditations* VII.47, imagining yourself moving alongside the stars lifts your *hēgemonikon* out of narrow worry into cosmic scale.",
+      "audio": null
     }
   ]
 }

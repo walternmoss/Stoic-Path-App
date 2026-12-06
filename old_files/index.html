@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2f4858" />
+  <title>Stoic Path — Painted Porch Study Arcade</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./assets/creatures/phi_owl.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="./assets/creatures/phi_owl.png?v=2" />
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png?v=2" />
+  <style>
+    :root {
+      --bg-stone: #f3ece0;
+      --bg-card: #fbf7f0;
+      --ink: #241d17;
+      --ink-muted: #5f5348;
+      --accent-terracotta: #a94e32;
+      --accent-gold: #b88424;
+      --accent-olive: #3b5e3c;
+      --accent-slate: #2f4858;
+      --border: #d8cbb8;
+      --shadow: 0 10px 28px rgba(36, 29, 23, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-stone);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .grc {
+      font-family: "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", Georgia, serif;
+      font-style: normal;
+      letter-spacing: 0.01em;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      background: rgba(251, 247, 240, 0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(6px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .brand-owl {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent-gold);
+      background: #fff;
+    }
+
+    .hud-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .score-pill {
+      background: #fff8e7;
+      border: 1px solid #dfb968;
+      color: #6b4909;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      white-space: nowrap;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 8px 14px;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    button:hover {
+      background: #efe6d6;
+      border-color: #bfa98c;
+    }
+
+    button.primary {
+      background: var(--accent-terracotta);
+      color: #fff;
+      border-color: var(--accent-terracotta);
+      font-weight: 600;
+    }
+
+    button.primary:hover {
+      background: #8f3f26;
+    }
+
+    .install-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--accent-slate);
+      color: #fff;
+      border-color: var(--accent-slate);
+      font-weight: 600;
+      padding: 7px 12px;
+      white-space: nowrap;
+    }
+
+    .install-btn:hover {
+      background: #233642;
+      border-color: #233642;
+    }
+
+    .install-btn-icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      object-fit: cover;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .porch-stage {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow);
+      background: #e6dccb;
+    }
+
+    .porch-scene-img {
+      display: block;
+      width: 100%;
+      max-height: 430px;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    .porch-overlay {
+      padding: 18px 20px 22px;
+      background: linear-gradient(180deg, rgba(251,247,240,0.95) 0%, var(--bg-card) 100%);
+      border-top: 1px solid var(--border);
+    }
+
+    .domain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .domain-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .domain-card h3 {
+      margin: 0 0 4px;
+      font-size: 1.1rem;
+    }
+
+    .domain-meta {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .domain-stats {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-olive);
+    }
+
+    .site-footer {
+      margin-top: 18px;
+      padding: 12px 6px 4px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .site-footer .author-line {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .site-footer .cosp-line {
+      margin-top: 4px;
+    }
+
+    .site-footer a {
+      color: var(--accent-terracotta);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .site-footer a:hover {
+      text-decoration: underline;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 18, 13, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 40;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .card-box {
+      width: 100%;
+      max-width: 660px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #efe5d3;
+      color: var(--ink);
+    }
+
+    .options-list {
+      display: grid;
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .option-btn {
+      text-align: left;
+      width: 100%;
+      padding: 12px 14px;
+      background: #fff;
+    }
+
+    .option-btn.selected {
+      border-color: var(--accent-slate);
+      background: #eaf1f7;
+      font-weight: 600;
+    }
+
+    .owl-feedback {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px;
+      border-radius: 12px;
+      margin-top: 14px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .owl-feedback img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .round-complete-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid #dfb968;
+      background: linear-gradient(135deg, #fffdf8 0%, #fff6e0 100%);
+    }
+
+    .round-complete-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .excited-owl-img {
+      width: 148px;
+      max-width: 36vw;
+      height: auto;
+      border-radius: 12px;
+      object-fit: contain;
+      flex-shrink: 0;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 4px;
+    }
+
+    .milestone-showcase {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 18px;
+      border-radius: 14px;
+      border: 2px solid var(--accent-gold);
+      background: linear-gradient(135deg, #fffdf7 0%, #faefd2 100%);
+      margin-top: 12px;
+    }
+
+    .milestone-art-img {
+      width: 176px;
+      max-width: 40vw;
+      height: auto;
+      border-radius: 12px;
+      object-fit: contain;
+      flex-shrink: 0;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 6px;
+    }
+
+    .reset-choice-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    @media (max-width: 540px) {
+      .round-complete-banner,
+      .milestone-showcase {
+        flex-direction: column-reverse;
+        align-items: stretch;
+      }
+
+      .excited-owl-img,
+      .milestone-art-img {
+        align-self: center;
+        width: 140px;
+        max-width: 55vw;
+      }
+    }
+
+    .lexicon-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .lex-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .lex-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .trap-note {
+      font-size: 0.85rem;
+      color: var(--accent-terracotta);
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img class="brand-owl" src="assets/creatures/phi_owl.png" alt="Phi Owl" onerror="this.style.display='none'" />
+      <span>Stoic Path — Painted Porch</span>
+    </div>
+    <div class="hud-group">
+      <div class="score-pill" id="scoreHud">Score: 0 pts</div>
+      <button type="button" class="install-btn" id="installAppBtn" title="Install Stoic Path App">
+        <img class="install-btn-icon" src="./assets/icons/icon-192.png" alt="" onerror="this.style.display='none'" />
+        <span>Download App</span>
+      </button>
+      <button type="button" id="openLexiconBtn">Greek Lexicon</button>
+      <button type="button" id="resetScoreBtn">Reset Score</button>
+      <button type="button" id="muteBtn">SFX: On</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="porch-stage">
+      <img
+        class="porch-scene-img"
+        src="assets/bg/painted_porch.jpg"
+        alt="Painted Porch (Stoa Poikile) scene"
+        onerror="this.src='5b560a0d.jpeg'; this.onerror=null;"
+      />
+      <div class="porch-overlay">
+        <div>
+          <h2 style="margin: 0; font-size: 1.25rem;">Choose a Domain to Practice</h2>
+          <div class="domain-meta">5-card rounds (+50 pts) • Endless zero-penalty practice • Missed cards return gently with owl notes</div>
+        </div>
+
+        <div class="domain-grid" id="domainGrid"></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="author-line">Authored by Walter Moss &bull; Art by George &ldquo;D.E.&rdquo; Moss</div>
+      <div class="cosp-line">
+        More info at the <a href="https://collegeofstoicphilosophers.org" target="_blank" rel="noopener noreferrer">College of Stoic Philosophers</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Install Guide Fallback Modal (for browsers without beforeinstallprompt) -->
+  <div class="modal-backdrop" id="installModal" aria-modal="true" role="dialog">
+    <div class="card-box" style="max-width: 520px;">
+      <div class="card-header">
+        <strong>Install Stoic Path</strong>
+        <button type="button" id="closeInstallBtn">Close</button>
+      </div>
+      <p style="margin-top:0; color:var(--ink-muted);">
+        Save <strong>Stoic Path</strong> as a standalone app with its Phi Owl icon:
+      </p>
+      <ul style="margin:0 0 16px 20px; color:var(--ink); display:grid; gap:8px;">
+        <li><strong>Mac (Safari):</strong> Click the <strong>Share</strong> button in the toolbar (or <em>File</em> menu) and choose <strong>Add to Dock</strong>.</li>
+        <li><strong>iPhone / iPad (Safari):</strong> Tap the <strong>Share</strong> button, then tap <strong>Add to Home Screen</strong>.</li>
+        <li><strong>Desktop (Chrome / Edge):</strong> Click the install icon in the address bar or open the browser menu and choose <em>Install Stoic Path</em>.</li>
+        <li><strong>Android (Chrome):</strong> Tap the menu (⋮) and select <strong>Install app</strong> or <strong>Add to Home screen</strong>.</li>
+      </ul>
+      <div style="display:flex; justify-content:flex-end;">
+        <button type="button" class="primary" id="doneInstallGuideBtn">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Round / Card / Milestone Modal -->
+  <div class="modal-backdrop" id="roundModal" aria-modal="true" role="dialog">
+    <div class="card-box">
+      <div class="card-header">
+        <div>
+          <span class="badge" id="roundDomainBadge">Domain</span>
+          <span class="badge" id="roundProgressBadge">Card 1</span>
+          <span class="badge" id="roundCardIdBadge" style="opacity:0.75;">id</span>
+        </div>
+        <button type="button" id="closeRoundBtn">Exit Round</button>
+      </div>
+      <div id="roundBody"></div>
+    </div>
+  </div>
+
+  <!-- Reset Options Modal -->
+  <div class="modal-backdrop" id="resetModal" aria-modal="true" role="dialog">
+    <div class="card-box" style="max-width: 520px;">
+      <div class="card-header">
+        <strong>Reset Progress</strong>
+        <button type="button" id="closeResetBtn">Cancel</button>
+      </div>
+      <p style="margin-top:0; color:var(--ink-muted);">Choose what you would like to reset for this browser profile:</p>
+      <div style="display:grid; gap:12px;">
+        <div class="reset-choice-card">
+          <div>
+            <strong>Score &amp; Milestones Only</strong>
+            <div class="domain-meta">Sets points to 0 and clears unlocked milestones, while keeping completed rounds and card practice history.</div>
+          </div>
+          <div>
+            <button type="button" class="primary" id="resetScoreOnlyBtn">Reset Score &amp; Milestones</button>
+          </div>
+        </div>
+        <div class="reset-choice-card">
+          <div>
+            <strong>Full Progress Reset</strong>
+            <div class="domain-meta">Clears points, milestones, completed rounds per domain, and weighted card practice stats (keeps SFX mute setting).</div>
+          </div>
+          <div>
+            <button type="button" id="resetAllProgressBtn">Reset All Progress</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Greek Lexicon Modal -->
+  <div class="modal-backdrop" id="lexiconModal" aria-modal="true" role="dialog">
+    <div class="card-box">
+      <div class="card-header">
+        <strong>Ancient Greek Lexicon & Pronunciation</strong>
+        <button type="button" id="closeLexiconBtn">Close</button>
+      </div>
+      <input
+        id="lexSearchInput"
+        type="search"
+        placeholder="Filter by Greek term, transliteration, or meaning..."
+        style="width:100%; padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:#fff; font:inherit;"
+      />
+      <div class="lexicon-list" id="lexiconList"></div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "stoic_path_arcade_v1";
+    const INSTALLED_KEY = "stoic_path_installed_v1";
+    const POINTS_PER_CARD = 10;
+    const CARDS_PER_ROUND = 5;
+    const MILESTONE_THRESHOLDS = [100, 250, 500, 1000, 2500, 5000];
+
+    const MILESTONE_ART = {
+      100: "assets/milestones/milestone_100.jpg",
+      250: "assets/milestones/milestone_250.jpg",
+      500: "assets/milestones/milestone_500.jpg",
+      1000: "assets/milestones/milestone_1000.jpg",
+      2500: "assets/milestones/milestone_2500.jpg",
+      5000: "assets/milestones/milestone_5000.jpg"
+    };
+
+    const DOMAINS = [
+      { id: "history", title: "History", subtitle: "Origins, Lineage, Schools & Transmission" },
+      { id: "logic", title: "Logic (Logikē)", subtitle: "Impressions, Assent, Lekta & Syllogisms" },
+      { id: "physics", title: "Physics (Physikē)", subtitle: "Cosmos, Pneuma, Tonos & Causality" },
+      { id: "ethics", title: "Ethics (Ēthikē)", subtitle: "Virtue, Indifferents, Affects & Roles" }
+    ];
+
+    const SEED_CARDS = [
+      {
+        id: "h1", domain: "history", kind: "mcq",
+        prompt: "Where did Zeno of Citium and early Stoics gather to teach in Athens, giving the school its name?",
+        options: ["The Painted Porch (Stoa Poikile)", "The Lyceum garden", "The Acropolis Parthenon", "The Delphic oracle"],
+        answerIndex: 0,
+        explanation: "Stoicism takes its name from the Stoa Poikile ('Painted Porch') overlooking the Athenian Agora."
+      },
+      {
+        id: "l1", domain: "logic", kind: "mcq", greekId: "synkatathesis",
+        prompt: "In Stoic epistemology, what is *synkatathesis*?",
+        options: ["Assent given or withheld to an impression (*phantasia*)", "A physical wind blowing across the sea", "A type of bronze coin", "An inherited family estate"],
+        answerIndex: 0,
+        explanation: "An impression strikes the mind first; assent (*synkatathesis*) is the act of approving it as true or fitting."
+      },
+      {
+        id: "p1", domain: "physics", kind: "mcq", greekId: "physis",
+        prompt: "In Stoic physics, what are the two fundamental principles of the cosmos?",
+        options: [
+          "An active principle (*Logos* / God) and passive matter",
+          "Pure emptiness and chaotic atoms with no order",
+          "Four separate gods ruling earth, air, fire, and water independently",
+          "Mathematical numbers floating outside time"
+        ],
+        answerIndex: 0,
+        explanation: "Stoics hold a corporeal monism: passive unqualified matter shaped from within by the active, rational *Logos*."
+      },
+      {
+        id: "e1", domain: "ethics", kind: "mcq", greekId: "adiaphora",
+        prompt: "What are *adiaphora* (indifferents) in Stoic ethics?",
+        options: [
+          "Things like health, wealth, or reputation that neither make a person virtuous nor vicious on their own",
+          "Moral virtues such as wisdom and courage",
+          "Cruel vices to be cultivated",
+          "Logical syllogisms"
+        ],
+        answerIndex: 0,
+        explanation: "Virtue alone is the highest good; health and wealth are indifferents—often 'preferred' when reasonable, yet never virtue itself."
+      },
+      {
+        id: "h2", domain: "history", kind: "mcq",
+        prompt: "Which everyday term describes a Stoic student actively training judgments and habits toward wisdom?",
+        options: ["Prokoptōn ('one cutting forward')", "Sophos (perfected Sage)", "Kynikos (Cynic wanderer)", "Skeptikos (Academic doubter)"],
+        answerIndex: 0,
+        explanation: "Stoic daily training (*askēsis*) is built for *prokoptontes*—steady progressors day by day."
+      }
+    ];
+
+    const SEED_LEXICON = [
+      { id: "adiaphora", greek: "ἀδιάφορα", translit: "adiaphora", meaning: "Indifferents; neither good nor bad in themselves.", trap: "Don't confuse 'indifferent' with 'not caring'—preferred indifferents can still be thoughtfully chosen." },
+      { id: "physis", greek: "φύσις", translit: "physis", meaning: "Nature or natural growth/principle.", trap: "Covers both cosmic nature and the organized nature of a living thing." },
+      { id: "synkatathesis", greek: "συγκατάθεσις", translit: "synkatathesis", meaning: "Assent; approving an impression as true or fitting.", trap: "Impressions arrive automatically; assent is where agency lives." }
+    ];
+
+    let deferredInstallPrompt = null;
+
+    function isStandaloneApp() {
+      return (
+        window.matchMedia("(display-mode: standalone)").matches ||
+        window.navigator.standalone === true ||
+        localStorage.getItem(INSTALLED_KEY) === "1"
+      );
+    }
+
+    function syncInstallButtonVisibility() {
+      const btn = document.getElementById("installAppBtn");
+      if (!btn) return;
+      btn.style.display = isStandaloneApp() ? "none" : "inline-flex";
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function cleanPromptPrefix(promptText) {
+      let text = String(promptText || "").trim();
+      text = text.replace(/^Match [^:]+:\s*[—–-]*\s*/i, "");
+      text = text.replace(/^[—–-]+\s*/, "");
+      return text.trim();
+    }
+
+    function wrapGreekScript(htmlEscapedText) {
+      return htmlEscapedText.replace(/([\u0370-\u03FF\u1F00-\u1FFF]+)/g, '<span class="grc">$1</span>');
+    }
+
+    function formatText(str, isPrompt = false) {
+      const cleaned = isPrompt ? cleanPromptPrefix(str) : String(str || "");
+      const parts = cleaned.split(/(\*[^*\n]+\*)/g);
+      return parts
+        .map((part) => {
+          if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+            const inner = wrapGreekScript(escapeHtml(part.slice(1, -1)));
+            return `<em>${inner}</em>`;
+          }
+          return wrapGreekScript(escapeHtml(part));
+        })
+        .join("");
+    }
+
+    function normalizeCard(raw, idx) {
+      const options = Array.isArray(raw.options) ? raw.options : [];
+      let answerIndex = Number(raw.answerIndex);
+      if (!Number.isInteger(answerIndex) || answerIndex < 0 || answerIndex >= options.length) {
+        if (typeof raw.answer === "number" && Number.isInteger(raw.answer) && raw.answer >= 0 && raw.answer < options.length) {
+          answerIndex = raw.answer;
+        } else if (typeof raw.answer === "string") {
+          const found = options.findIndex((o) => o === raw.answer);
+          answerIndex = found >= 0 ? found : 0;
+        } else {
+          answerIndex = 0;
+        }
+      }
+      return {
+        id: raw.id || `card_${idx}`,
+        domain: String(raw.domain || "ethics").toLowerCase(),
+        kind: raw.kind || "mcq",
+        greekId: raw.greekId || "",
+        prompt: raw.prompt || "",
+        options,
+        answerIndex,
+        explanation: raw.explanation || ""
+      };
+    }
+
+    function shuffleOptions(options, answerIndex) {
+      const indexed = options.map((text, origIdx) => ({
+        text,
+        isCorrect: origIdx === answerIndex
+      }));
+      for (let i = indexed.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+      }
+      return {
+        shuffledOptions: indexed.map((item) => item.text),
+        shuffledAnswerIndex: indexed.findIndex((item) => item.isCorrect)
+      };
+    }
+
+    function prepareCardForDisplay(card) {
+      const { shuffledOptions, shuffledAnswerIndex } = shuffleOptions(card.options, card.answerIndex);
+      return {
+        ...card,
+        displayOptions: shuffledOptions,
+        displayAnswerIndex: shuffledAnswerIndex
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+        return {
+          score: Number(raw.score) || 0,
+          domainCounts: raw.domainCounts || { history: 0, logic: 0, physics: 0, ethics: 0 },
+          muted: Boolean(raw.muted),
+          cardStats: raw.cardStats && typeof raw.cardStats === "object" ? raw.cardStats : {},
+          turnCounter: Number(raw.turnCounter) || 0,
+          unlockedMilestones: Array.isArray(raw.unlockedMilestones) ? raw.unlockedMilestones : []
+        };
+      } catch {
+        return {
+          score: 0,
+          domainCounts: { history: 0, logic: 0, physics: 0, ethics: 0 },
+          muted: false,
+          cardStats: {},
+          turnCounter: 0,
+          unlockedMilestones: []
+        };
+      }
+    }
+
+    let state = loadState();
+    let cards = SEED_CARDS.map(normalizeCard);
+    let lexicon = [...SEED_LEXICON];
+
+    let roundQueue = [];
+    let pendingMilestones = [];
+    let currentCard = null;
+    let selectedOptionIndex = null;
+    let isEvaluated = false;
+    let roundEarned = 0;
+    let roundDomainId = "history";
+    let missedInCurrentRound = new Set();
+    let swappedIdsInRound = new Set();
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateHud();
+    }
+
+    function updateHud() {
+      document.getElementById("scoreHud").textContent = `Score: ${state.score.toLocaleString()} pts`;
+      document.getElementById("muteBtn").textContent = state.muted ? "SFX: Off" : "SFX: On";
+    }
+
+    function applyReset(mode) {
+      state.score = 0;
+      state.unlockedMilestones = [];
+      if (mode === "all") {
+        state.domainCounts = { history: 0, logic: 0, physics: 0, ethics: 0 };
+        state.cardStats = {};
+        state.turnCounter = 0;
+      }
+      pendingMilestones = [];
+      roundEarned = 0;
+      saveState();
+      renderDomains();
+      closeResetModal();
+      playCue("sfx_tap");
+    }
+
+    function openResetModal() {
+      playCue("sfx_tap");
+      document.getElementById("resetModal").classList.add("open");
+    }
+
+    function closeResetModal() {
+      document.getElementById("resetModal").classList.remove("open");
+    }
+
+    function openInstallModal() {
+      playCue("sfx_tap");
+      document.getElementById("installModal").classList.add("open");
+    }
+
+    function closeInstallModal() {
+      document.getElementById("installModal").classList.remove("open");
+    }
+
+    function collectNewlyUnlockedMilestones(newScore) {
+      const newlyReached = [];
+      for (const threshold of MILESTONE_THRESHOLDS) {
+        if (newScore >= threshold && !state.unlockedMilestones.includes(threshold)) {
+          state.unlockedMilestones.push(threshold);
+          newlyReached.push(threshold);
+        }
+      }
+      return newlyReached;
+    }
+
+    function getCardWeight(card) {
+      const entry = state.cardStats[card.id] || { clears: 0, misses: 0, lastSeen: -999 };
+      const clears = Number(entry.clears) || 0;
+      const misses = Number(entry.misses) || 0;
+      const lastSeen = Number.isFinite(entry.lastSeen) ? entry.lastSeen : -999;
+
+      let weight = Math.max(0.06, 1 / (1 + 2.5 * clears));
+
+      if (misses > 0) {
+        weight += Math.min(0.45, misses * 0.2);
+      }
+
+      const turnsSinceSeen = state.turnCounter - lastSeen;
+      if (turnsSinceSeen >= 0 && turnsSinceSeen < 12) {
+        weight *= 0.15;
+      }
+
+      return weight;
+    }
+
+    function pickWeightedCards(pool, count, excludeIds = new Set()) {
+      const filteredPool = pool.filter((c) => !excludeIds.has(c.id));
+      const candidates = (filteredPool.length > 0 ? filteredPool : pool).map((card) => ({
+        card,
+        weight: getCardWeight(card)
+      }));
+      const picked = [];
+      const target = Math.min(count, candidates.length);
+
+      for (let i = 0; i < target; i++) {
+        const totalWeight = candidates.reduce((sum, item) => sum + item.weight, 0);
+        let threshold = Math.random() * totalWeight;
+        let chosenIdx = candidates.length - 1;
+
+        for (let j = 0; j < candidates.length; j++) {
+          threshold -= candidates[j].weight;
+          if (threshold <= 0) {
+            chosenIdx = j;
+            break;
+          }
+        }
+
+        picked.push(candidates[chosenIdx].card);
+        candidates.splice(chosenIdx, 1);
+      }
+
+      return picked;
+    }
+
+    function playCue(cueName) {
+      if (state.muted) return;
+      const audio = new Audio(`audio/sfx/${cueName}.wav`);
+      audio.play().catch(() => {
+        try {
+          const ctx = new (window.AudioContext || window.webkitAudioContext)();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "triangle";
+          osc.frequency.value = cueName === "sfx_correct" ? 523.25 : 293.66;
+          gain.gain.setValueAtTime(0.06, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.18);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.19);
+        } catch {}
+      });
+    }
+
+    function playGreekAudio(greekId) {
+      if (!greekId) return;
+      const cleanId = greekId === "hegemonikon" ? "hegemonikon" : greekId;
+      const audio = new Audio(`audio/greek/grc_${cleanId}.mp3`);
+      audio.play().catch(() => {});
+    }
+
+    function renderDomains() {
+      const grid = document.getElementById("domainGrid");
+      grid.innerHTML = "";
+      DOMAINS.forEach((dom) => {
+        const pool = cards.filter((c) => c.domain === dom.id);
+        const clearedCount = pool.filter((c) => (state.cardStats[c.id]?.clears || 0) > 0).length;
+        const el = document.createElement("div");
+        el.className = "domain-card";
+        el.innerHTML = `
+          <div>
+            <h3>${dom.title}</h3>
+            <div class="domain-meta">${dom.subtitle}</div>
+            <div class="domain-meta" style="margin-top:6px;">Cards practiced: <strong>${clearedCount} / ${pool.length}</strong></div>
+          </div>
+          <div>
+            <div class="domain-stats" style="margin-bottom:8px;">Rounds completed: ${state.domainCounts[dom.id] || 0}</div>
+            <button type="button" class="primary" style="width:100%;" data-start-domain="${dom.id}">
+              Play ${dom.title.split(" ")[0]}
+            </button>
+          </div>
+        `;
+        grid.appendChild(el);
+      });
+
+      grid.querySelectorAll("[data-start-domain]").forEach((btn) => {
+        btn.addEventListener("click", () => startRound(btn.getAttribute("data-start-domain")));
+      });
+    }
+
+    function startRound(domainId) {
+      roundDomainId = domainId;
+      const pool = cards.filter((c) => c.domain === domainId);
+      const selected = pickWeightedCards(pool, CARDS_PER_ROUND);
+      roundQueue = selected.map(prepareCardForDisplay);
+      pendingMilestones = [];
+      roundEarned = 0;
+      missedInCurrentRound = new Set();
+      swappedIdsInRound = new Set();
+      playCue("sfx_tap");
+      document.getElementById("roundModal").classList.add("open");
+      nextCard();
+    }
+
+    function renderMilestoneCelebration(threshold) {
+      const artSrc = MILESTONE_ART[threshold] || "assets/creatures/excited_phi.jpg";
+      document.getElementById("roundDomainBadge").textContent = "Prokoptōn Milestone";
+      document.getElementById("roundProgressBadge").textContent = `${threshold.toLocaleString()} pts`;
+      document.getElementById("roundCardIdBadge").textContent = "";
+      document.getElementById("roundBody").innerHTML = `
+        <div class="milestone-showcase">
+          <div class="round-complete-copy">
+            <h3 style="margin-top:0; margin-bottom:6px; font-size:1.35rem;">Great job, prokoptōn! You've hit ${threshold.toLocaleString()} pts</h3>
+            <p style="margin:0; color:var(--ink-muted);">${formatText("Steady practice (*askēsis*) adds up one card at a time.", false)}</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+              <button type="button" class="primary" id="milestoneContinueBtn">Continue</button>
+            </div>
+          </div>
+          <img
+            class="milestone-art-img"
+            src="${escapeHtml(artSrc)}"
+            alt="Prokoptōn milestone illustration for ${threshold.toLocaleString()} points"
+            onerror="this.src='assets/creatures/excited_phi.jpg'; this.onerror=null;"
+          />
+        </div>
+      `;
+      document.getElementById("milestoneContinueBtn").onclick = () => {
+        if (pendingMilestones.length > 0) {
+          renderMilestoneCelebration(pendingMilestones.shift());
+        } else {
+          renderRoundComplete();
+        }
+      };
+    }
+
+    function renderRoundComplete() {
+      document.getElementById("roundDomainBadge").textContent = "Round Complete";
+      document.getElementById("roundProgressBadge").textContent = "Done";
+      document.getElementById("roundCardIdBadge").textContent = "";
+      document.getElementById("roundBody").innerHTML = `
+        <div class="round-complete-banner">
+          <div class="round-complete-copy">
+            <h3 style="margin-top:0; margin-bottom:6px;">Steady Practice Recorded</h3>
+            <p style="margin:0;">You earned <strong>+${roundEarned} pts</strong> this round. Your cumulative score is now <strong>${state.score.toLocaleString()} pts</strong>.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+              <button type="button" class="primary" id="playAgainBtn">Play Another Round</button>
+              <button type="button" id="backPorchBtn">Back to Painted Porch</button>
+            </div>
+          </div>
+          <img
+            class="excited-owl-img"
+            src="assets/creatures/excited_phi.jpg"
+            alt="Excited Phi Owl celebrating round completion"
+            onerror="this.src='assets/creatures/phi_owl.png'; this.onerror=null;"
+          />
+        </div>
+      `;
+      document.getElementById("playAgainBtn").onclick = () => startRound(roundDomainId);
+      document.getElementById("backPorchBtn").onclick = closeRoundModal;
+    }
+
+    function renderCardView(card, swapNotice = "") {
+      selectedOptionIndex = null;
+      isEvaluated = false;
+      currentCard = card;
+
+      if (!Array.isArray(currentCard.displayOptions)) {
+        const prepared = prepareCardForDisplay(currentCard);
+        currentCard.displayOptions = prepared.displayOptions;
+        currentCard.displayAnswerIndex = prepared.displayAnswerIndex;
+      }
+
+      const domTitle = DOMAINS.find((d) => d.id === currentCard.domain)?.title || currentCard.domain;
+
+      document.getElementById("roundDomainBadge").textContent = domTitle;
+      document.getElementById("roundProgressBadge").textContent = `${roundQueue.length + 1} left in queue`;
+      document.getElementById("roundCardIdBadge").textContent = currentCard.id;
+
+      const audioBtnHtml = currentCard.greekId
+        ? `<button type="button" id="cardAudioBtn" style="margin-bottom:10px;">🔊 Pronounce (${escapeHtml(currentCard.greekId)})</button>`
+        : "";
+
+      const optionsHtml = currentCard.displayOptions
+        .map((opt, idx) => `<button type="button" class="option-btn" data-opt="${idx}">${formatText(opt, false)}</button>`)
+        .join("");
+
+      const noticeHtml = swapNotice
+        ? `
+          <div class="owl-feedback" style="border-color:#c9d6e0; background:#f4f8fb;">
+            <img src="assets/creatures/phi_owl.png" alt="Owl" onerror="this.style.display='none'" />
+            <div>
+              <strong>Swapped Card (Free)</strong>
+              <p style="margin:4px 0 0;">${formatText(swapNotice, false)}</p>
+            </div>
+          </div>
+        `
+        : `<div id="feedbackArea"></div>`;
+
+      document.getElementById("roundBody").innerHTML = `
+        <p style="font-size:1.05rem; font-weight:600; margin-top:0;">${formatText(currentCard.prompt, true)}</p>
+        ${audioBtnHtml}
+        <div class="options-list">${optionsHtml}</div>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <button type="button" class="primary" id="actionBtn">Check Assent</button>
+          <button type="button" id="swapCardBtn">Swap Card (Free)</button>
+        </div>
+        ${swapNotice ? `<div id="feedbackArea">${noticeHtml}</div>` : noticeHtml}
+      `;
+
+      if (currentCard.greekId) {
+        const aBtn = document.getElementById("cardAudioBtn");
+        if (aBtn) aBtn.onclick = () => playGreekAudio(currentCard.greekId);
+      }
+
+      document.querySelectorAll("[data-opt]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (isEvaluated) return;
+          document.querySelectorAll("[data-opt]").forEach((b) => b.classList.remove("selected"));
+          btn.classList.add("selected");
+          selectedOptionIndex = Number(btn.getAttribute("data-opt"));
+          playCue("sfx_tap");
+        });
+      });
+
+      document.getElementById("actionBtn").onclick = () => {
+        if (!isEvaluated) {
+          evaluateAnswer();
+        } else {
+          nextCard();
+        }
+      };
+
+      document.getElementById("swapCardBtn").onclick = swapCurrentCard;
+    }
+
+    function swapCurrentCard() {
+      if (!currentCard) return;
+      playCue("sfx_tap");
+
+      const previousId = currentCard.id;
+      swappedIdsInRound.add(previousId);
+
+      // Remove any re-queued copy of this card from the current round so it doesn't loop back
+      roundQueue = roundQueue.filter((c) => c.id !== previousId);
+
+      const pool = cards.filter((c) => c.domain === roundDomainId);
+      const excludeIds = new Set([
+        previousId,
+        ...swappedIdsInRound,
+        ...roundQueue.map((c) => c.id)
+      ]);
+
+      let candidates = pool.filter((c) => !excludeIds.has(c.id));
+      if (candidates.length === 0) {
+        candidates = pool.filter((c) => c.id !== previousId);
+      }
+
+      if (candidates.length === 0) {
+        nextCard();
+        return;
+      }
+
+      const [replacement] = pickWeightedCards(candidates, 1);
+      const preparedReplacement = prepareCardForDisplay(replacement);
+      renderCardView(
+        preparedReplacement,
+        "Set aside for later so you can keep moving—no points lost."
+      );
+    }
+
+    function nextCard() {
+      selectedOptionIndex = null;
+      isEvaluated = false;
+      if (roundQueue.length === 0) {
+        state.domainCounts[roundDomainId] = (state.domainCounts[roundDomainId] || 0) + 1;
+        saveState();
+        playCue("sfx_node_complete");
+        renderDomains();
+        if (pendingMilestones.length > 0) {
+          renderMilestoneCelebration(pendingMilestones.shift());
+        } else {
+          renderRoundComplete();
+        }
+        return;
+      }
+
+      const upcomingCard = roundQueue.shift();
+      renderCardView(upcomingCard);
+    }
+
+    function evaluateAnswer() {
+      if (selectedOptionIndex === null || isEvaluated) return;
+      isEvaluated = true;
+      const feedback = document.getElementById("feedbackArea");
+      const isCorrect = selectedOptionIndex === currentCard.displayAnswerIndex;
+      const prev = state.cardStats[currentCard.id] || { clears: 0, misses: 0, lastSeen: -999 };
+      state.turnCounter += 1;
+
+      if (isCorrect) {
+        playCue("sfx_correct");
+        state.score += POINTS_PER_CARD;
+        roundEarned += POINTS_PER_CARD;
+        const hitNow = collectNewlyUnlockedMilestones(state.score);
+        if (hitNow.length > 0) {
+          pendingMilestones.push(...hitNow);
+        }
+        const cleanClear = !missedInCurrentRound.has(currentCard.id);
+        state.cardStats[currentCard.id] = {
+          clears: (Number(prev.clears) || 0) + (cleanClear ? 1 : 0.5),
+          misses: cleanClear ? Math.max(0, (Number(prev.misses) || 0) - 1) : (Number(prev.misses) || 0),
+          lastSeen: state.turnCounter
+        };
+        saveState();
+        renderDomains();
+        feedback.innerHTML = `
+          <div class="owl-feedback" style="border-color:#8cb88e; background:#f3faf3;">
+            <img src="assets/creatures/phi_owl.png" alt="Owl" onerror="this.style.display='none'" />
+            <div>
+              <strong>Sound Assent (+${POINTS_PER_CARD} pts)</strong>
+              <p style="margin:4px 0 0;">${formatText(currentCard.explanation, false)}</p>
+            </div>
+          </div>
+        `;
+      } else {
+        playCue("sfx_examine_again");
+        missedInCurrentRound.add(currentCard.id);
+        state.cardStats[currentCard.id] = {
+          clears: Number(prev.clears) || 0,
+          misses: (Number(prev.misses) || 0) + 1,
+          lastSeen: state.turnCounter
+        };
+        saveState();
+        roundQueue.push(currentCard);
+        feedback.innerHTML = `
+          <div class="owl-feedback" style="border-color:#dfb968; background:#fffaf0;">
+            <img src="assets/creatures/phi_owl.png" alt="Owl" onerror="this.style.display='none'" />
+            <div>
+              <strong>Examine Again (No Penalty)</strong>
+              <p style="margin:4px 0 0;">${formatText(currentCard.explanation, false)} This card will return once more so you can test your grasp again—or click <strong>Swap Card (Free)</strong> to move on.</p>
+            </div>
+          </div>
+        `;
+      }
+
+      const actionBtn = document.getElementById("actionBtn");
+      actionBtn.textContent = "Continue";
+    }
+
+    function closeRoundModal() {
+      document.getElementById("roundModal").classList.remove("open");
+    }
+
+    function renderLexicon(filterText = "") {
+      const q = filterText.trim().toLowerCase();
+      const list = document.getElementById("lexiconList");
+      const filtered = lexicon.filter(
+        (item) =>
+          !q ||
+          item.greek.toLowerCase().includes(q) ||
+          item.translit.toLowerCase().includes(q) ||
+          item.meaning.toLowerCase().includes(q)
+      );
+      list.innerHTML = filtered
+        .map(
+          (item) => `
+          <div class="lex-item">
+            <div class="lex-head">
+              <div><strong>${escapeHtml(item.translit)}</strong> <span style="color:var(--ink-muted);">(${formatText(item.greek, false)})</span></div>
+              <button type="button" data-play-lex="${escapeHtml(item.id)}">🔊 Audio</button>
+            </div>
+            <div style="margin-top:4px;">${formatText(item.meaning, false)}</div>
+            ${item.trap ? `<div class="trap-note">Translation Trap: ${formatText(item.trap, false)}</div>` : ""}
+          </div>
+        `
+        )
+        .join("");
+
+      list.querySelectorAll("[data-play-lex]").forEach((btn) => {
+        btn.addEventListener("click", () => playGreekAudio(btn.getAttribute("data-play-lex")));
+      });
+    }
+
+    async function tryLoadExternalData() {
+      try {
+        const cardsRes = await fetch("data/cards.json");
+        if (cardsRes.ok) {
+          const cardsJson = await cardsRes.json();
+          const list = Array.isArray(cardsJson) ? cardsJson : cardsJson.cards;
+          if (Array.isArray(list) && list.length > 0) {
+            cards = list.map(normalizeCard);
+            renderDomains();
+          }
+        }
+      } catch {}
+
+      try {
+        const lexRes = await fetch("data/lexicon_data.json");
+        if (lexRes.ok) {
+          const lexJson = await lexRes.json();
+          if (Array.isArray(lexJson.greekTerms) && lexJson.greekTerms.length > 0) {
+            const mapped = lexJson.greekTerms.map((t) => ({
+              id: t.id || t.audioId || (t.transliteration || "").toLowerCase().replace(/[^a-z0-9]/g, ""),
+              greek: t.greek || t.script || "",
+              translit: t.transliteration || t.term || "",
+              meaning: t.technicalMeaning || t.literalMeaning || t.definition || "",
+              trap: t.translationTrap || ""
+            })).filter((x) => x.translit && x.meaning);
+            if (mapped.length > 0) lexicon = mapped;
+          }
+        }
+      } catch {}
+    }
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      syncInstallButtonVisibility();
+    });
+
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      localStorage.setItem(INSTALLED_KEY, "1");
+      closeInstallModal();
+      syncInstallButtonVisibility();
+    });
+
+    document.getElementById("installAppBtn").onclick = async () => {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        if (choice && choice.outcome === "accepted") {
+          localStorage.setItem(INSTALLED_KEY, "1");
+          syncInstallButtonVisibility();
+        }
+      } else {
+        openInstallModal();
+      }
+    };
+    document.getElementById("closeInstallBtn").onclick = closeInstallModal;
+    document.getElementById("doneInstallGuideBtn").onclick = closeInstallModal;
+
+    document.getElementById("closeRoundBtn").onclick = closeRoundModal;
+    document.getElementById("resetScoreBtn").onclick = openResetModal;
+    document.getElementById("closeResetBtn").onclick = closeResetModal;
+    document.getElementById("resetScoreOnlyBtn").onclick = () => applyReset("score");
+    document.getElementById("resetAllProgressBtn").onclick = () => applyReset("all");
+    document.getElementById("openLexiconBtn").onclick = () => {
+      renderLexicon(document.getElementById("lexSearchInput").value);
+      document.getElementById("lexiconModal").classList.add("open");
+    };
+    document.getElementById("closeLexiconBtn").onclick = () => {
+      document.getElementById("lexiconModal").classList.remove("open");
+    };
+    document.getElementById("lexSearchInput").oninput = (e) => renderLexicon(e.target.value);
+    document.getElementById("muteBtn").onclick = () => {
+      state.muted = !state.muted;
+      saveState();
+    };
+
+    syncInstallButtonVisibility();
+    updateHud();
+    renderDomains();
+    renderLexicon();
+    tryLoadExternalData();
+  </script>
+</body>
+</html>

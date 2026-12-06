@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2f4858" />
   <title>Stoic Path — Painted Porch Study Arcade</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
   <style>
     :root {
       --bg-stone: #f3ece0;
@@ -81,6 +85,7 @@
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.92rem;
+      white-space: nowrap;
     }
 
     button {
@@ -108,6 +113,32 @@
 
     button.primary:hover {
       background: #8f3f26;
+    }
+
+    .install-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--accent-slate);
+      color: #fff;
+      border-color: var(--accent-slate);
+      font-weight: 600;
+      padding: 7px 12px;
+      white-space: nowrap;
+    }
+
+    .install-btn:hover {
+      background: #233642;
+      border-color: #233642;
+    }
+
+    .install-btn-icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      object-fit: cover;
+      display: block;
+      flex-shrink: 0;
     }
 
     main {
@@ -171,6 +202,33 @@
       font-size: 0.85rem;
       font-weight: 600;
       color: var(--accent-olive);
+    }
+
+    .site-footer {
+      margin-top: 18px;
+      padding: 12px 6px 4px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .site-footer .author-line {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .site-footer .cosp-line {
+      margin-top: 4px;
+    }
+
+    .site-footer a {
+      color: var(--accent-terracotta);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .site-footer a:hover {
+      text-decoration: underline;
     }
 
     .modal-backdrop {
@@ -360,12 +418,6 @@
       color: var(--accent-terracotta);
       margin-top: 6px;
     }
-
-    .footer-note {
-      margin-top: 14px;
-      font-size: 0.82rem;
-      color: var(--ink-muted);
-    }
   </style>
 </head>
 <body>
@@ -376,6 +428,10 @@
     </div>
     <div class="hud-group">
       <div class="score-pill" id="scoreHud">Score: 0 pts</div>
+      <button type="button" class="install-btn" id="installAppBtn" title="Install Stoic Path App">
+        <img class="install-btn-icon" src="./assets/icons/icon-192.png" alt="" onerror="this.style.display='none'" />
+        <span>Download App</span>
+      </button>
       <button type="button" id="openLexiconBtn">Greek Lexicon</button>
       <button type="button" id="resetScoreBtn">Reset Score</button>
       <button type="button" id="muteBtn">SFX: On</button>
@@ -397,10 +453,38 @@
         </div>
 
         <div class="domain-grid" id="domainGrid"></div>
-        <div class="footer-note" id="dataStatusNote">Loading card bank...</div>
       </div>
     </section>
+
+    <footer class="site-footer">
+      <div class="author-line">Authored by Walter Moss &bull; Art by George &ldquo;D.E.&rdquo; Moss</div>
+      <div class="cosp-line">
+        More info at the <a href="https://collegeofstoicphilosophers.org" target="_blank" rel="noopener noreferrer">College of Stoic Philosophers</a>
+      </div>
+    </footer>
   </main>
+
+  <!-- Install Guide Fallback Modal (for browsers without beforeinstallprompt) -->
+  <div class="modal-backdrop" id="installModal" aria-modal="true" role="dialog">
+    <div class="card-box" style="max-width: 520px;">
+      <div class="card-header">
+        <strong>Install Stoic Path</strong>
+        <button type="button" id="closeInstallBtn">Close</button>
+      </div>
+      <p style="margin-top:0; color:var(--ink-muted);">
+        Save <strong>Stoic Path</strong> as a standalone app with its Phi Owl icon:
+      </p>
+      <ul style="margin:0 0 16px 20px; color:var(--ink); display:grid; gap:8px;">
+        <li><strong>Mac (Safari):</strong> Click the <strong>Share</strong> button in the toolbar (or <em>File</em> menu) and choose <strong>Add to Dock</strong>.</li>
+        <li><strong>iPhone / iPad (Safari):</strong> Tap the <strong>Share</strong> button, then tap <strong>Add to Home Screen</strong>.</li>
+        <li><strong>Desktop (Chrome / Edge):</strong> Click the install icon in the address bar or open the browser menu and choose <em>Install Stoic Path</em>.</li>
+        <li><strong>Android (Chrome):</strong> Tap the menu (⋮) and select <strong>Install app</strong> or <strong>Add to Home screen</strong>.</li>
+      </ul>
+      <div style="display:flex; justify-content:flex-end;">
+        <button type="button" class="primary" id="doneInstallGuideBtn">Got It</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Round / Card / Milestone Modal -->
   <div class="modal-backdrop" id="roundModal" aria-modal="true" role="dialog">
@@ -467,6 +551,7 @@
 
   <script>
     const STORAGE_KEY = "stoic_path_arcade_v1";
+    const INSTALLED_KEY = "stoic_path_installed_v1";
     const POINTS_PER_CARD = 10;
     const CARDS_PER_ROUND = 5;
     const MILESTONE_THRESHOLDS = [100, 250, 500, 1000, 2500, 5000];
@@ -540,6 +625,22 @@
       { id: "physis", greek: "φύσις", translit: "physis", meaning: "Nature or natural growth/principle.", trap: "Covers both cosmic nature and the organized nature of a living thing." },
       { id: "synkatathesis", greek: "συγκατάθεσις", translit: "synkatathesis", meaning: "Assent; approving an impression as true or fitting.", trap: "Impressions arrive automatically; assent is where agency lives." }
     ];
+
+    let deferredInstallPrompt = null;
+
+    function isStandaloneApp() {
+      return (
+        window.matchMedia("(display-mode: standalone)").matches ||
+        window.navigator.standalone === true ||
+        localStorage.getItem(INSTALLED_KEY) === "1"
+      );
+    }
+
+    function syncInstallButtonVisibility() {
+      const btn = document.getElementById("installAppBtn");
+      if (!btn) return;
+      btn.style.display = isStandaloneApp() ? "none" : "inline-flex";
+    }
 
     function escapeHtml(str) {
       return String(str || "")
@@ -683,6 +784,15 @@
 
     function closeResetModal() {
       document.getElementById("resetModal").classList.remove("open");
+    }
+
+    function openInstallModal() {
+      playCue("sfx_tap");
+      document.getElementById("installModal").classList.add("open");
+    }
+
+    function closeInstallModal() {
+      document.getElementById("installModal").classList.remove("open");
     }
 
     function collectNewlyUnlockedMilestones(newScore) {
@@ -1044,7 +1154,6 @@
     }
 
     async function tryLoadExternalData() {
-      const statusEl = document.getElementById("dataStatusNote");
       try {
         const cardsRes = await fetch("data/cards.json");
         if (cardsRes.ok) {
@@ -1072,11 +1181,37 @@
             if (mapped.length > 0) lexicon = mapped;
           }
         }
-        statusEl.textContent = `Loaded ${cards.length} arcade cards across 4 domains & ${lexicon.length} lexicon entries.`;
-      } catch {
-        statusEl.textContent = `Running standalone/local with ${cards.length} cards across History, Logic, Physics, and Ethics.`;
-      }
+      } catch {}
     }
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      syncInstallButtonVisibility();
+    });
+
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      localStorage.setItem(INSTALLED_KEY, "1");
+      closeInstallModal();
+      syncInstallButtonVisibility();
+    });
+
+    document.getElementById("installAppBtn").onclick = async () => {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt = null;
+        if (choice && choice.outcome === "accepted") {
+          localStorage.setItem(INSTALLED_KEY, "1");
+          syncInstallButtonVisibility();
+        }
+      } else {
+        openInstallModal();
+      }
+    };
+    document.getElementById("closeInstallBtn").onclick = closeInstallModal;
+    document.getElementById("doneInstallGuideBtn").onclick = closeInstallModal;
 
     document.getElementById("closeRoundBtn").onclick = closeRoundModal;
     document.getElementById("resetScoreBtn").onclick = openResetModal;
@@ -1096,6 +1231,7 @@
       saveState();
     };
 
+    syncInstallButtonVisibility();
     updateHud();
     renderDomains();
     renderLexicon();
