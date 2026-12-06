@@ -664,9 +664,13 @@
 
     function formatText(str, isPrompt = false) {
       const cleaned = isPrompt ? cleanPromptPrefix(str) : String(str || "");
-      const parts = cleaned.split(/(\*[^*\n]+\*)/g);
+      const parts = cleaned.split(/(\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g);
       return parts
         .map((part) => {
+          if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
+            const inner = wrapGreekScript(escapeHtml(part.slice(2, -2)));
+            return `<strong>${inner}</strong>`;
+          }
           if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
             const inner = wrapGreekScript(escapeHtml(part.slice(1, -1)));
             return `<em>${inner}</em>`;
