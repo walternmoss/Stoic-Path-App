@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Stoic Path Unified Card Bank",
-    "version": "2.3.0",
-    "notes": "Deduplicated, register-aligned (Greek/Latin), and length-balanced 4-option arcade card deck across History, Logic, Physics, and Ethics, plus sourced Stoic maxim cards."
+    "version": "2.4.0",
+    "notes": "Refreshed esoteric/technical cards for arcade accessibility and added scholarly nuance to contested epistemology, action theory, and physics cards."
   },
   "cards": [
     {
@@ -77,7 +77,7 @@
         "It remains consistent across all possible future cosmic cycles"
       ],
       "answer": 0,
-      "explanation": "When sense organs, medium, and mind are healthy and unobstructed, a kataleptic impression grasps reality cleanly.",
+      "explanation": "In Early Stoic epistemology, a kataleptic impression is meant to grasp what is real clearly—though Academic Skeptics challenged whether any impression could be completely indistinguishable from a false one, sparking one of antiquity's sharpest debates.",
       "audio": null
     },
     {
@@ -122,22 +122,22 @@
         "4. The ruling center freely grants or withholds assent (*synkatathesis*)"
       ],
       "answer": 0,
-      "explanation": "Between stimulus and response sits the propositional judgment where human moral agency lives.",
+      "explanation": "Between external impression and voluntary assent lies the space where human judgment shapes how we respond—though ancient sources vary in how finely they divide the intermediate steps.",
       "audio": null
     },
     {
       "id": "u2_n2_q4",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "In a rational adult, how does an impulse toward action (*hormē*; Latin: *impetus*) arise?",
+      "prompt": "In standard Stoic accounts of adult human agency, what mediates between a practical impression (*phantasia hormētikē*) and an impulse toward action (*hormē*; Latin: *impetus*)?",
       "options": [
-        "When the mind assents to a practical impression that acting now is fitting",
-        "Whenever external objects exert direct physical pull upon the limbs",
-        "Through automatic reflexes operating apart from the ruling center",
-        "From unexamined passions before any proposition is formed"
+        "Rational assent (*synkatathesis*) within the ruling center (*hēgemonikon*)",
+        "Direct physical attraction exerted by external objects upon the limbs",
+        "Automatic bodily reflexes operating independently of the ruling center",
+        "Unexamined passions arising before any proposition is entertained"
       ],
       "answer": 0,
-      "explanation": "Non-rational animals act directly upon impressions, whereas human impulses are mediated by rational assent.",
+      "explanation": "Whereas non-rational animals move directly upon impressions, Stoic psychology holds that adult human action is mediated by rational assent—though fragmentary and polemical sources (such as Stobaeus, Plutarch, and Seneca) leave room for scholarly debate over the exact sequence linking assent, *hormē*, and rational wishing (*boulēsis*).",
       "audio": null
     },
     {
@@ -257,7 +257,7 @@
         "It neither exists nor subsists in any sense within Stoic dialectic"
       ],
       "answer": 0,
-      "explanation": "Only bodies exist (*einai*); place, time, void, and sayables subsist (*hyphistanai*).",
+      "explanation": "In Stoic dialectic, bodies exist as acting/acted-upon things while sayables (*lekta*) subsist as incorporeal meanings—a distinction that generated rich debate over how meaning, speech, and truth relate.",
       "audio": null
     },
     {
@@ -369,15 +369,15 @@
       "id": "u2_n5_q5",
       "domain": "logic",
       "tag": "Concept",
-      "prompt": "What structural pattern do all five of Chrysippus's undemonstrated syllogisms share?",
+      "prompt": "Why did Chrysippus organize valid reasoning around a small set of basic inference forms ('indemonstrables')?",
       "options": [
-        "A complex first premise paired with a simple second premise to yield a conclusion",
-        "Two simple premises combined to establish a complex conditional conclusion",
-        "Three nested conditional premises linked in a single chain",
-        "A negated conclusion paired with two disjunctive premises"
+        "To test whether a conclusion truly follows from premises without hidden gaps",
+        "To replace everyday ethical judgment with formal symbolic puzzles",
+        "To prove that every valid argument automatically has true premises",
+        "To show that conditional statements cannot be used in practical life"
       ],
       "answer": 0,
-      "explanation": "The complex first premise establishes a logical link, and the simple second premise affirms or denies one component to unlock the conclusion.",
+      "explanation": "Basic inference schemas—like affirming a condition when its 'if' clause holds—give a clear check on whether reasoning is sound.",
       "audio": null
     },
     {
@@ -398,16 +398,16 @@
     {
       "id": "u2_n6_q2",
       "domain": "logic",
-      "tag": "Concept",
-      "prompt": "Why did Chrysippus sometimes rewrite conditional claims ('If Fabius was born at the rising of the Dog Star, he will not die at sea') as negated conjunctions ('Not both...')?",
+      "tag": "Case Study",
+      "prompt": "Two events happen around the same time, and you wonder whether one caused the other. What is the most Stoic logical move?",
       "options": [
-        "To state an empirical co-occurrence without implying fatalistic necessity",
-        "To turn an empirical observation into a logically necessary law of nature",
-        "To show that celestial events directly compel every human choice",
-        "To prove that conditional propositions lack any truth value in dialectic"
+        "Distinguish mere co-occurrence from a proven causal or logical link",
+        "Treat two nearby events as proof of direct cause and effect",
+        "Assume chance governs everything so causal links don't matter",
+        "Decide that if-then statements have no place in everyday inquiry"
       ],
       "answer": 0,
-      "explanation": "Cicero (On Fate 15) shows how Chrysippus used negated conjunctions to preserve contingency and human agency.",
+      "explanation": "Stoic dialectic encourages careful precision about what actually follows from what rather than jumping from coincidence to certainty.",
       "audio": null
     },
     {
@@ -773,46 +773,46 @@
     {
       "id": "log_syl_29",
       "domain": "logic",
-      "tag": "Syllogism",
-      "prompt": "Consider the Megarian/Stoic 'Heap' paradox (Sorites): '1 grain of wheat is not a heap; adding 1 grain never turns a non-heap into a heap; therefore 10,000 grains are not a heap.' How did Chrysippus advise responding as the grains increase?",
+      "tag": "Case Study",
+      "prompt": "A colleague makes a sweeping generalization from a single awkward exchange. How does Stoic Logic help you test the claim?",
       "options": [
-        "Pause and withhold assent (*epochē*) just before the vague threshold",
-        "Set a fixed grain count where every pile suddenly becomes a heap",
-        "Treat the first grain that feels noticeably heavier as certain grasp",
-        "Reject conditional premises so every Sorites chain fails"
+        "Check whether the conclusion actually follows from verified facts before assenting",
+        "Treat any confident-sounding claim as true until proven otherwise",
+        "Match the generalization with an equally sweeping counter-claim",
+        "Assume the conclusion is false simply because it sounds forceful"
       ],
       "answer": 0,
-      "explanation": "Recorded by Sextus Empiricus and Cicero (*Academica* 2.93), Chrysippus recommended falling silent (hesitating/withholding assent) as vague boundaries approach.",
+      "explanation": "Stoic dialectic trains you to separate valid inference and solid evidence from plausible-sounding leaps.",
       "audio": null
     },
     {
       "id": "log_syl_30",
       "domain": "logic",
-      "tag": "Syllogism",
-      "prompt": "Examine the 'Horned Sophism' (Keratinēs): 'What you have not lost, you still have; you have not lost horns; therefore, you still have horns.' What makes this argument unsound?",
+      "tag": "Case Study",
+      "prompt": "Someone argues: 'If you haven't lost your calm today, you still have it; you haven't lost it; therefore you're unshakeable.' Where is the hidden assumption?",
       "options": [
-        "Premise 1 presupposes you once possessed everything you have not lost",
+        "It assumes an unchallenged condition hasn't yet been tested by a hard trigger",
         "It commits the fallacy of affirming the consequent",
-        "Horns are incorporeal *lekta* rather than corporeal bodies",
-        "It denies the antecedent of a true conditional premise"
+        "It treats calm as an incorporeal *lekton* rather than a judgment",
+        "It denies the antecedent of a true conditional statement"
       ],
       "answer": 0,
-      "explanation": "Chrysippus analyzed sophisms (*sophismata*) like the Horned Argument to train students to spot hidden equivocations and false premises.",
+      "explanation": "Everyday sophisms often hide an unexamined assumption inside a plausible-sounding premise—testing premises keeps judgment honest.",
       "audio": null
     },
     {
       "id": "log_syl_31",
       "domain": "logic",
-      "tag": "Syllogism",
-      "prompt": "Examine the 'Nobody' (Outis) sophism: 'If someone is in Athens, they are not in Megara; Man is in Athens; therefore, Man is not in Megara.' How did Chrysippus solve it?",
+      "tag": "Case Study",
+      "prompt": "Someone says: 'People are unreliable; Sam is a person; therefore Sam is unreliable.' How does a Stoic evaluate this inference?",
       "options": [
-        "By treating 'Man' as an abstract universal, not a definite individual",
-        "By treating Athens and Megara as the same location in premise two",
-        "By denying that any individual human can travel between cities",
-        "By accepting that 'Man' as a universal is a corporeal body"
+        "Question the universal premise—others' flaws don't settle Sam's character",
+        "Accept the conclusion immediately because the premise sounds experienced",
+        "Treat 'unreliable' as a physical body rather than an evaluation",
+        "Conclude that no person can ever be trusted in any situation"
       ],
       "answer": 0,
-      "explanation": "For Chrysippus, valid inference requires definite reference to existing particulars rather than ambiguous universal terms.",
+      "explanation": "Careful reasoning checks whether a general rule truly applies without exception to a specific person or case.",
       "audio": null
     },
     {
@@ -1112,7 +1112,7 @@
         "Because external fortune bends human character regardless of how we examine impressions"
       ],
       "answer": 0,
-      "explanation": "While actions differ in their social appropriateness, moral goodness itself admits of no half-measures.",
+      "explanation": "Early Stoics drew a sharp theoretical line between perfected wisdom and everyday error, while in practice focusing daily training on *prokoptontes* making steady progress in fitting actions (*kathēkonta*).",
       "audio": null
     },
     {
@@ -1457,7 +1457,7 @@
         "Maintaining bodily survival at all costs as the highest natural priority"
       ],
       "answer": 0,
-      "explanation": "Because our essential self is our rational *hēgemonikon*, betraying justice to save one's skin destroys the very self we sought to preserve.",
+      "explanation": "For mature rational beings, Stoics held that preserving moral integrity matters above all—while still recognizing nuanced duties (*kathēkonta*) around health, life, and 'reasonable departure' in extreme circumstances.",
       "audio": null
     },
     {
@@ -1794,30 +1794,30 @@
       "id": "u3_n1_q4",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "How did Chrysippus treat universal concepts (such as 'Humanity in general' or Plato's eternal Ideas)?",
+      "prompt": "In Stoic physics, why do concrete things in the physical world matter so much compared to abstract ideas in the abstract?",
       "options": [
-        "As mental abstractions ('not-somethings', *outina*) rather than independently existing things",
-        "As divine living bodies residing in the upper celestial region of the cosmos",
-        "As incorporeal subsistents alongside place, time, void, and sayables (*lekta*)",
-        "As subtle pneumatic qualities shared by every rational human soul"
+        "Only corporeal bodies act and interact causally in the physical cosmos",
+        "Abstract concepts have more physical force than material bodies",
+        "Physical objects are illusions until turned into abstract categories",
+        "Causal interaction happens only outside space and time"
       ],
       "answer": 0,
-      "explanation": "Chrysippus argued that only individual corporeal things exist; general concepts are mental constructs abstracted from particulars.",
+      "explanation": "Stoics grounded physical reality in active and passive bodies acting on one another, treating general concepts as mental notions rather than separate physical things.",
       "audio": null
     },
     {
       "id": "u3_n1_q5",
       "domain": "physics",
-      "tag": "Concept",
-      "prompt": "Because time is an incorporeal continuum in Stoic physics, what is the ontological status of the present moment?",
+      "tag": "Case Study",
+      "prompt": "You are dwelling on a past regret or worrying about next week while sitting at your desk right now. Where can you actually act?",
       "options": [
-        "It subsists as a divisible boundary where past and future meet, rather than a body",
-        "It exists as a brief corporeal pulse of *pneuma* moving through the cosmos",
-        "It neither exists nor subsists because only complete intervals are real",
-        "It subsists as a static container holding past and future events apart"
+        "In the present moment, where your current assent and choices take place",
+        "In the past, by re-arguing what already happened",
+        "In the future, by locking in external outcomes ahead of time",
+        "Outside time altogether, by stepping away from daily duties"
       ],
       "answer": 0,
-      "explanation": "Chrysippus compared the present moment to a mathematical point dividing a line—real and subsisting, though not a corporeal body.",
+      "explanation": "While past and future frame our perspective, real moral agency always happens in the present act of judgment and choice.",
       "audio": null
     },
     {
@@ -1839,15 +1839,15 @@
       "id": "u3_n2_q2",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "Chrysippus outlined three distinct ways physical substances combine. Which example illustrates **Juxtaposition (parathesis)**?",
+      "prompt": "How did Stoics picture active *pneuma* (breath/tension) working through the physical world?",
       "options": [
-        "Grains of wheat and barley mixed together while remaining separate particles",
-        "A drop of wine blending thoroughly through water while keeping its own nature",
-        "Substances fusing into a single unified compound with new properties throughout",
-        "Pneuma stretching across an object to hold its parts in cohesive tension"
+        "As a pervading physical force giving cohesion, life, and order to matter",
+        "As separate particles floating without contact across empty space",
+        "As a detached observer watching matter without touching it",
+        "As an external force that only acts on inanimate stones"
       ],
       "answer": 0,
-      "explanation": "Total blending (*krasis di' holōn*) explains how active *pneuma* thoroughly pervades passive matter without losing its rational nature.",
+      "explanation": "Rather than treating matter as dead or disconnected, Stoics saw active *pneuma* permeating the cosmos and sustaining its structure.",
       "audio": null
     },
     {
@@ -1914,15 +1914,15 @@
       "id": "u3_n3_q2",
       "domain": "physics",
       "tag": "Concept",
-      "prompt": "Chrysippus drew a careful cosmological distinction between 'The Whole' (*to holon*) and 'The All' (*to pan*). What is the difference?",
+      "prompt": "In Stoic cosmology, what surrounds the finite, ordered cosmos (*kosmos*)?",
       "options": [
-        "The Whole is the finite ordered cosmos; The All is the cosmos plus infinite void",
-        "The Whole is the cosmos plus infinite void; The All is the finite ordered cosmos",
-        "The Whole is passive matter and *pneuma*; The All is the four incorporeals combined",
-        "The Whole is the upper celestial realm; The All is Earth and its surrounding air"
+        "Infinite void",
+        "A solid crystal wall",
+        "Another rival cosmos",
+        "Pure nothingness with no space"
       ],
       "answer": 0,
-      "explanation": "Infinite extracosmic void surrounds the finite cosmos so that the universe has room to expand during periodic conflagration.",
+      "explanation": "Stoics pictured a single ordered cosmos surrounded by infinite void, giving the universe room without turning the cosmos itself into something limitless.",
       "audio": null
     },
     {
@@ -2207,7 +2207,7 @@
         "Each renewed cycle preserves individual souls intact from the prior world-order"
       ],
       "answer": 0,
-      "explanation": "Chrysippus reasoned that if Providence is completely wise, a regenerated cosmos cannot improve upon perfection—affirming the goodness of this very life.",
+      "explanation": "Early Stoics such as Chrysippus discussed periodic cosmic renewal (*ekpyrōsis* and *apokatastasis*), though later figures like Panaetius were more cautious—showing that even physics doctrines saw debate within the school.",
       "audio": null
     },
     {
@@ -2243,46 +2243,46 @@
     {
       "id": "phy_exp_09",
       "domain": "physics",
-      "tag": "Physics & Cosmology",
-      "prompt": "What are the 'four genera' (*genē*) or categories that Stoics used to classify everything that 'is something' (*ti*)?",
+      "tag": "Concept",
+      "prompt": "How does Stoic physics help you look at a challenge—such as a tough project or steep hill—without panic?",
       "options": [
-        "Substrates, Qualities, Dispositions, and Relative Dispositions",
-        "Bodies, Incorporeals, Substrates, and Universal Abstractions",
-        "Mineral Cohesion, Organic Growth, Animal Soul, and Reason",
-        "Active Fire, Active Air, Passive Water, and Passive Earth"
+        "By viewing it as part of a connected physical order rather than an isolated disaster",
+        "By pretending physical limits and effort do not apply to you",
+        "By treating every physical obstacle as a sign of moral failure",
+        "By separating your body completely from natural cause and effect"
       ],
       "answer": 0,
-      "explanation": "Stoic metaphysics mapped reality through underlying matter/substrate, essential/common qualities, internal states/postures, and relational states.",
+      "explanation": "Stoic physics situates human effort inside a coherent natural world, helping keep difficulties in proportion.",
       "audio": null
     },
     {
       "id": "phy_exp_10",
       "domain": "physics",
-      "tag": "Physics & Cosmology",
-      "prompt": "How did the Stoics distinguish a 'quality' (*poion*) from a 'disposition' (*pōs echon*)?",
+      "tag": "Concept",
+      "prompt": "In Stoic terms, what is the difference between a lasting trait of character and a passing mood or posture?",
       "options": [
-        "A quality is a stable trait of a body; a disposition is a changeable state or posture",
-        "A quality is a changeable posture of a body; a disposition is a permanent trait",
-        "A quality belongs to passive matter alone; a disposition belongs to active *pneuma*",
-        "A quality is an incorporeal feature; a disposition is a corporeal body"
+        "A lasting trait is a steady disposition; a mood or posture is temporary",
+        "A passing mood is permanent; a character trait shifts every hour",
+        "Both mean the exact same thing in Stoic psychology",
+        "Only external circumstances count as lasting dispositions"
       ],
       "answer": 0,
-      "explanation": "Being seated, holding a hand open or closed, or standing beside a column are dispositions (*pōs echonta*) of a body.",
+      "explanation": "Stoics distinguished enduring states of character and tension from temporary shifts in state or circumstance.",
       "audio": null
     },
     {
       "id": "phy_exp_11",
       "domain": "physics",
-      "tag": "Physics & Cosmology",
-      "prompt": "In the ancient 'Growing Argument' (*auxētikos logos*)—e.g., Dion grows or loses a foot—how did Chrysippus explain how Dion remains the same individual over time?",
+      "tag": "Case Study",
+      "prompt": "Over ten years, your skills, habits, and responsibilities change considerably while you remain the same person. What anchors continuity in Stoic thought?",
       "options": [
-        "Dion's peculiar quality (*idion poion*) persists while material parts shift",
-        "Dion's material substance remains unchanged while his outward shape varies",
-        "Dion's identity rests on an incorporeal subsistent rather than a body",
-        "Dion stays the same only when gaining matter, not when losing a limb"
+        "Your enduring personal character and rational agency through changing phases",
+        "Keeping every external habit and role frozen without change",
+        "Relying on physical comfort staying identical year after year",
+        "Ignoring past growth because each day is unconnected"
       ],
       "answer": 0,
-      "explanation": "Chrysippus addressed growth and change by distinguishing an individual's enduring peculiar quality from shifting material constituents.",
+      "explanation": "Even as bodies and circumstances change over time, a person's character and moral purpose give genuine continuity.",
       "audio": null
     },
     {
@@ -2327,22 +2327,22 @@
         "As reliable guides to moral virtue when paired with assent"
       ],
       "answer": 0,
-      "explanation": "Chrysippus defended divination in principle on causal grounds while insisting that true moral wisdom still requires rational judgment.",
+      "explanation": "Many Stoics defended divination in principle as reading natural signs within a causally ordered cosmos, even while debating its methods and insisting that moral wisdom always depends on rational judgment.",
       "audio": null
     },
     {
       "id": "phy_exp_15",
       "domain": "physics",
-      "tag": "Physics & Cosmology",
-      "prompt": "In Stoic physics, why can two bodies NOT occupy the exact same place by mere 'juxtaposition' (*parathesis*), yet *pneuma* can permeate matter via 'total blending' (*krasis di' holōn*)?",
+      "tag": "Concept",
+      "prompt": "Why did Stoics describe the cosmos as unified through *pneuma* and tension (*tonos*)?",
       "options": [
-        "Total blending lets bodies interpenetrate through the same volume while keeping distinct traits",
-        "Total blending merges two bodies into one new substance with no separable traits",
-        "Juxtaposition blends two bodies throughout while leaving their surfaces untouched",
-        "Total blending reduces active *pneuma* to an incorporeal presence inside matter"
+        "To explain how parts of nature hold together and affect one another as a whole",
+        "To argue that physical things never interact or influence one another",
+        "To show that only non-physical spirits have real power in nature",
+        "To claim that tension in nature is always harmful and destructive"
       ],
       "answer": 0,
-      "explanation": "Chrysippus's doctrine of *krasis di' holōn* was a signature physics innovation designed to explain co-extension without mutual destruction.",
+      "explanation": "Pneumatic tension (*tonos*) gave Stoics a physical account of how objects hold together and how parts of the cosmos interact.",
       "audio": null
     },
     {
@@ -2709,15 +2709,15 @@
       "id": "his_exp_01",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "Which Stoic scholarch succeeded Chrysippus around 206 BCE and is remembered for writing influential treatises on Logic, Ethics, and the goal of life?",
+      "prompt": "After Zeno and Cleanthes, who became the third head of the Stoa and gave the school much of its systematic shape?",
       "options": [
-        "Zeno of Tarsus (succeeded by Diogenes of Babylon)",
-        "Musonius Rufus (teacher of Epictetus in Rome)",
-        "Hierocles of Alexandria (author of Elements of Ethics)",
-        "Posidonius of Apamea (Middle Stoic polymath at Rhodes)"
+        "Chrysippus of Soli",
+        "Musonius Rufus",
+        "Hierocles",
+        "Marcus Aurelius"
       ],
       "answer": 0,
-      "explanation": "Zeno of Tarsus succeeded Chrysippus as fourth scholarch of the Athenian Stoa, followed by Diogenes of Babylon and Antipater of Tarsus.",
+      "explanation": "Chrysippus shaped Early Stoic logic, physics, and ethics into a comprehensive system and defended it against rival schools.",
       "audio": null
     },
     {
@@ -2769,15 +2769,15 @@
       "id": "his_exp_05",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "What carbonized papyrus roll discovered at Herculaneum preserves part of Chrysippus's technical treatise *Logical Questions* (*Logika Zētēmata*)?",
+      "prompt": "Why do historians of Stoicism pay special attention to later Roman writers like Cicero, Seneca, and Epictetus?",
       "options": [
-        "PHerc. 307 (Herculaneum papyrus)",
-        "Codex Vaticanus Graecus 1950",
-        "The Strasbourg Papyrus",
-        "The Oxyrhynchus Hymn"
+        "They preserve much of what we know about earlier Greek Stoic arguments and practices",
+        "They invented Stoicism in Rome with no connection to earlier Greek teachers",
+        "They rejected all Greek Stoic terms and wrote exclusively on geometry",
+        "They left behind complete surviving libraries of Zeno's own books"
       ],
       "answer": 0,
-      "explanation": "Recovered from Philodemus's library at Herculaneum, PHerc. 307 offers rare direct physical evidence of Chrysippus's own technical prose.",
+      "explanation": "Because most Early Stoic treatises survive only in fragments or summaries, Roman and later Greek writers are vital bridges to the tradition.",
       "audio": null
     },
     {
@@ -2829,45 +2829,45 @@
       "id": "his_exp_09",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "Which Early Stoic pupil of Zeno edited and preserved many of Zeno's ethical teachings and wrote extensively on appropriate actions (*kathēkonta*)?",
+      "prompt": "How did early Stoics view involvement in civic life and public responsibility?",
       "options": [
-        "Persaeus of Citium (alongside Sphaerus of Borysthenes)",
-        "Panaetius of Rhodes (alongside Posidonius of Apamea)",
-        "Hierocles of Alexandria (alongside Cornutus of Leptis)",
-        "Musonius Rufus (alongside Arrian of Nicomedia)"
+        "As a natural arena for practicing justice and duty when circumstances allow",
+        "As something a true philosopher must always avoid in favor of solitude",
+        "As valuable only when it brings wealth and high public honors",
+        "As a distraction from every kind of ethical self-examination"
       ],
       "answer": 0,
-      "explanation": "Persaeus—Zeno's fellow Cypriot, companion, and household member—and Sphaerus helped spread Early Stoic ethics across Hellenistic courts.",
+      "explanation": "From Zeno's public porch in Athens to Roman senators and an emperor, Stoics generally saw social and civic duty as central to human nature.",
       "audio": null
     },
     {
       "id": "his_exp_10",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "Which Early Stoic philosopher traveled to Sparta to advise King Cleomenes III on civic education and constitutional reform?",
+      "prompt": "What distinguished the Stoic approach to daily life from the more austere, anti-convention lifestyle of the Cynics?",
       "options": [
-        "Sphaerus of Borysthenes",
-        "Aristo of Chios",
-        "Diogenes of Babylon",
-        "Posidonius of Apamea"
+        "Stoics paired core ethical commitment with engagement in ordinary social roles and duties",
+        "Stoics treated wealth and status as moral goods while Cynics ignored ethics",
+        "Stoics rejected virtue as the highest good while Cynics affirmed it",
+        "Stoics taught only in private households while Cynics taught in schools"
       ],
       "answer": 0,
-      "explanation": "A student of both Zeno and Cleanthes, Sphaerus helped revive traditional Spartan communal training (*agōgē*) and wrote on definitions and ethics.",
+      "explanation": "While honoring Cynic roots, Stoics developed practical frameworks (*kathēkonta* and preferred indifferents) for living within society and family roles.",
       "audio": null
     },
     {
       "id": "his_exp_11",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "Why did Cleanthes earn the affectionate nickname 'Phreantles' ('The Well-Drawer') from fellow Athenians?",
+      "prompt": "What do stories about Cleanthes working night jobs to afford daytime study in Athens illustrate about the early Stoa?",
       "options": [
-        "He drew water at night for gardens to fund his daytime Stoic studies",
-        "He authored a technical study of water lifting and hydraulic mechanics",
-        "He held that water serves as the primary active principle in nature",
-        "He delivered his main lessons beside a public well near the Agora"
+        "Philosophical training was open to people of modest means through steady dedication",
+        "Only wealthy citizens could attend lectures in the Athenian schools",
+        "Stoics required students to abandon everyday work before studying",
+        "Early Stoics viewed manual labor as incompatible with philosophy"
       ],
       "answer": 0,
-      "explanation": "Cleanthes's tireless work ethic and steadiness earned deep respect in Athens, leading Zeno to name him his successor.",
+      "explanation": "Cleanthes's example—like Epictetus's later background—shows Stoicism drawing people from varied walks of life rather than a single elite class.",
       "audio": null
     },
     {
@@ -2964,15 +2964,15 @@
       "id": "his_exp_18",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "Who was the Stoic philosopher whom Cicero housed in his own Roman residence for decades, praising his character and learning in his letters?",
+      "prompt": "How did Stoic philosophy reach educated circles in the late Roman Republic?",
       "options": [
-        "Diodotus the Stoic",
-        "Arrian of Nicomedia",
-        "Cleanthes of Assos",
-        "Sphaerus of Borysthenes"
+        "Through Greek teachers visiting or residing in Rome and Roman statesmen reading Greek works",
+        "Through Roman military conquests of northern Europe before Zeno's time",
+        "Only after the fall of the Western Roman Empire in late antiquity",
+        "Through secret societies that forbade writing anything in Latin"
       ],
       "answer": 0,
-      "explanation": "Diodotus lived in Cicero's household until his death around 59 BCE, training Cicero daily in Stoic dialectic.",
+      "explanation": "Greek Stoics such as Diogenes of Babylon, Panaetius, and Posidonius—alongside Roman readers like Cicero—helped bring Stoicism into Roman public life.",
       "audio": null
     },
     {
@@ -3069,15 +3069,15 @@
       "id": "his_exp_25",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "Which 5th-century CE anthologist compiled vast thematic extracts (*Anthologium* / *Eclogae*) from Stoic authors like Chrysippus, Cleanthes, Musonius Rufus, and Hierocles?",
+      "prompt": "How did later ancient anthologists and commentators help Stoic ideas survive into later centuries?",
       "options": [
-        "Johannes Stobaeus",
-        "Simplicius of Cilicia",
-        "Aulus Gellius",
-        "Seneca the Elder"
+        "By copying and excerpting passages and summaries across philosophical collections",
+        "By carving every Stoic treatise onto bronze statues in public squares",
+        "By translating every Greek Stoic book into Egyptian hieroglyphs",
+        "By replacing earlier Stoic ideas with unrelated stories"
       ],
       "answer": 0,
-      "explanation": "Stobaeus's anthology preserved Arius Didymus's priceless summary of Stoic ethics alongside Cleanthes's Hymn to Zeus.",
+      "explanation": "Later compilers and commentators preserved key summaries and quotes that otherwise would have been lost when original scrolls perished.",
       "audio": null
     },
     {
@@ -3114,15 +3114,15 @@
       "id": "his_exp_28",
       "domain": "history",
       "tag": "History & Lineage",
-      "prompt": "Which modern scholarly collection, edited by Hans von Arnim (1903–1905), gathered the surviving fragments and testimonies of Zeno, Cleanthes, and Chrysippus?",
+      "prompt": "Why do modern scholars often cite 'fragments and testimonies' when discussing Zeno, Cleanthes, and Chrysippus?",
       "options": [
-        "Stoicorum Veterum Fragmenta (SVF)",
-        "Patrologia Graeca",
-        "Corpus Inscriptionum Latinarum",
-        "Bibliotheca Teubneriana Epicteti"
+        "Most of their full original works did not survive intact, so scholars piece them together from quotes and reports",
+        "They wrote only brief one-sentence notes on wax tablets",
+        "Their original books were discovered only in the twentieth century in complete sets",
+        "Modern scholars do not use ancient sources when studying Early Stoicism"
       ],
       "answer": 0,
-      "explanation": "SVF remains the standard reference numbering system used by scholars when citing Early Stoic fragments.",
+      "explanation": "Reconstructing Early Stoicism requires careful reading of surviving quotations, summaries, and critiques across ancient literature.",
       "audio": null
     },
     {
@@ -3296,13 +3296,13 @@
       "tag": "Greek Term",
       "prompt": "What does the Stoic term **ὁρμή** (*hormē*, lit. \"onrush, impulse toward action\") signify?",
       "options": [
-        "Impulse toward action arising when the mind assents to act",
+        "Impulse toward action mediated by rational assent in adult humans",
         "Physical blend of fire and air pervading matter and giving cohesion",
         "Unbroken chain of antecedent causes linking events in the cosmos",
         "Moral corruption and irrationality—the sole true evil"
       ],
       "answer": 0,
-      "explanation": "The psychological movement toward action generated in adults when the ruling center assents to a practical impression. Translation trap: Do not confuse with modern 'hormones' or blind animal urges; rational human *hormē* follows assent.",
+      "explanation": "The psychological movement toward action mediated in rational adults by assent (*synkatathesis*) to a practical impression—though ancient testimonies vary on whether *hormē* is identical with or subsequent to assent. Translation trap: Do not confuse with modern 'hormones' or blind animal urges.",
       "greekId": "horme"
     },
     {
@@ -3339,15 +3339,15 @@
       "id": "grc_dianoia",
       "domain": "logic",
       "tag": "Greek Term",
-      "prompt": "What does the Stoic term **διάνοια** (*dianoia*, lit. \"thinking through, discursive thought\") signify?",
+      "prompt": "What does the Stoic term **διάνοια** (*dianoia*, lit. \"thinking through, discursive reasoning\") signify?",
       "options": [
-        "Sequential rational deliberation and reasoning through propositions",
+        "Step-by-step rational thinking and working through ideas",
         "Cosmic ordering principle and vital force guiding organic growth",
         "Supreme goal of life: living in agreement with Nature",
         "Virtue of rendering each person their due and serving society"
       ],
       "answer": 0,
-      "explanation": "Step-by-step rational deliberation and reasoning through propositions. Translation trap: Captures active, sequential reasoning rather than passive daydreaming.",
+      "explanation": "Active, step-by-step rational thinking and working through propositions or problems. Translation trap: Distinct from snap impressions; it involves deliberate reasoning.",
       "greekId": "dianoia"
     },
     {
@@ -4007,7 +4007,7 @@
         "Voluntary act by which the ruling center endorses an impression"
       ],
       "answer": 0,
-      "explanation": "The practical selective value possessed by preferred indifferents (*proēgmena*) when aligned with our natural constitution. Translation trap: Selective value (*axia*) is distinct from true moral goodness (*aretē*/*kalon*).",
+      "explanation": "The practical weight or selective value that makes an indifferent (like health or good preparation) reasonable to choose when virtue allows. Translation trap: Selective value (*axia*) is not the same as true moral goodness (*aretē*).",
       "greekId": "axia"
     },
     {
@@ -4089,15 +4089,15 @@
       "id": "grc_nosema",
       "domain": "ethics",
       "tag": "Greek Term",
-      "prompt": "What does the Stoic term **νόσημα** (*nosema*, lit. \"sickness, disease of the soul\") signify?",
+      "prompt": "What does the Stoic term **νόσημα** (*nosema*, lit. \"sickness, ingrained distortion\") signify?",
       "options": [
-        "Deep-seated chronic distortion of evaluative judgment",
+        "Deep-seated, habitual distortion of judgment such as greed or ambition",
         "Deliberate mental rehearsal and steady philosophical practice",
         "Sensory perception or mental impression stamped on the soul",
         "Impulse toward action arising when assent meets a practical impression"
       ],
       "answer": 0,
-      "explanation": "A deeply entrenched, chronic distortion of evaluative judgment (such as greed or excessive ambition). Translation trap: Stoics used medical metaphors to treat chronic mental distortions through philosophy.",
+      "explanation": "A deeply entrenched habit of misjudging externals—such as chronic greed or status-chasing—that resists quick correction. Translation trap: Stoics used medical language as a metaphor for unhealthy habits of mind, not literal physical illness.",
       "greekId": "nosema"
     },
     {
@@ -4136,13 +4136,13 @@
       "tag": "Greek Term",
       "prompt": "What does the Stoic term **ἀτονία** (*atonia*, lit. \"lack of tension, slackness\") signify?",
       "options": [
-        "Physical or moral weakness from insufficient pneumatic tension",
+        "Lack of cohesive tension or steadiness in body or resolve",
         "Personal written notes or reminders used to digest teachings",
         "Secure, unshakeable system of knowledge possessed by the Sage",
         "Sequential rational deliberation and reasoning through propositions"
       ],
       "answer": 0,
-      "explanation": "Physical or moral weakness resulting from insufficient cohesive tension (*tonos*) in the soul's *pneuma*. Translation trap: Links psychological resolve directly to pneumatic tension (*tonos*).",
+      "explanation": "A slackening of physical or moral tension (*tonos*) that leaves resolve unsteady under pressure. Translation trap: In Stoic terms, steadiness of character is tied to inner strength and tension rather than limpness.",
       "greekId": "atonia"
     },
     {
@@ -4181,13 +4181,13 @@
       "tag": "Greek Term",
       "prompt": "What does the Stoic term **συνειμαρμένα** (*syneimarmena*, lit. \"co-fated things\") signify?",
       "options": [
-        "Outcomes causally bound up with choices within the order of Fate",
+        "Outcomes tied together with our own choices within the order of Fate",
         "Moral character, volition, and agency over how we use impressions",
         "Operative belief or value judgment held by the ruling center",
         "Passive unqualified matter shaped by active Logos in the cosmos"
       ],
       "answer": 0,
-      "explanation": "Outcomes causally bound together with our own rational choices and actions within the order of Fate. Translation trap: Shows how Fate works through human agency rather than making effort pointless.",
+      "explanation": "Outcomes that come about alongside and through our own actions within Stoic causal order. Translation trap: Shows why Stoics saw effort and choice as part of how events unfold, rather than pointless.",
       "greekId": "syneimarmena"
     },
     {
@@ -4239,15 +4239,15 @@
       "id": "grc_hypomnemata",
       "domain": "ethics",
       "tag": "Greek Term",
-      "prompt": "What does the Stoic term **ὑπομνήματα** (*hypomnēmata*, lit. \"reminders, notebooks, memoranda\") signify?",
+      "prompt": "What does the Stoic term **ὑπομνήματα** (*hypomnēmata*, lit. \"reminders, notebooks\") signify?",
       "options": [
-        "Personal written notes or reminders used to digest teachings",
+        "Personal notes or reminders used to keep teachings in mind",
         "Secure, unshakeable system of knowledge possessed by the Sage",
         "Sequential rational deliberation and reasoning through propositions",
         "Cosmic ordering principle and vital force guiding organic growth"
       ],
       "answer": 0,
-      "explanation": "Personal written notes, reminders, or reflections used to digest and internalize philosophical teachings. Translation trap: Personal notebooks for inner training rather than polished books written for public display.",
+      "explanation": "Personal notebooks, reminders, or short reflections jotted down to help apply Stoic principles day to day. Translation trap: Working notes for personal practice rather than polished books written to impress an audience.",
       "greekId": "hypomnemata"
     },
     {

@@ -116,6 +116,24 @@
       background: #8f3f26;
     }
 
+    .flag-card-link {
+      display: inline-block;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink-muted);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .flag-card-link:hover {
+      background: #efe6d6;
+      border-color: #bfa98c;
+      color: var(--ink);
+    }
+
     .install-btn {
       display: inline-flex;
       align-items: center;
@@ -553,6 +571,7 @@
   <script>
     const STORAGE_KEY = "stoic_path_arcade_v1";
     const INSTALLED_KEY = "stoic_path_installed_v1";
+    const FLAG_CARD_GITHUB_URL = "https://github.com/walternmoss/Stoic-Path-App/issues/1#issuecomment-new";
     const POINTS_PER_CARD = 10;
     const CARDS_PER_ROUND = 5;
     const MILESTONE_THRESHOLDS = [100, 250, 500, 1000, 2500, 5000];
@@ -997,6 +1016,14 @@
       document.getElementById("backPorchBtn").onclick = closeRoundModal;
     }
 
+    function flagCurrentCard(card) {
+      playCue("sfx_tap");
+      const stamp = `[Card: ${card.id} | Domain: ${card.domain}] — ${cleanPromptPrefix(card.prompt)}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(stamp).catch(() => {});
+      }
+    }
+
     function renderCardView(card, swapNotice = "") {
       selectedOptionIndex = null;
       isEvaluated = false;
@@ -1041,6 +1068,14 @@
         <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
           <button type="button" class="primary" id="actionBtn">Check Assent</button>
           <button type="button" id="swapCardBtn">Swap Card (Free)</button>
+          <a
+            id="flagCardLink"
+            class="flag-card-link"
+            href="${escapeHtml(FLAG_CARD_GITHUB_URL)}"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Copies card ID to clipboard and opens GitHub comments"
+          >Flag Card</a>
         </div>
         ${swapNotice ? `<div id="feedbackArea">${noticeHtml}</div>` : noticeHtml}
       `;
@@ -1069,6 +1104,7 @@
       };
 
       document.getElementById("swapCardBtn").onclick = swapCurrentCard;
+      document.getElementById("flagCardLink").onclick = () => flagCurrentCard(currentCard);
     }
 
     function swapCurrentCard() {
