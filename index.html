@@ -20,7 +20,7 @@
       --accent-olive: #3b5e3c;
       --accent-slate: #2f4858;
       --border: #d8cbb8;
-      --shadow: 0 10px 28px rgba(36, 29, 23, 0.12);
+      --shadow: 0 10px 28px rgba(36, 29, 13, 0.12);
     }
 
     * { box-sizing: border-box; }
@@ -432,6 +432,25 @@
       flex-wrap: wrap;
     }
 
+    .lex-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .lex-literal {
+      margin-top: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent-olive);
+    }
+
+    .lex-full-def {
+      margin-top: 4px;
+    }
+
     .trap-note {
       font-size: 0.85rem;
       color: var(--accent-terracotta);
@@ -451,7 +470,7 @@
         <img class="install-btn-icon" src="./assets/icons/icon-192.png" alt="" onerror="this.style.display='none'" />
         <span>Download App</span>
       </button>
-      <button type="button" id="openLexiconBtn">Greek Lexicon</button>
+      <button type="button" id="openLexiconBtn">Stoic Lexicon</button>
       <button type="button" id="resetScoreBtn">Reset Score</button>
       <button type="button" id="muteBtn">SFX: On</button>
     </div>
@@ -551,17 +570,17 @@
     </div>
   </div>
 
-  <!-- Greek Lexicon Modal -->
+  <!-- Stoic Lexicon Modal -->
   <div class="modal-backdrop" id="lexiconModal" aria-modal="true" role="dialog">
     <div class="card-box">
       <div class="card-header">
-        <strong>Ancient Greek Lexicon & Pronunciation</strong>
+        <strong>Stoic Lexicon &amp; Pronunciation</strong>
         <button type="button" id="closeLexiconBtn">Close</button>
       </div>
       <input
         id="lexSearchInput"
         type="search"
-        placeholder="Filter by Greek term, transliteration, or meaning..."
+        placeholder="Filter by term, transliteration, domain, tier, or meaning..."
         style="width:100%; padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:#fff; font:inherit;"
       />
       <div class="lexicon-list" id="lexiconList"></div>
@@ -575,6 +594,11 @@
     const POINTS_PER_CARD = 10;
     const CARDS_PER_ROUND = 5;
     const MILESTONE_THRESHOLDS = [100, 250, 500, 1000, 2500, 5000];
+
+    const LEXICON_ID_ALIASES = {
+      eupatheiai: "eupatheia",
+      propatheiai: "propatheia"
+    };
 
     const MILESTONE_ART = {
       100: "assets/milestones/milestone_100.jpg",
@@ -601,14 +625,14 @@
         explanation: "Stoicism takes its name from the Stoa Poikile ('Painted Porch') overlooking the Athenian Agora."
       },
       {
-        id: "l1", domain: "logic", kind: "mcq", greekId: "synkatathesis",
+        id: "l1", domain: "logic", kind: "mcq", termId: "synkatathesis",
         prompt: "In Stoic epistemology, what is *synkatathesis*?",
         options: ["Assent given or withheld to an impression (*phantasia*)", "A physical wind blowing across the sea", "A type of bronze coin", "An inherited family estate"],
         answerIndex: 0,
         explanation: "An impression strikes the mind first; assent (*synkatathesis*) is the act of approving it as true or fitting."
       },
       {
-        id: "p1", domain: "physics", kind: "mcq", greekId: "physis",
+        id: "p1", domain: "physics", kind: "mcq", termId: "physis",
         prompt: "In Stoic physics, what are the two fundamental principles of the cosmos?",
         options: [
           "An active principle (*Logos* / God) and passive matter",
@@ -620,7 +644,7 @@
         explanation: "Stoics hold a corporeal monism: passive unqualified matter shaped from within by the active, rational *Logos*."
       },
       {
-        id: "e1", domain: "ethics", kind: "mcq", greekId: "adiaphora",
+        id: "e1", domain: "ethics", kind: "mcq", termId: "adiaphora",
         prompt: "What are *adiaphora* (indifferents) in Stoic ethics?",
         options: [
           "Things like health, wealth, or reputation that neither make a person virtuous nor vicious on their own",
@@ -641,9 +665,39 @@
     ];
 
     const SEED_LEXICON = [
-      { id: "adiaphora", greek: "ἀδιάφορα", translit: "adiaphora", meaning: "Indifferents; neither good nor bad in themselves.", trap: "Don't confuse 'indifferent' with 'not caring'—preferred indifferents can still be thoughtfully chosen." },
-      { id: "physis", greek: "φύσις", translit: "physis", meaning: "Nature or natural growth/principle.", trap: "Covers both cosmic nature and the organized nature of a living thing." },
-      { id: "synkatathesis", greek: "συγκατάθεσις", translit: "synkatathesis", meaning: "Assent; approving an impression as true or fitting.", trap: "Impressions arrive automatically; assent is where agency lives." }
+      {
+        id: "adiaphora",
+        greek: "ἀδιάφορα",
+        translit: "adiaphora",
+        domain: "Ethics",
+        tier: "core",
+        audioFile: "audio/adiaphora.mp3",
+        literal: "Indifferent things",
+        meaning: "Everything outside moral virtue and vice (including health, wealth, reputation, pain, and poverty) that neither benefits nor harms moral character in itself.",
+        trap: "'Indifferent' does not mean 'worthless' or 'to be ignored'—externals are the raw material through which we practice virtue."
+      },
+      {
+        id: "physis",
+        greek: "φύσις",
+        translit: "physis",
+        domain: "Physics",
+        tier: "core",
+        audioFile: "audio/physis.mp3",
+        literal: "Nature, natural constitution",
+        meaning: "Denotes both the organic growth and specific rational constitution of an individual thing and the unified, rationally ordered living cosmos as a whole.",
+        trap: "Living 'according to physis' does not mean following crude animal impulses; human physis is rational and social."
+      },
+      {
+        id: "synkatathesis",
+        greek: "συγκατάθεσις",
+        translit: "synkatathesis",
+        domain: "Logic",
+        tier: "core",
+        audioFile: "audio/synkatathesis.mp3",
+        literal: "Assent, agreement",
+        meaning: "The voluntary act by which the ruling center endorses an impression as true or fitting ('Yes, things are as they appear'), forming the exact hinge of moral accountability.",
+        trap: "Impressions arrive automatically, whereas assent is voluntary and under your agency."
+      }
     ];
 
     let deferredInstallPrompt = null;
@@ -699,6 +753,31 @@
         .join("");
     }
 
+    function normalizeLexiconSlug(slugOrId) {
+      const cleaned = String(slugOrId || "")
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9-]+/g, "-")
+        .replace(/^-|-$/g, "");
+      return LEXICON_ID_ALIASES[cleaned] || cleaned;
+    }
+
+    function normalizeSortKey(str) {
+      return String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    function compareLexiconEntries(a, b) {
+      const keyA = normalizeSortKey(a.translit || a.id);
+      const keyB = normalizeSortKey(b.translit || b.id);
+      const cmp = keyA.localeCompare(keyB, "en", { sensitivity: "base" });
+      if (cmp !== 0) return cmp;
+      return String(a.id || "").localeCompare(String(b.id || ""), "en");
+    }
+
     function normalizeCard(raw, idx) {
       const options = Array.isArray(raw.options) ? raw.options : [];
       let answerIndex = Number(raw.answerIndex);
@@ -712,15 +791,36 @@
           answerIndex = 0;
         }
       }
+      const rawTermId = raw.termId || raw.greekId || "";
       return {
         id: raw.id || `card_${idx}`,
         domain: String(raw.domain || "ethics").toLowerCase(),
         kind: raw.kind || "mcq",
-        greekId: raw.greekId || "",
+        termId: rawTermId ? normalizeLexiconSlug(rawTermId) : "",
         prompt: raw.prompt || "",
         options,
         answerIndex,
         explanation: raw.explanation || ""
+      };
+    }
+
+    function normalizeLexiconEntry(raw) {
+      const rawId = raw.id || raw.audioId || raw.transliteration || raw.term || "";
+      const id = normalizeLexiconSlug(rawId);
+      const translit = raw.transliteration || raw.term || "";
+      const literal = raw.literal || raw.literalMeaning || "";
+      const meaning = raw.fullDef || raw.cardDef || raw.technicalMeaning || raw.definition || literal || "";
+      const trap = raw.nuance || raw.translationTrap || "";
+      return {
+        id,
+        greek: raw.greek || raw.script || "",
+        translit,
+        domain: raw.domain || raw.category || "",
+        tier: raw.tier || "",
+        audioFile: raw.audioFile || (id ? `audio/${id}.mp3` : ""),
+        literal,
+        meaning,
+        trap
       };
     }
 
@@ -773,7 +873,7 @@
 
     let state = loadState();
     let cards = SEED_CARDS.map(normalizeCard);
-    let lexicon = [...SEED_LEXICON];
+    let lexicon = SEED_LEXICON.map(normalizeLexiconEntry).sort(compareLexiconEntries);
 
     let roundQueue = [];
     let pendingMilestones = [];
@@ -909,10 +1009,28 @@
       });
     }
 
-    function playGreekAudio(greekId) {
-      if (!greekId) return;
-      const cleanId = greekId === "hegemonikon" ? "hegemonikon" : greekId;
-      const audio = new Audio(`audio/greek/grc_${cleanId}.mp3`);
+    function findLexiconEntry(termOrId) {
+      if (!termOrId) return null;
+      if (typeof termOrId === "object" && termOrId !== null) {
+        return termOrId;
+      }
+      const slug = normalizeLexiconSlug(termOrId);
+      return lexicon.find((item) => item.id === slug) || null;
+    }
+
+    function resolveLexiconAudioSrc(termOrId) {
+      const entry = findLexiconEntry(termOrId);
+      if (entry && entry.audioFile) {
+        return entry.audioFile;
+      }
+      const slug = typeof termOrId === "string" ? normalizeLexiconSlug(termOrId) : (entry ? entry.id : "");
+      return slug ? `audio/${slug}.mp3` : "";
+    }
+
+    function playLexiconAudio(termOrId) {
+      const src = resolveLexiconAudioSrc(termOrId);
+      if (!src) return;
+      const audio = new Audio(src);
       audio.play().catch(() => {});
     }
 
@@ -1041,8 +1159,10 @@
       document.getElementById("roundProgressBadge").textContent = `${roundQueue.length + 1} left in queue`;
       document.getElementById("roundCardIdBadge").textContent = currentCard.id;
 
-      const audioBtnHtml = currentCard.greekId
-        ? `<button type="button" id="cardAudioBtn" style="margin-bottom:10px;">🔊 Pronounce (${escapeHtml(currentCard.greekId)})</button>`
+      const matchedLex = currentCard.termId ? findLexiconEntry(currentCard.termId) : null;
+      const audioLabel = matchedLex?.translit || currentCard.termId;
+      const audioBtnHtml = currentCard.termId
+        ? `<button type="button" id="cardAudioBtn" style="margin-bottom:10px;">🔊 Pronounce (${escapeHtml(audioLabel)})</button>`
         : "";
 
       const optionsHtml = currentCard.displayOptions
@@ -1080,9 +1200,9 @@
         ${swapNotice ? `<div id="feedbackArea">${noticeHtml}</div>` : noticeHtml}
       `;
 
-      if (currentCard.greekId) {
+      if (currentCard.termId) {
         const aBtn = document.getElementById("cardAudioBtn");
-        if (aBtn) aBtn.onclick = () => playGreekAudio(currentCard.greekId);
+        if (aBtn) aBtn.onclick = () => playLexiconAudio(currentCard.termId);
       }
 
       document.querySelectorAll("[data-opt]").forEach((btn) => {
@@ -1227,30 +1347,44 @@
     function renderLexicon(filterText = "") {
       const q = filterText.trim().toLowerCase();
       const list = document.getElementById("lexiconList");
-      const filtered = lexicon.filter(
-        (item) =>
-          !q ||
-          item.greek.toLowerCase().includes(q) ||
-          item.translit.toLowerCase().includes(q) ||
-          item.meaning.toLowerCase().includes(q)
-      );
+      const filtered = lexicon
+        .filter(
+          (item) =>
+            !q ||
+            item.greek.toLowerCase().includes(q) ||
+            item.translit.toLowerCase().includes(q) ||
+            item.literal.toLowerCase().includes(q) ||
+            item.meaning.toLowerCase().includes(q) ||
+            item.domain.toLowerCase().includes(q) ||
+            item.tier.toLowerCase().includes(q)
+        )
+        .sort(compareLexiconEntries);
+
       list.innerHTML = filtered
         .map(
           (item) => `
           <div class="lex-item">
             <div class="lex-head">
-              <div><strong>${escapeHtml(item.translit)}</strong> <span style="color:var(--ink-muted);">(${formatText(item.greek, false)})</span></div>
-              <button type="button" data-play-lex="${escapeHtml(item.id)}">🔊 Audio</button>
+              <div>
+                <strong>${escapeHtml(item.translit)}</strong>
+                ${item.greek ? `<span style="color:var(--ink-muted);">(${formatText(item.greek, false)})</span>` : ""}
+              </div>
+              <div class="lex-meta">
+                ${item.domain ? `<span class="badge">${escapeHtml(item.domain)}</span>` : ""}
+                ${item.tier ? `<span class="badge">${escapeHtml(item.tier)}</span>` : ""}
+                <button type="button" data-play-lex="${escapeHtml(item.id)}">🔊 Audio</button>
+              </div>
             </div>
-            <div style="margin-top:4px;">${formatText(item.meaning, false)}</div>
-            ${item.trap ? `<div class="trap-note">Translation Trap: ${formatText(item.trap, false)}</div>` : ""}
+            ${item.literal ? `<div class="lex-literal">${formatText(item.literal, false)}</div>` : ""}
+            <div class="lex-full-def">${formatText(item.meaning, false)}</div>
+            ${item.trap ? `<div class="trap-note">Nuance: ${formatText(item.trap, false)}</div>` : ""}
           </div>
         `
         )
         .join("");
 
       list.querySelectorAll("[data-play-lex]").forEach((btn) => {
-        btn.addEventListener("click", () => playGreekAudio(btn.getAttribute("data-play-lex")));
+        btn.addEventListener("click", () => playLexiconAudio(btn.getAttribute("data-play-lex")));
       });
     }
 
@@ -1271,15 +1405,20 @@
         const lexRes = await fetch("data/lexicon_data.json");
         if (lexRes.ok) {
           const lexJson = await lexRes.json();
-          if (Array.isArray(lexJson.greekTerms) && lexJson.greekTerms.length > 0) {
-            const mapped = lexJson.greekTerms.map((t) => ({
-              id: t.id || t.audioId || (t.transliteration || "").toLowerCase().replace(/[^a-z0-9]/g, ""),
-              greek: t.greek || t.script || "",
-              translit: t.transliteration || t.term || "",
-              meaning: t.technicalMeaning || t.literalMeaning || t.definition || "",
-              trap: t.translationTrap || ""
-            })).filter((x) => x.translit && x.meaning);
-            if (mapped.length > 0) lexicon = mapped;
+          const rawTerms = Array.isArray(lexJson.terms)
+            ? lexJson.terms
+            : Array.isArray(lexJson.greekTerms)
+              ? lexJson.greekTerms
+              : [];
+          if (rawTerms.length > 0) {
+            const mapped = rawTerms
+              .map(normalizeLexiconEntry)
+              .filter((x) => x.translit && x.meaning)
+              .sort(compareLexiconEntries);
+            if (mapped.length > 0) {
+              lexicon = mapped;
+              renderLexicon(document.getElementById("lexSearchInput").value);
+            }
           }
         }
       } catch {}
